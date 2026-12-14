@@ -1,13 +1,13 @@
-# Apache web server settings (optional: only used when the site is hosted on Apache)
-# Lets the old addresses keep working: /about opens about.html
+# Apache web server settings (optional: only used when hosted on Apache)
 Options -Indexes
 DirectoryIndex index.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  # Old address with a capital letter -> lowercase page
+  # Preserve mixed-case official addresses -> lowercase static pages
   RewriteRule ^Training$ training.html [R=301,L]
-  # /page -> page.html (when that file exists)
+  RewriteRule ^Stud_Satisfaction$ stud_satisfaction.html [R=301,L]
+  # Extensionless routes: /page -> page.html
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_FILENAME}.html -f

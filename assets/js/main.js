@@ -1,40 +1,50 @@
 /* ==========================================================================
    PCCOE – DEPARTMENT OF INFORMATION TECHNOLOGY
-   Site behaviour. Bootstrap 5 handles the sliders and pop-ups; this file
-   adds the rest. Each feature is a small function that does nothing on a
-   page without its elements.
-
-   1. Sticky menu shadow        5. Font size & contrast
-   2. Mobile menu drawer        6. Scroll progress bar
-   3. Back-to-top button        7. Scroll reveal animations
-   4. Quick search (Ctrl + K)   8. Notices auto-scroll
-                                9. Welcome pop-up (once per visit)
+   Interactive Behaviour
    ========================================================================== */
 
-document.addEventListener('DOMContentLoaded', () => {
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let shellInitialized = false;
+
+function initShellBehaviour() {
+  if (shellInitialized) return;
+  shellInitialized = true;
   initStickyNav();
   initMobileNav();
   initBackToTop();
   initSearch();
   initAccessibility();
+}
+
+function initPageBehaviour() {
   initScrollProgress();
   initReveal();
   initNoticeScroll();
   initWelcomePopup();
-});
+}
 
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initPageBehaviour);
+} else {
+  initPageBehaviour();
+}
 
-/* 1. STICKY MENU SHADOW --------------------------------------------------- */
+if (window.__itShellReady) {
+  initShellBehaviour();
+} else {
+  document.addEventListener('it:shell-ready', initShellBehaviour);
+}
+
+/* 1. STICKY MENU SHADOW */
 function initStickyNav() {
   const nav = document.querySelector('.site-navigation');
   if (!nav) return;
-  window.addEventListener('scroll', () => {
-    nav.classList.toggle('scrolled', window.scrollY > 40);
-  }, { passive: true });
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
 }
 
-/* 2. MOBILE MENU DRAWER --------------------------------------------------- */
+/* 2. MOBILE MENU DRAWER */
 function initMobileNav() {
   const toggleBtn = document.querySelector('.mobile-menu-toggle');
   const drawer = document.querySelector('.nav-links-wrapper');
@@ -52,6 +62,7 @@ function initMobileNav() {
     toggleBtn.setAttribute('aria-expanded', 'true');
     document.body.style.overflow = 'hidden';
   }
+
   function close() {
     drawer.classList.remove('open');
     backdrop.classList.remove('show');
@@ -59,13 +70,13 @@ function initMobileNav() {
     document.body.style.overflow = '';
   }
 
-  toggleBtn.addEventListener('click', () => drawer.classList.contains('open') ? close() : open());
+  toggleBtn.addEventListener('click', () => (drawer.classList.contains('open') ? close() : open()));
   backdrop.addEventListener('click', close);
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') close();
+  });
 
-  // Menus with a dropdown: on phones a tap opens the list; on desktop the
-  // list opens on hover, and the heading itself is not a link.
-  document.querySelectorAll('.nav-item').forEach(item => {
+  document.querySelectorAll('.nav-item').forEach((item) => {
     const dropdown = item.querySelector('.nav-dropdown');
     const trigger = item.querySelector('.nav-link-btn');
     if (!dropdown || !trigger) return;
@@ -78,22 +89,22 @@ function initMobileNav() {
     });
   });
 
-  drawer.querySelectorAll('.dropdown-item-link').forEach(link => link.addEventListener('click', close));
+  drawer.querySelectorAll('.dropdown-item-link').forEach((link) => link.addEventListener('click', close));
 }
 
-/* 3. BACK-TO-TOP BUTTON --------------------------------------------------- */
+/* 3. BACK-TO-TOP BUTTON */
 function initBackToTop() {
   const btn = document.querySelector('.back-to-top-btn');
   if (!btn) return;
   window.addEventListener('scroll', () => {
     btn.classList.toggle('visible', window.scrollY > 350);
   }, { passive: true });
-  btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' }));
+  btn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+  });
 }
 
-/* 4. QUICK SEARCH (Ctrl + K) ---------------------------------------------- */
-/* The list (window.SEARCH_ITEMS) is built from the main menu in
-   assets/js/layout.js, so new menu links are searchable automatically.  */
+/* 4. QUICK SEARCH (Ctrl + K) */
 function initSearch() {
   const modalEl = document.getElementById('searchModal');
   const input = document.getElementById('siteSearchInput');
@@ -103,21 +114,25 @@ function initSearch() {
   const items = window.SEARCH_ITEMS || [];
   const modal = bootstrap.Modal.getOrCreateInstance(modalEl);
 
-  const escapeHtml = (text) => String(text).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const escapeHtml = (text) =>
+    String(text).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   function render(list) {
     if (!list.length) {
       results.innerHTML = '<p class="search-empty">No matching results. Try another word.</p>';
       return;
     }
-    results.innerHTML = list.map(item => {
-      const externalAttrs = /^https?:\/\//.test(item.url) ? ' target="_blank" rel="noopener noreferrer"' : '';
-      return `
-        <a class="search-result" href="${escapeHtml(item.url)}"${externalAttrs}>
-          <span class="search-result-cat">${escapeHtml(item.cat)}</span>
-          <span class="search-result-title">${escapeHtml(item.title)}</span>
-        </a>`;
-    }).join('');
+    results.innerHTML = list
+      .map((item) => {
+        const externalAttrs = /^https?:\/\//.test(item.url) ? ' target="_blank" rel="noopener noreferrer"' : '';
+        return (
+          '<a class="search-result" href="' + escapeHtml(item.url) + '"' + externalAttrs + '>' +
+            '<span class="search-result-cat">' + escapeHtml(item.cat) + '</span>' +
+            '<span class="search-result-title">' + escapeHtml(item.title) + '</span>' +
+          '</a>'
+        );
+      })
+      .join('');
   }
 
   modalEl.addEventListener('show.bs.modal', () => {
@@ -125,11 +140,13 @@ function initSearch() {
     render(items.slice(0, 8));
   });
   modalEl.addEventListener('shown.bs.modal', () => input.focus());
-  results.addEventListener('click', (e) => { if (e.target.closest('a')) modal.hide(); });
+  results.addEventListener('click', (e) => {
+    if (e.target.closest('a')) modal.hide();
+  });
 
   input.addEventListener('input', () => {
     const q = input.value.toLowerCase().trim();
-    render(q ? items.filter(item => (item.title + ' ' + item.cat).toLowerCase().includes(q)) : items.slice(0, 8));
+    render(q ? items.filter((item) => (item.title + ' ' + item.cat).toLowerCase().includes(q)) : items.slice(0, 8));
   });
 
   document.addEventListener('keydown', (e) => {
@@ -140,17 +157,20 @@ function initSearch() {
   });
 }
 
-/* 5. FONT SIZE & CONTRAST ------------------------------------------------- */
+/* 5. FONT SIZE & HIGH CONTRAST */
 function initAccessibility() {
   const body = document.body;
-  const on = (id, fn) => { const el = document.getElementById(id); if (el) el.addEventListener('click', fn); };
+  const on = (id, fn) => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener('click', fn);
+  };
   on('fontIncrease', () => body.classList.add('text-large'));
   on('fontDecrease', () => body.classList.remove('text-large'));
   on('fontReset', () => body.classList.remove('text-large', 'contrast-high'));
   on('contrastToggle', () => body.classList.toggle('contrast-high'));
 }
 
-/* 6. SCROLL PROGRESS BAR (thin gold line at the very top) ----------------- */
+/* 6. SCROLL PROGRESS BAR */
 function initScrollProgress() {
   const bar = document.createElement('div');
   bar.className = 'scroll-progress';
@@ -163,31 +183,30 @@ function initScrollProgress() {
   update();
 }
 
-/* 7. SCROLL REVEAL ANIMATIONS --------------------------------------------- */
-/* Add class="reveal" to any element to make it fade up when scrolled into
-   view. Optional: data-delay="200" (milliseconds) to stagger items.      */
+/* 7. SCROLL REVEAL */
 function initReveal() {
   const items = document.querySelectorAll('.reveal');
   if (!items.length) return;
   if (prefersReducedMotion || !('IntersectionObserver' in window)) {
-    items.forEach(el => el.classList.add('is-visible'));
+    items.forEach((el) => el.classList.add('is-visible'));
     return;
   }
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      const el = entry.target;
-      el.style.transitionDelay = (el.dataset.delay || 0) + 'ms';
-      el.classList.add('is-visible');
-      observer.unobserve(el);
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-  items.forEach(el => observer.observe(el));
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        el.style.transitionDelay = (el.dataset.delay || 0) + 'ms';
+        el.classList.add('is-visible');
+        observer.unobserve(el);
+      });
+    },
+    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+  );
+  items.forEach((el) => observer.observe(el));
 }
 
-/* 8. NOTICES AUTO-SCROLL -------------------------------------------------- */
-/* The news list scrolls slowly upwards and pauses while the mouse is over
-   it or it has keyboard focus, so it can be read and clicked.            */
+/* 8. NOTICES AUTO-SCROLL */
 function initNoticeScroll() {
   const box = document.querySelector('.notice-scroll');
   if (!box || prefersReducedMotion) return;
@@ -203,20 +222,20 @@ function initNoticeScroll() {
   let position = 0;
   setInterval(() => {
     if (paused || box.scrollHeight <= box.clientHeight) return;
-    position = Math.abs(box.scrollTop - position) > 2 ? box.scrollTop : position; // keep manual scrolling
+    position = Math.abs(box.scrollTop - position) > 2 ? box.scrollTop : position;
     position += 1;
     if (position >= box.scrollHeight - box.clientHeight) position = 0;
     box.scrollTop = position;
   }, 50);
 }
 
-/* 9. WELCOME POP-UP (once per visit) -------------------------------------- */
+/* 9. WELCOME POP-UP */
 function initWelcomePopup() {
   const popup = document.getElementById('welcomePopup');
   if (!popup || !window.bootstrap) return;
   try {
     if (sessionStorage.getItem('welcomePopupSeen')) return;
     sessionStorage.setItem('welcomePopupSeen', '1');
-  } catch (e) { /* storage blocked: still show it */ }
+  } catch (e) { /* storage blocked */ }
   setTimeout(() => bootstrap.Modal.getOrCreateInstance(popup).show(), 800);
 }

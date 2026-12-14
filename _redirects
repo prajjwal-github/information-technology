@@ -1,2 +1,3 @@
-# Netlify settings (optional): old address with a capital letter -> lowercase page
+# Netlify redirects: preserve mixed-case official URLs -> lowercase static files
 /Training  /training  301
+/Stud_Satisfaction  /stud_satisfaction  301
