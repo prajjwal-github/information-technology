@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Timetable | PCCOE Information Technology</title>
   <meta name="description" content="Timetable - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#035a91">
+  <meta name="theme-color" content="#06162d">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
@@ -22,15 +22,15 @@
   <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: filled in by assets/js/layout.js -->
+<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
 <div id="site-header"></div>
 
 <main id="main-content">
 
   <!-- PAGE TITLE -->
-  <section class="page-banner">
+  <section class="it-page-hero">
     <div class="container">
-      <h1 class="page-banner-title">Timetable</h1>
+      <h1 class="it-page-hero-title">Timetable</h1>
       <nav aria-label="breadcrumb">
         <ol class="breadcrumb">
           <li class="breadcrumb-item"><a href="index.html">Home</a></li>
@@ -41,17 +41,19 @@
     </div>
   </section>
 
-  <section class="page-body">
+  <section class="it-page-body">
     <div class="container">
       <div class="row g-4">
 
-        <!-- Side menu (links of this menu group): filled in by assets/js/layout.js -->
         <aside class="col-lg-3">
-          <nav class="side-menu" id="side-menu" aria-label="Section menu"></nav>
+          <div class="it-side-stack">
+            <nav id="side-menu" data-sidebar="academics" aria-label="Section menu"></nav>
+            <div id="video-card"></div>
+          </div>
         </aside>
 
         <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 page-content">
+        <div class="col-lg-9 it-content">
 <div class="card">
 <h6 class="card-header text-uppercase">
 <b>TimeTable</b>
@@ -61,27 +63,27 @@
 </h6>
 <div class="card-body">
 <div class="row">
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Second-Year-Div-A-2026-27-sem1.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-second-year-div-a-2026-27-sem1.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Second Year, Div A</b>
 </a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Second-Year-Div-B-2026-27-sem1.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-second-year-div-b-2026-27-sem1.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Second Year, Div B</b>
 </a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Third-Year-Div-A-2026-27-sem1.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-third-year-div-a-2026-27-sem1.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Third Year, Div A</b>
 </a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Third-Year-Div-B-2026-27-sem1.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-third-year-div-b-2026-27-sem1.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Third Year, Div B</b>
 </a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Final-Year-Div-A-2026-27-sem1.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-final-year-div-a-2026-27-sem1.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Final Year, Div A</b>
 </a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Final-Year-Div-B-2026-27-sem1.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-final-year-div-b-2026-27-sem1.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Final Year, Div B</b>
 </a>
@@ -92,19 +94,19 @@
 </h6>
 <div class="card-body">
 <div class="row">
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Second-Year-Div-A-2025-26-sem2.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-second-year-div-a-2025-26-sem2.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Second Year, Div A</b>
 </a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Second-Year-Div-B-2025-26-sem2.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-second-year-div-b-2025-26-sem2.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Second Year, Div B</b>
 </a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Third-Year-Div-A-2025-26-sem2.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-third-year-div-a-2025-26-sem2.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Third Year, Div A</b>
 </a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Third-Year-Div-B-2025-26-sem2.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-third-year-div-b-2025-26-sem2.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Third Year, Div B</b>
 </a>
@@ -115,27 +117,27 @@
 </h6>
 <div class="card-body">
 <div class="row">
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Second-Year-Div-A.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-second-year-div-a.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Second Year, Div A</b>
 </a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Second-Year-Div-B.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-second-year-div-b.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Second Year, Div B</b>
 </a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Third-Year-Div-A.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-third-year-div-a.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Third Year, Div A</b>
 </a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Third-Year-Div-B.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-third-year-div-b.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Third Year, Div B</b>
 </a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Final-Year-Div-A.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-final-year-div-a.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Final Year, Div A</b>
 </a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="https://it.pccoepune.com/assets/pdf/BTech-Final-Year-Div-B.pdf" rel="noopener noreferrer" target="_blank">
+<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/btech-final-year-div-b.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-file-pdf"></i>
 <b>  BTech. Final Year, Div B</b>
 </a>
@@ -151,11 +153,11 @@
 
 </main>
 
-<!-- Footer: filled in by assets/js/layout.js -->
+<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
 <div id="site-footer"></div>
 
-<script src="assets/js/layout.js"></script>
 <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/components.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

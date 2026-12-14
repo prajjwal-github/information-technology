@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Syllabus | PCCOE Information Technology</title>
   <meta name="description" content="Syllabus - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#035a91">
+  <meta name="theme-color" content="#06162d">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
@@ -22,15 +22,15 @@
   <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: filled in by assets/js/layout.js -->
+<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
 <div id="site-header"></div>
 
 <main id="main-content">
 
   <!-- PAGE TITLE -->
-  <section class="page-banner">
+  <section class="it-page-hero">
     <div class="container">
-      <h1 class="page-banner-title">Syllabus</h1>
+      <h1 class="it-page-hero-title">Syllabus</h1>
       <nav aria-label="breadcrumb">
         <ol class="breadcrumb">
           <li class="breadcrumb-item"><a href="index.html">Home</a></li>
@@ -41,17 +41,19 @@
     </div>
   </section>
 
-  <section class="page-body">
+  <section class="it-page-body">
     <div class="container">
       <div class="row g-4">
 
-        <!-- Side menu (links of this menu group): filled in by assets/js/layout.js -->
         <aside class="col-lg-3">
-          <nav class="side-menu" id="side-menu" aria-label="Section menu"></nav>
+          <div class="it-side-stack">
+            <nav id="side-menu" data-sidebar="academics" aria-label="Section menu"></nav>
+            <div id="video-card"></div>
+          </div>
         </aside>
 
         <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 page-content">
+        <div class="col-lg-9 it-content">
 <div class="card">
 <h6 class="card-header"><b>Syllabus</b></h6>
 <div class="card-body">
@@ -72,7 +74,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2021-22</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/docs/SYBTech%20IT%20cycle1%20v1.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/sybtech-it-cycle1-v1.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -80,7 +82,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2022-23</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/docs/T.Y.B.Tech%20IT%20cycle1%20v1.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/t-y-b-tech-it-cycle1-v1.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -88,7 +90,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2023-24</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/docs/Final%20Year%20B.Tech%20IT%20cycle1%20v1.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/final-year-b-tech-it-cycle1-v1.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -96,7 +98,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Honors and Minors offered by IT</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/docs/Honors%20and%20Minors%20offered%20by%20IT.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/honors-and-minors-offered-by-it.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -107,7 +109,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2022-23</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/docs/S.Y.B.Tech%20IT%20cycle1%20v2.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/s-y-b-tech-it-cycle1-v2.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -115,7 +117,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2023-24</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/docs/TY%20BTech%20IT%20cycle1%20v2.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/ty-btech-it-cycle1-v2.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -123,7 +125,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2024-25</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/docs/Final%20Year%20IT%20B.Tech%20cycle1%20v2.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/final-year-it-b-tech-cycle1-v2.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -131,7 +133,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Honors and Minors offered by IT</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/docs/Honors%20and%20Minors%20offered%20by%20IT.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/honors-and-minors-offered-by-it.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -142,7 +144,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2023-24</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/docs/SY%20BTech%20IT%20cycle1%20v3.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/sy-btech-it-cycle1-v3.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -150,7 +152,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2024-25</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/pdf/TY%20Btech%20IT%20Booklet%202024%2025%201%20Aug%202024.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/ty-btech-it-booklet-2024-25-1-aug-2024.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -158,7 +160,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2025-26</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/pdf/Final%20Year%20IT%20B.Tech_2025-26.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/final-year-it-b-tech-2025-26.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -166,13 +168,13 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Honor in Blockchain Technology 2024-25</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/docs/Honor%20in%20Blockchain%20Technology%202024%2025.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/honor-in-blockchain-technology-2024-25.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Minor in Software Development 2024-25</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/docs/Minor%20in%20Software%20Development%20Booklet%20cycle%201%20v3.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/minor-in-software-development-booklet-cycle-1-v3.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -183,7 +185,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2024-25</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/pdf/SY%20BTech%20IT%202024%2025%20Booklet%20Final%201%20Aug%202024.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/sy-btech-it-2024-25-booklet-final-1-aug-2024.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -191,7 +193,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2025-26</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/pdf/TY%20BTech%20IT%20Syllabus%20Booklet%202025%2026.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/ty-btech-it-syllabus-booklet-2025-26.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -199,7 +201,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2026-27</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/pdf/Final-Year-B-Tech-Syllabus-Booklet-wef-2026-27.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/final-year-b-tech-syllabus-booklet-wef-2026-27.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -207,13 +209,13 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Honor in Blockchain Technology 2025-26</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/docs/Honor%20in%20Blockchain%20Technology%202025-26.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/honor-in-blockchain-technology-2025-26.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Minor in Software Development 2025-26</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/docs/Minor%20in%20Software%20Development%202025-26.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/minor-in-software-development-2025-26.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -224,7 +226,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2025-26</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/pdf/SY%20BTech%20IT%20Syllabus%20Booklet%202025%2026.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/sy-btech-it-syllabus-booklet-2025-26.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -232,7 +234,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2026-27</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/pdf/TY-Syllabus-wef-2026-27.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/ty-syllabus-wef-2026-27.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -242,13 +244,13 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Honors in Blockchain Technology 2026-27</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/pdf/Honors-in-Blockchain-Technology-wef-2026-27.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/honors-in-blockchain-technology-wef-2026-27.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Minor in software development 2026-27</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/pdf/Minor-in-software-development-wef-2026-27.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/minor-in-software-development-wef-2026-27.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -259,7 +261,7 @@
 <td>
 <div class="d-flex align-items-center gap-2 justify-content-between">
 <span>Syllabus 2026-27</span>
-<a class="d-flex align-items-center gap-2 icon-btn" href="https://it.pccoepune.com/assets/pdf/SY-BTech-Syllabus-wef-2026-27.pdf" rel="noopener noreferrer" target="_blank">
+<a class="d-flex align-items-center gap-2 icon-btn" href="assets/pdf/sy-btech-syllabus-wef-2026-27.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-download"></i>
 </a>
 </div>
@@ -277,7 +279,7 @@
 <div class="card">
 <h6 class="card-header"><b>Internship Syllabus</b></h6>
 <div class="card-body">
-<a href="https://it.pccoepune.com/assets/pdf/IT-Internship-Guidelines-file.pdf" rel="noopener noreferrer" target="_blank">
+<a href="assets/pdf/it-internship-guidelines-file.pdf" rel="noopener noreferrer" target="_blank">
 <div class="card hover-shadow">
 <div class="card-body">Internship Syllabus/Guidelines</div>
 </div>
@@ -287,7 +289,7 @@
 <div class="card">
 <h6 class="card-header"><b>Exit Policy</b></h6>
 <div class="card-body">
-<a href="https://it.pccoepune.com/assets/pdf/Exit-Policy-IT-Department-2024-25-Signed.pdf" rel="noopener noreferrer" target="_blank">
+<a href="assets/pdf/exit-policy-it-department-2024-25-signed.pdf" rel="noopener noreferrer" target="_blank">
 <div class="card hover-shadow">
 <div class="card-body">Exit Policy</div>
 </div>
@@ -303,11 +305,11 @@
 
 </main>
 
-<!-- Footer: filled in by assets/js/layout.js -->
+<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
 <div id="site-footer"></div>
 
-<script src="assets/js/layout.js"></script>
 <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/components.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>
