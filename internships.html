@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Internships | PCCOE Information Technology</title>
   <meta name="description" content="Internships - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#035a91">
+  <meta name="theme-color" content="#06162d">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
@@ -22,15 +22,15 @@
   <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: filled in by assets/js/layout.js -->
+<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
 <div id="site-header"></div>
 
 <main id="main-content">
 
   <!-- PAGE TITLE -->
-  <section class="page-banner">
+  <section class="it-page-hero">
     <div class="container">
-      <h1 class="page-banner-title">Internships</h1>
+      <h1 class="it-page-hero-title">Internships</h1>
       <nav aria-label="breadcrumb">
         <ol class="breadcrumb">
           <li class="breadcrumb-item"><a href="index.html">Home</a></li>
@@ -41,17 +41,19 @@
     </div>
   </section>
 
-  <section class="page-body">
+  <section class="it-page-body">
     <div class="container">
       <div class="row g-4">
 
-        <!-- Side menu (links of this menu group): filled in by assets/js/layout.js -->
         <aside class="col-lg-3">
-          <nav class="side-menu" id="side-menu" aria-label="Section menu"></nav>
+          <div class="it-side-stack">
+            <nav id="side-menu" data-sidebar="placements" aria-label="Section menu"></nav>
+            <div id="video-card"></div>
+          </div>
         </aside>
 
         <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 page-content">
+        <div class="col-lg-9 it-content">
 <div class="card">
 <h6 class="card-header text-uppercase"><b>Internship Highlights</b></h6>
 <div class="card-body">
@@ -218,7 +220,7 @@
 <h5 class="card-title">Internship list 2024-25</h5>
 <br/>
 <p>
-<a class="btn btn-primary" href="https://it.pccoepune.com/assets/docs/internship-list-2024-25.pdf" rel="noopener noreferrer" target="_blank">View</a>
+<a class="btn btn-primary" href="assets/pdf/internship-list-2024-25.pdf" rel="noopener noreferrer" target="_blank">View</a>
 </p>
 </div>
 </div>
@@ -284,11 +286,11 @@
 
 </main>
 
-<!-- Footer: filled in by assets/js/layout.js -->
+<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
 <div id="site-footer"></div>
 
-<script src="assets/js/layout.js"></script>
 <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/components.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Student Development and Welfare | PCCOE Information Technology</title>
   <meta name="description" content="Student Development and Welfare - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#035a91">
+  <meta name="theme-color" content="#06162d">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
@@ -22,15 +22,15 @@
   <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: filled in by assets/js/layout.js -->
+<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
 <div id="site-header"></div>
 
 <main id="main-content">
 
   <!-- PAGE TITLE -->
-  <section class="page-banner">
+  <section class="it-page-hero">
     <div class="container">
-      <h1 class="page-banner-title">Student Development and Welfare</h1>
+      <h1 class="it-page-hero-title">Student Development and Welfare</h1>
       <nav aria-label="breadcrumb">
         <ol class="breadcrumb">
           <li class="breadcrumb-item"><a href="index.html">Home</a></li>
@@ -41,17 +41,19 @@
     </div>
   </section>
 
-  <section class="page-body">
+  <section class="it-page-body">
     <div class="container">
       <div class="row g-4">
 
-        <!-- Side menu (links of this menu group): filled in by assets/js/layout.js -->
         <aside class="col-lg-3">
-          <nav class="side-menu" id="side-menu" aria-label="Section menu"></nav>
+          <div class="it-side-stack">
+            <nav id="side-menu" data-sidebar="student" aria-label="Section menu"></nav>
+            <div id="video-card"></div>
+          </div>
         </aside>
 
         <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 page-content">
+        <div class="col-lg-9 it-content">
 <div class="card">
 <h6 class="card-header text-uppercase">
 <b>SDW</b>
@@ -66,10 +68,10 @@
 </h2>
 <div aria-labelledby="webHeading" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapse2">
 <div class="accordion-body">
-<div class="d-flex justify-content-center">
-<div class="col-md-1 mt-2">
+<div class="row g-3 justify-content-center">
+<div class="col-sm-6 col-md-4">
 <div class="card">
-<img alt="..." class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/student-dev-welfare/tanuja-patankar.webp"/>
+<img alt="Student Development and Welfare" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/student-dev-welfare/tanuja-patankar.webp"/>
 <div class="card-body">
 <div class="text-center">
 <p class="card-text"><b>Mrs. Tanuja Patankar</b></p>
@@ -81,10 +83,10 @@
 </div>
 </div>
 </div>
-<div class="d-flex justify-content-around flex-wrap mt-4">
-<div class="col-md-1 mt-4">
+<div class="row g-3 justify-content-center mt-2">
+<div class="col-sm-6 col-md-4 col-lg-3">
 <div class="card">
-<img alt="..." class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/student-dev-welfare/shradha-tawade.webp"/>
+<img alt="Student Development and Welfare" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/student-dev-welfare/shradha-tawade.webp"/>
 <div class="card-body">
 <div class="text-center">
 <p class="card-text"><b>Mrs. Shradha Tawade</b></p>
@@ -95,9 +97,9 @@
 </div>
 </div>
 </div>
-<div class="col-md-1 mt-4">
+<div class="col-sm-6 col-md-4 col-lg-3">
 <div class="card">
-<img alt="..." class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/faculty-profile/radha.webp"/>
+<img alt="Student Development and Welfare" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/faculty-profile/radha.webp"/>
 <div class="card-body">
 <div class="text-center">
 <p class="card-text"><b>Mrs. Radha Deoghare</b></p>
@@ -108,9 +110,9 @@
 </div>
 </div>
 </div>
-<div class="col-md-1 mt-4">
+<div class="col-sm-6 col-md-4 col-lg-3">
 <div class="card">
-<img alt="..." class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/faculty-profile/shwetad.jpg"/>
+<img alt="Student Development and Welfare" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/faculty-profile/shwetad.jpg"/>
 <div class="card-body">
 <div class="text-center">
 <p class="card-text"><b>Mrs. Shweta Devdas</b></p>
@@ -121,7 +123,7 @@
 </div>
 </div>
 </div>
-<div class="col-md-1 mt-4">
+<div class="col-sm-6 col-md-4 col-lg-3">
 <div class="card">
 <img alt="Rohit Tate" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/faculty-profile/rohit-tate.jpg"/>
 <div class="card-body">
@@ -134,9 +136,9 @@
 </div>
 </div>
 </div>
-<div class="col-md-1 mt-4">
+<div class="col-sm-6 col-md-4 col-lg-3">
 <div class="card">
-<img alt="Rohit Tate" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/student-dev-welfare/deepaksir.jpg"/>
+<img alt="Mr. Deepak Wankhedekar" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/student-dev-welfare/deepaksir.jpg"/>
 <div class="card-body">
 <div class="text-center">
 <p class="card-text"><b>Mr. Deepak Wankhedekar</b></p>
@@ -481,11 +483,11 @@
 
 </main>
 
-<!-- Footer: filled in by assets/js/layout.js -->
+<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
 <div id="site-footer"></div>
 
-<script src="assets/js/layout.js"></script>
 <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/components.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>
