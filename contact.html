@@ -42,8 +42,15 @@
 
   <section class="it-page-body">
     <div class="container">
-      <!-- ===== PAGE CONTENT START ===== -->
-      <div class="it-content">
+      <div class="row g-4">
+        <aside class="col-lg-3">
+          <div class="it-side-stack">
+            <nav id="side-menu" data-sidebar="activities" aria-label="Section menu"></nav>
+            <div id="video-card"></div>
+          </div>
+        </aside>
+        <!-- ===== PAGE CONTENT START ===== -->
+        <div class="col-lg-9 it-content">
 <div class="card">
 <h6 class="card-header text-uppercase">Contact us</h6>
 <div class="card-body">
@@ -90,7 +97,7 @@
 <button class="btn btn-info" name="send" type="submit">Send</button>
 </div>
 <br/>
-<div class="status">
+<div class="status mt-3" id="contactStatus" aria-live="polite">
 </div>
 </form></div>
 <div class="col-md-3 text-center">
@@ -110,8 +117,9 @@
 </section>
 </div>
 </div>
+        </div>
+        <!-- ===== PAGE CONTENT END ===== -->
       </div>
-      <!-- ===== PAGE CONTENT END ===== -->
     </div>
   </section>
 
@@ -123,5 +131,26 @@
 <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 <script src="assets/js/components.js"></script>
 <script src="assets/js/main.js"></script>
+<script>
+(function () {
+  var form = document.getElementById('contact-form');
+  var status = document.getElementById('contactStatus');
+  if (!form || !status) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = (document.getElementById('name').value || '').trim();
+    var email = (document.getElementById('email').value || '').trim();
+    var subject = (document.getElementById('subject').value || '').trim() || 'IT Department Enquiry';
+    var message = (document.getElementById('message').value || '').trim();
+    if (!name || !email || !message) {
+      status.innerHTML = '<div class="alert alert-warning mb-0">Please fill in your name, email, and message.</div>';
+      return;
+    }
+    var mailto = 'mailto:Pccoeitdept@gmail.com?subject=' + encodeURIComponent(subject) +
+      '&body=' + encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message);
+    status.innerHTML = '<div class="alert alert-info mb-0">Static site notice: Please send your message directly via your mail client (<a href="' + mailto + '">open email draft to Pccoeitdept@gmail.com</a>).</div>';
+  });
+})();
+</script>
 </body>
 </html>
