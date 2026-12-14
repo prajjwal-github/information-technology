@@ -33,6 +33,7 @@
         <a class="top-nav-link" href="http://www.pccoepune.com/nirf.php" target="_blank" rel="noopener noreferrer">NIRF</a>
         <span class="strip-divider" aria-hidden="true">|</span>
         <a class="top-nav-link" href="https://www.aicte-india.org/feedback/index.php" target="_blank" rel="noopener noreferrer">AICTE Feedback</a>
+
         <div class="access-tools" title="Accessibility Adjustments">
           <button type="button" class="access-btn" id="fontDecrease" title="Decrease Font Size" aria-label="Decrease Font Size">A-</button>
           <button type="button" class="access-btn" id="fontReset" title="Normal Font Size" aria-label="Normal Font Size">A</button>
@@ -44,7 +45,7 @@
   </div>
 </header>
 
-<!-- 2. INSTITUTIONAL BRAND HEADER -->
+<!-- 2. BRAND IDENTITY HEADER -->
 <section class="brand-header" role="banner">
   <div class="container">
     <div class="brand-header-grid">
@@ -53,25 +54,28 @@
           <img src="assets/images/logo/pccoe-logo.webp" alt="PCCOE Logo" class="main-logo-img">
         </a>
       </div>
+
       <div class="brand-text-center">
         <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST's</div>
         <div class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</div>
         <div class="dept-title-text">
           <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
-          <span>DEPARTMENT OF INFORMATION TECHNOLOGY</span>
+          <span>DEPARTMENT OF <span class="dept-highlight-name">INFORMATION TECHNOLOGY</span></span>
         </div>
+
         <div class="accreditation-ribbon">
-          <span class="accreditation-item"><i class="fa-solid fa-award" aria-hidden="true"></i><strong>NBA</strong> Accredited</span>
-          <span class="accreditation-sep" aria-hidden="true">|</span>
-          <span class="accreditation-item"><i class="fa-solid fa-star" aria-hidden="true"></i><strong>NAAC</strong> Accredited with <strong>'A'</strong> Grade</span>
-          <span class="accreditation-sep" aria-hidden="true">|</span>
-          <span class="accreditation-item"><i class="fa-solid fa-building-columns" aria-hidden="true"></i>An <strong>Autonomous</strong> Institute</span>
-          <span class="accreditation-sep" aria-hidden="true">|</span>
-          <span class="accreditation-item"><i class="fa-solid fa-check-double" aria-hidden="true"></i><strong>AICTE</strong> Approved</span>
-          <span class="accreditation-sep" aria-hidden="true">|</span>
-          <span class="accreditation-item"><i class="fa-solid fa-university" aria-hidden="true"></i>Permanently Affiliated to <strong>SPPU</strong>, Pune</span>
+          <span class="accreditation-item"><i class="fa-solid fa-award" aria-hidden="true"></i><span><strong>NBA</strong> Accredited</span></span>
+          <span class="accreditation-sep" aria-hidden="true">&bull;</span>
+          <span class="accreditation-item"><i class="fa-solid fa-star" aria-hidden="true"></i><span><strong>NAAC</strong> Accredited with <strong>'A'</strong> Grade</span></span>
+          <span class="accreditation-sep" aria-hidden="true">&bull;</span>
+          <span class="accreditation-item"><i class="fa-solid fa-building-columns" aria-hidden="true"></i><span>An <strong>Autonomous</strong> Institute</span></span>
+          <span class="accreditation-sep" aria-hidden="true">&bull;</span>
+          <span class="accreditation-item"><i class="fa-solid fa-check-double" aria-hidden="true"></i><span><strong>AICTE</strong> Approved</span></span>
+          <span class="accreditation-sep" aria-hidden="true">&bull;</span>
+          <span class="accreditation-item"><i class="fa-solid fa-university" aria-hidden="true"></i><span>Permanently Affiliated to <strong>SPPU</strong>, Pune</span></span>
         </div>
       </div>
+
       <div class="brand-logo-right">
         <a href="http://pcet.org.in/" target="_blank" rel="noopener noreferrer" class="logo-link" title="PCET Trust Portal">
           <img src="assets/images/logo/pcet-trust-logo.webp" alt="PCET Trust Logo" class="trust-logo-img">
@@ -84,10 +88,26 @@
 <!-- 3. PRIMARY NAVIGATION BAR -->
 <nav class="site-navigation" role="navigation" aria-label="Main Navigation">
   <div class="container nav-container">
+    <!-- Mobile Brand Label (visible <= 992px) -->
+    <a href="index.html" class="mobile-nav-brand">
+      <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
+      <span>PCCOE IT</span>
+    </a>
+
+    <!-- Navigation Links / Mobile Drawer -->
     <div class="nav-links-wrapper" id="mainMenu">
+      <div class="mobile-drawer-header">
+        <span class="mobile-drawer-title">
+          <i class="fa-solid fa-network-wired" aria-hidden="true"></i> Information Technology
+        </span>
+        <button type="button" class="mobile-drawer-close" aria-label="Close Navigation Menu">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+
       <ul class="nav-list">
         <li class="nav-item">
-          <a href="index.html" class="nav-link-btn"><i class="fa-solid fa-house-chimney" aria-hidden="true"></i> HOME</a>
+          <a href="index.html" class="nav-link-btn"><span class="nav-link-inner"><i class="fa-solid fa-house-chimney" aria-hidden="true"></i> HOME</span></a>
         </li>
         <li class="nav-item">
           <a href="#" class="nav-link-btn" role="button" aria-haspopup="true" aria-expanded="false">About us <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i></a>
@@ -179,6 +199,7 @@
       </ul>
     </div>
 
+    <!-- Quick Nav Actions -->
     <div class="nav-actions">
       <button type="button" class="nav-search-btn" data-bs-toggle="modal" data-bs-target="#searchModal" title="Quick Search (Ctrl + K)" aria-label="Quick Search">
         <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
@@ -190,25 +211,3 @@
     </div>
   </div>
 </nav>
-
-<!-- 4. SPOTLIGHT TICKER -->
-<div class="container spotlight-container">
-  <div class="spotlight-wrapper">
-    <div class="spotlight-badge"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Spotlight</div>
-    <div class="spotlight-ticker-viewport">
-      <div class="spotlight-marquee">
-        <div class="ticker-item"><a href="https://www.praxis26.in" target="_blank" rel="noopener noreferrer">Praxis 2026 - Comming Soon &rarr;</a></div>
-        <div class="ticker-item"><a href="assets/images/home/pitch-competition-2026.jpg" target="_blank" rel="noopener noreferrer">Congratulations to TY IT Students on Securing 3rd Place at IEEE Pitch Competition 2026! &rarr;</a></div>
-        <div class="ticker-item"><a href="assets/images/home/first-prize-cih-01.jpeg" target="_blank" rel="noopener noreferrer">Congratulations- First Prize in Centarl India Hackethon(CIH) 3.0) &rarr;</a></div>
-        <div class="ticker-item"><a href="assets/images/home/hustlers.jpg" target="_blank" rel="noopener noreferrer">Heartiest Congratulations to team- The Hustlers! Team secured the 3rd Prize in Round 2 of the InventPitch Competition 2025 by IEEE Pune Section &rarr;</a></div>
-        <div class="ticker-item"><a href="assets/images/home/atharva-deshmukh-international-internship.webp" target="_blank" rel="noopener noreferrer">Heartiest Congratulation To Atharva Deshmukh on International Internship with stipend of 1367 USD &rarr;</a></div>
-        <!-- Duplicate set for seamless marquee loop -->
-        <div class="ticker-item" aria-hidden="true"><a href="https://www.praxis26.in" target="_blank" rel="noopener noreferrer" tabindex="-1">Praxis 2026 - Comming Soon &rarr;</a></div>
-        <div class="ticker-item" aria-hidden="true"><a href="assets/images/home/pitch-competition-2026.jpg" target="_blank" rel="noopener noreferrer" tabindex="-1">Congratulations to TY IT Students on Securing 3rd Place at IEEE Pitch Competition 2026! &rarr;</a></div>
-        <div class="ticker-item" aria-hidden="true"><a href="assets/images/home/first-prize-cih-01.jpeg" target="_blank" rel="noopener noreferrer" tabindex="-1">Congratulations- First Prize in Centarl India Hackethon(CIH) 3.0) &rarr;</a></div>
-        <div class="ticker-item" aria-hidden="true"><a href="assets/images/home/hustlers.jpg" target="_blank" rel="noopener noreferrer" tabindex="-1">Heartiest Congratulations to team- The Hustlers! Team secured the 3rd Prize in Round 2 of the InventPitch Competition 2025 by IEEE Pune Section &rarr;</a></div>
-        <div class="ticker-item" aria-hidden="true"><a href="assets/images/home/atharva-deshmukh-international-internship.webp" target="_blank" rel="noopener noreferrer" tabindex="-1">Heartiest Congratulation To Atharva Deshmukh on International Internship with stipend of 1367 USD &rarr;</a></div>
-      </div>
-    </div>
-  </div>
-</div>
