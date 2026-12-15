@@ -66,7 +66,7 @@ const IT_FACULTY_DATA = [
   {
     "id": 5,
     "title": "Mr. Ramkrishna S. Vadali (Associate Dean MIS - III & Assistant Professor & Head of Systems and IT Support Department)",
-    "name": "Mr. Ramkrishna S. Vadalii",
+    "name": "Mr. Ramkrishna S. Vadali",
     "designation": "Associate Dean MIS - III & Assistant Professor & Head of Systems and IT Support Department",
     "category": "leadership",
     "qualification": "Ph.D. Pursuing, M.S.(CSI),B.E (Comp)",
