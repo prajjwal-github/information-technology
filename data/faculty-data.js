@@ -368,7 +368,7 @@ const IT_FACULTY_DATA = [
     "title": "Dr. R. Venkateswaran",
     "name": "Dr.R.Venkateswaran",
     "designation": "",
-    "category": "assistant",
+    "category": "adjunct",
     "qualification": "",
     "experience": "17+ Years",
     "aoi": "",

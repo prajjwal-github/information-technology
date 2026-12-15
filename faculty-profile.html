@@ -125,6 +125,9 @@
                 <button type="button" class="filter-pill" data-category="assistant">
                   Assistant Professors <span class="pill-count" id="pillAssistCount">20</span>
                 </button>
+                <button type="button" class="filter-pill" data-category="adjunct">
+                  Visiting / Industry <span class="pill-count" id="pillAdjunctCount">1</span>
+                </button>
               </div>
 
               <div class="d-flex align-items-center gap-2">
@@ -229,6 +232,9 @@
       if (cat === 'assistant') {
         return item.category === 'assistant' || /assistant\s+professor/i.test(item.designation || '');
       }
+      if (cat === 'adjunct') {
+        return item.category === 'adjunct';
+      }
       return item.category === cat;
     }
 
@@ -237,7 +243,8 @@
       phd: data.filter(f => /ph\.?\s*d/i.test(f.qualification || '') && !/pur\.?|pursuing/i.test(f.qualification || '')).length,
       leadership: data.filter(f => matchesCategoryFilter(f, 'leadership')).length,
       associate: data.filter(f => matchesCategoryFilter(f, 'associate')).length,
-      assistant: data.filter(f => matchesCategoryFilter(f, 'assistant')).length
+      assistant: data.filter(f => matchesCategoryFilter(f, 'assistant')).length,
+      adjunct: data.filter(f => matchesCategoryFilter(f, 'adjunct')).length
     };
     const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
     setTxt('totalCount', counts.all);
@@ -249,6 +256,7 @@
     setTxt('pillLeadCount', counts.leadership);
     setTxt('pillAssocCount', counts.associate);
     setTxt('pillAssistCount', counts.assistant);
+    setTxt('pillAdjunctCount', counts.adjunct);
 
     function esc(str) {
       return String(str || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

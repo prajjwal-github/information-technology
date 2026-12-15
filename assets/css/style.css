@@ -473,7 +473,7 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  color: rgba(255, 255, 255, 0.92);
+  color: #ffffff;
   font-size: 0.8rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -987,7 +987,7 @@ button {
 }
 
 .sidebar-header.accent {
-  background: linear-gradient(135deg, var(--pccoe-navy) 0%, var(--pccoe-navy-mid) 100%);
+  background: linear-gradient(135deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 100%);
 }
 
 .sidebar-nav-list {
@@ -1149,7 +1149,7 @@ button {
 .block-badge {
   font-size: 0.725rem;
   font-weight: 800;
-  color: var(--pccoe-navy-mid);
+  color: var(--pccoe-navy);
   background: var(--pccoe-navy-subtle);
   border: 1px solid rgba(37, 99, 235, 0.25);
   padding: 3px 10px;
@@ -1312,7 +1312,7 @@ button {
   align-items: center;
   justify-content: center;
   gap: 6px;
-  background: linear-gradient(135deg, var(--pccoe-navy) 0%, var(--pccoe-navy-mid) 100%);
+  background: linear-gradient(135deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 100%);
   color: #ffffff !important;
   font-size: 0.775rem;
   font-weight: 700;
@@ -1641,7 +1641,7 @@ button {
 
 .testi-role {
   font-size: 0.75rem;
-  color: var(--pccoe-navy-mid);
+  color: var(--pccoe-navy);
   font-weight: 700;
   margin-bottom: 10px;
 }
@@ -4619,7 +4619,7 @@ a:hover {
 .content-card-badge {
   font-size: 0.725rem;
   font-weight: 800;
-  color: var(--pccoe-navy-mid);
+  color: var(--pccoe-navy);
   background: var(--pccoe-navy-subtle);
   border: 1px solid rgba(37, 99, 235, 0.25);
   padding: 3px 10px;
@@ -6087,6 +6087,10 @@ body.contrast-high .list-group-item.active span {
   display: inline-block;
 }
 
+.sidebar-card .sidebar-header a {
+  color: #fde047 !important;
+}
+
 .footer-logo-img {
   height: 54px;
   width: 54px;
@@ -6215,6 +6219,61 @@ body.contrast-high .list-group-item.active span {
   background: var(--pccoe-navy-darkest);
   color: var(--pccoe-gold-bright);
   border: 1px solid var(--pccoe-gold-primary);
+}
+
+/* Shared Accordion, Icon Download Action & Gallery Card Polish */
+main .accordion-item {
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md) !important;
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+  box-shadow: var(--shadow-xs);
+}
+
+main .accordion-button {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.96rem;
+  color: var(--pccoe-navy-darkest);
+  background: var(--bg-surface);
+  padding: 0.95rem 1.2rem;
+}
+
+main .accordion-button:not(.collapsed) {
+  color: #ffffff;
+  background: linear-gradient(90deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 100%);
+  box-shadow: inset 0 -2px 0 var(--pccoe-gold-primary);
+}
+
+main .accordion-button:not(.collapsed)::after {
+  filter: brightness(0) invert(1);
+}
+
+main .icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--pccoe-navy-subtle);
+  color: var(--pccoe-navy);
+  flex-shrink: 0;
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+main .icon-btn:hover {
+  background: var(--pccoe-navy);
+  color: #ffffff;
+}
+
+.hover-shadow {
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.hover-shadow:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
 }
 
 @media (prefers-reduced-motion: reduce) {
