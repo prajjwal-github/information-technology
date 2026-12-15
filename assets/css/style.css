@@ -6075,7 +6075,7 @@ body.contrast-high .list-group-item.active span {
 
 
 /* ==========================================================================
-   IT PORTAL EXTENSIONS (Non-conflicting helpers preserving Mayur tokens)
+   SHARED PORTAL EXTENSIONS (Reusable across departments)
    ========================================================================== */
 .nav-link-inner {
   display: inline-flex;
@@ -6110,7 +6110,7 @@ body.contrast-high .list-group-item.active span {
   pointer-events: auto;
 }
 
-/* Scrollable home notice feed when department has 14+ official notices */
+/* Scrollable notice feed when department has a long announcements list */
 .notice-feed.notice-scroll {
   max-height: 360px;
   overflow-y: auto;
@@ -6124,7 +6124,7 @@ body.contrast-high .list-group-item.active span {
   overflow: visible;
 }
 
-/* Wide 1400x500 IT banners: preserve faces without left/right cropping on narrow viewports */
+/* Wide departmental hero banners: preserve faces on narrow viewports */
 @media (max-width: 767.98px) {
   .hero-slider {
     aspect-ratio: 2 / 1;
@@ -6136,16 +6136,34 @@ body.contrast-high .list-group-item.active span {
   }
 }
 
-/* Keep long verbatim alumni testimonials compact in matching 3-column grid without empty card height */
-.testimonials-wrapper .testi-quote {
-  max-height: 185px;
-  overflow-y: auto;
-  scrollbar-width: thin;
-  scrollbar-color: var(--pccoe-navy-mid) var(--pccoe-navy-wash);
-  padding-right: 4px;
+/* Testimonial "Read more" clamp without inner scrollbars */
+.testimonial-modern-card .testi-quote.is-clamped {
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
-/* Course chip cards (Honour & Minor courses on Home) */
+.testi-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--pccoe-navy);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.testi-toggle-btn:hover {
+  color: var(--pccoe-gold-dark);
+  text-decoration: underline;
+}
+
+/* Specialization mini grid & event poster preview button */
 .honours-mini-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -6164,8 +6182,7 @@ body.contrast-high .list-group-item.active span {
   }
 }
 
-/* Event banner hover button */
-.it-event-banner {
+.event-poster-btn {
   position: relative;
   display: block;
   width: 100%;
@@ -6176,16 +6193,16 @@ body.contrast-high .list-group-item.active span {
   box-shadow: var(--shadow-sm);
 }
 
-.it-event-banner img {
+.event-poster-btn img {
   width: 100%;
   transition: transform 0.4s ease;
 }
 
-.it-event-banner:hover img {
+.event-poster-btn:hover img {
   transform: scale(1.03);
 }
 
-.it-event-zoom {
+.event-poster-zoom {
   position: absolute;
   right: 12px;
   bottom: 12px;

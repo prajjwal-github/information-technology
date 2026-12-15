@@ -117,7 +117,10 @@
                   All <span class="pill-count" id="pillAllCount">25</span>
                 </button>
                 <button type="button" class="filter-pill" data-category="leadership">
-                  Leadership &amp; Deans <span class="pill-count" id="pillLeadCount">5</span>
+                  Professors &amp; Deans <span class="pill-count" id="pillLeadCount">5</span>
+                </button>
+                <button type="button" class="filter-pill" data-category="associate">
+                  Associate Professors <span class="pill-count" id="pillAssocCount">2</span>
                 </button>
                 <button type="button" class="filter-pill" data-category="assistant">
                   Assistant Professors <span class="pill-count" id="pillAssistCount">20</span>
@@ -218,11 +221,23 @@
     let activeCategory = 'all';
     let searchText = '';
 
+    function matchesCategoryFilter(item, cat) {
+      if (cat === 'all') return true;
+      if (cat === 'associate') {
+        return item.category === 'associate' || /associate\s+professor/i.test(item.designation || '');
+      }
+      if (cat === 'assistant') {
+        return item.category === 'assistant' || /assistant\s+professor/i.test(item.designation || '');
+      }
+      return item.category === cat;
+    }
+
     const counts = {
       all: data.length,
       phd: data.filter(f => /ph\.?\s*d/i.test(f.qualification || '') && !/pur\.?|pursuing/i.test(f.qualification || '')).length,
-      leadership: data.filter(f => f.category === 'leadership').length,
-      assistant: data.filter(f => f.category === 'assistant').length
+      leadership: data.filter(f => matchesCategoryFilter(f, 'leadership')).length,
+      associate: data.filter(f => matchesCategoryFilter(f, 'associate')).length,
+      assistant: data.filter(f => matchesCategoryFilter(f, 'assistant')).length
     };
     const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
     setTxt('totalCount', counts.all);
@@ -232,6 +247,7 @@
     setTxt('statAssistCount', counts.assistant);
     setTxt('pillAllCount', counts.all);
     setTxt('pillLeadCount', counts.leadership);
+    setTxt('pillAssocCount', counts.associate);
     setTxt('pillAssistCount', counts.assistant);
 
     function esc(str) {
@@ -377,7 +393,7 @@
 
     function applyFilter() {
       const filtered = data.filter(item => {
-        const matchesCategory = activeCategory === 'all' || item.category === activeCategory;
+        const matchesCategory = matchesCategoryFilter(item, activeCategory);
         const hay = `${item.title} ${item.name} ${item.designation} ${item.aoi} ${item.qualification} ${item.email}`.toLowerCase();
         return matchesCategory && (!searchText || hay.includes(searchText));
       });

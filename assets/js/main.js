@@ -1,9 +1,9 @@
 /**
- * PCCOE Department of Information Technology
- * Frontend Logic & Interactivity (aligned with PCCOE Computer Dept + non-conflicting IT helpers)
+ * PCCOE Department Portal
+ * Frontend Logic & Interactivity (reusable across departments)
  */
 
-const itPrefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function initPortalInteractions() {
   if (window.__pccoePortalInteractionsReady || !document.querySelector('.site-navigation')) return;
@@ -11,6 +11,7 @@ function initPortalInteractions() {
   initStickyNav();
   initHeroSlider();
   initTestimonialSlider();
+  initTestimonialReadMore();
   initCounters();
   initMobileNav();
   initBackToTop();
@@ -22,7 +23,6 @@ function initPortalInteractions() {
 
 document.addEventListener('DOMContentLoaded', initPortalInteractions);
 document.addEventListener('pccoe:site-shell-ready', initPortalInteractions);
-document.addEventListener('it:shell-ready', initPortalInteractions);
 
 /* ==========================================================================
    1. STICKY NAV ELEVATION
@@ -77,7 +77,7 @@ function initHeroSlider() {
 
   function startAutoplay() {
     stopAutoplay();
-    if (!itPrefersReducedMotion) {
+    if (!prefersReducedMotion) {
       slideInterval = setInterval(nextSlide, slideDuration);
     }
   }
@@ -151,6 +151,25 @@ function initTestimonialSlider() {
   });
 }
 
+function initTestimonialReadMore() {
+  document.querySelectorAll('.testimonial-modern-card .testi-quote').forEach((quote) => {
+    if (quote.nextElementSibling?.classList.contains('testi-toggle-btn')) return;
+    if ((quote.textContent || '').trim().length <= 360) return;
+    quote.classList.add('is-clamped');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'testi-toggle-btn';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.textContent = 'Read more';
+    btn.addEventListener('click', () => {
+      const collapsed = quote.classList.toggle('is-clamped');
+      btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+      btn.textContent = collapsed ? 'Read more' : 'Read less';
+    });
+    quote.insertAdjacentElement('afterend', btn);
+  });
+}
+
 /* ==========================================================================
    4. ANIMATED KPI COUNTERS (Existing Figures Only)
    ========================================================================== */
@@ -167,7 +186,7 @@ function initCounters() {
     el.textContent = `${prefix}${target}${suffix}`;
   }
 
-  if (itPrefersReducedMotion || !('IntersectionObserver' in window)) {
+  if (prefersReducedMotion || !('IntersectionObserver' in window)) {
     counters.forEach(setFinal);
     return;
   }
@@ -303,7 +322,7 @@ function initBackToTop() {
   }, { passive: true });
 
   btn.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: itPrefersReducedMotion ? 'auto' : 'smooth' });
+    window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
   });
 }
 
@@ -350,11 +369,11 @@ function initAccessibility() {
 }
 
 /* ==========================================================================
-   8. IT-SPECIFIC NOTICE BOARD AUTO-SCROLL & WELCOME POPUP
+   8. NOTICE BOARD AUTO-SCROLL & WELCOME POPUP
    ========================================================================== */
 function initNoticeScroll() {
   const box = document.querySelector('.notice-scroll');
-  if (!box || itPrefersReducedMotion) return;
+  if (!box || prefersReducedMotion) return;
   let paused = false;
   const pause = () => { paused = true; };
   const resume = () => { paused = false; };
@@ -388,7 +407,7 @@ function initWelcomePopup() {
    9. SMOOTH PAGE TRANSITIONS
    ========================================================================== */
 function initPageTransitions() {
-  if (itPrefersReducedMotion) return;
+  if (prefersReducedMotion) return;
   const content = document.querySelector('.main-layout-grid, .page-article, main.container');
 
   document.addEventListener('click', (e) => {

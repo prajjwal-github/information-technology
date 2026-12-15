@@ -1,6 +1,6 @@
 /**
- * Shared PCCOE IT page shell loader (aligned with PCCOE Computer Dept).
- * Header, navigation, footer and video card live in partials/.
+ * Shared PCCOE department portal shell loader (aligned with PCCOE Computer Dept).
+ * Header, navigation, footer, video card, and sidebars load via data-pccoe-* attributes.
  */
 (function () {
   var baseAttrEl = document.querySelector('[data-pccoe-base]');
@@ -23,19 +23,15 @@
     return raw.endsWith('.html') ? raw : raw + '.html';
   }
 
+  function resolveActivePage(currentPage) {
+    var overrideEl = document.querySelector('[data-pccoe-active]');
+    var override = overrideEl ? (overrideEl.getAttribute('data-pccoe-active') || '').toLowerCase().trim() : '';
+    return override || currentPage;
+  }
+
   function setActiveNavigation() {
     var currentPage = currentPageName();
-    var aliases = {
-      'dcoe.html': 'center-of-excellence.html',
-      'iot.html': 'center-of-excellence.html',
-      'itsa-event.html': 'itsa.html',
-      'ieee-core-team.html': 'itsa.html',
-      'codechef-core-team.html': 'itsa.html',
-      'gdgc-core-team.html': 'itsa.html',
-      'mlsc-core-team.html': 'itsa.html',
-      'higher-study-cell-events.html': 'higher-studies.html'
-    };
-    var activePage = aliases[currentPage] || currentPage;
+    var activePage = resolveActivePage(currentPage);
     var links = Array.from(document.querySelectorAll('.site-navigation a.nav-link-btn, .site-navigation a.dropdown-item-link'));
 
     links.forEach(function (link) {
@@ -48,7 +44,8 @@
 
       var linkPage = decodeURIComponent(linkUrl.pathname.split('/').filter(Boolean).pop() || 'index.html').toLowerCase();
       if (!linkPage.endsWith('.html')) linkPage += '.html';
-      var matches = linkPage === activePage || (currentPage === 'index.html' && (href === './' || href === 'index.html'));
+      var matches = linkPage === activePage || linkPage === currentPage ||
+        (currentPage === 'index.html' && (href === './' || href === 'index.html'));
       if (!matches) return;
 
       link.classList.add('active');
@@ -58,18 +55,7 @@
     });
   }
 
-  function markActiveSidebarLinks(container, currentPage) {
-    var aliases = {
-      'dcoe.html': 'center-of-excellence.html',
-      'iot.html': 'center-of-excellence.html',
-      'itsa-event.html': 'itsa.html',
-      'ieee-core-team.html': 'itsa.html',
-      'codechef-core-team.html': 'itsa.html',
-      'gdgc-core-team.html': 'itsa.html',
-      'mlsc-core-team.html': 'itsa.html',
-      'higher-study-cell-events.html': 'higher-studies.html'
-    };
-    var activePage = aliases[currentPage] || currentPage;
+  function markActiveSidebarLinks(container, currentPage, activePage) {
     container.querySelectorAll('a.list-group-item').forEach(function (a) {
       var href = (a.getAttribute('href') || '').split('#')[0].split('/').pop().toLowerCase();
       if (href === currentPage || href === activePage) {
@@ -84,24 +70,18 @@
     if (!slots.length) return;
 
     var currentPage = currentPageName();
-
-    var aliases = {
-      about: 'about us',
-      student: 'student corner'
-    };
-
+    var activePage = resolveActivePage(currentPage);
     var navItems = Array.from(document.querySelectorAll('.site-navigation .nav-item'));
 
     await Promise.all(slots.map(async function (slot) {
       var rawKey = (slot.getAttribute('data-pccoe-sidebar') || '').toLowerCase().trim();
-      var targetName = aliases[rawKey] || rawKey;
 
-      // 1. Match top-level dropdown in partials/site-header.html
       var matchedItem = navItems.find(function (item) {
         var btn = item.querySelector('.nav-link-btn');
         var dropdown = item.querySelector('.nav-dropdown');
         if (!btn || !dropdown) return false;
-        return btn.textContent.trim().toLowerCase() === targetName;
+        var label = btn.textContent.trim().toLowerCase();
+        return label === rawKey || label.indexOf(rawKey + ' ') === 0;
       });
 
       if (matchedItem) {
@@ -123,17 +103,16 @@
             '</h6>' +
             '<div class="list-group list-group-flush">' + linksHtml + '</div>' +
           '</div>';
-        markActiveSidebarLinks(slot, currentPage);
+        markActiveSidebarLinks(slot, currentPage, activePage);
         return;
       }
 
-      // 2. Fallback to partials/sidebar-<section>.html
       var partialPath = 'partials/sidebar-' + rawKey + '.html';
       try {
         var resp = await fetch(new URL(partialPath, siteRoot), { cache: 'no-store' });
         if (!resp.ok) return;
         slot.innerHTML = await resp.text();
-        markActiveSidebarLinks(slot, currentPage);
+        markActiveSidebarLinks(slot, currentPage, activePage);
       } catch (_) {}
     }));
   }
@@ -146,9 +125,9 @@
     setActiveNavigation();
     return loadSidebars();
   }).then(function () {
-    window.__itShellReady = true;
+    window.__pccoeShellReady = true;
     document.dispatchEvent(new CustomEvent('pccoe:site-shell-ready'));
   }).catch(function (error) {
-    console.error('PCCOE IT shared components failed to load.', error);
+    console.error('PCCOE shared components failed to load.', error);
   });
 })();
