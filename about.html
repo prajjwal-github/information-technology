@@ -3,133 +3,132 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>About Department | PCCOE Information Technology</title>
   <meta name="description" content="About Department - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#06162d">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
   <!-- Bootstrap 5 (stored in assets/vendor) -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
-<div id="site-header"></div>
 
-<main id="main-content">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
 
-  <!-- PAGE TITLE -->
-  <section class="it-page-hero">
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="it-page-hero-title">About Department</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item">About us</li>
-          <li class="breadcrumb-item active" aria-current="page">About Department</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span>About us</span>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">About Department</span>
       </nav>
+      <h1 class="page-title">About Department</h1>
+      <p class="page-subtitle">
+        Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.
+      </p>
     </div>
   </section>
 
-  <section class="it-page-body">
-    <div class="container">
-      <div class="row g-4">
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
 
-        <aside class="col-lg-3">
-          <div class="it-side-stack">
-            <nav id="side-menu" data-sidebar="about" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
-
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 it-content">
-<div class="card">
-<h6 class="card-header"><b>ABOUT DEPARTMENT</b></h6>
-<div class="card-body">
-<div class="row">
-<div class="col-12 text-justify">
-<strong>Information Technology</strong> Course, initiated in 2001 with a vision to develop high quality Information Technology professional through Quality Education and dedicated faculty, now aspires to become a front-runner in the western region in preparing Information Technology Engineers with academic excellence and research skills empowering their roles in technology and society. The Information Technology Department has well established state of the art computer laboratories and class rooms equipped with modern teaching aids and computing facilities. It is a measure of its success that in a short span of time, the institution gives out a promise of attaining excellence and keeping abreast of latest technological developments around, for utility thereon.
-               <br/> <br/>
-               Department has the competent Faculty and dedicated Staff do work hard to groom the technical and overall personality of students through meticulously planned, outcome based curriculum delivery with co-curricular and extra-curricular enjoyable learning activities.
-              </div>
-</div>
-</div>
-</div>
-<br/>
-<div class="card">
-<h6 class="card-header"><b>OVERVIEW OF THE DEPARTMENT</b></h6>
-<div class="card-body">
-<div class="row">
-<div class="col-12">
-<h6 class="card-title"><i aria-hidden="true" class="fa fa-chevron-circle-right"></i>
-                  Year of Establishment</h6>
-<ul>
-<div class="table-responsive"><table class="table">
-<tbody><tr>
-<td>
-                               UG
-                            </td>
-<td>
-                                2019 (Intake: <span data-counter="120">120</span>)
-                            </td>
-</tr>
-<tr>
-<td>
-                               PG (M. Tech. IT)
-                            </td>
-<td>
-                                2020 (Intake : <span data-counter="24">24</span>)
-                            </td>
-</tr>
-<tr>
-<td>
-                               PG (M. Tech. AI-DS)
-                            </td>
-<td>
-                                2022 (Intake : <span data-counter="18">18</span>)
-                            </td>
-</tr>
-</tbody></table></div>
-</ul>
-<h6 class="card-title"><i aria-hidden="true" class="fa fa-chevron-circle-right"></i>
-                  DTE Code</h6>
-<ul>
-<li>6175</li>
-</ul>
-<h6 class="card-title"><i aria-hidden="true" class="fa fa-chevron-circle-right"></i>
-                  Affiliated to </h6>
-<ul>
-<li>Savitribai Phule Pune University, Pune.</li>
-</ul>
-</div>
-</div>
-</div>
-</div>
+      <aside class="col-lg-3 col-md-4" aria-label="About Us Navigation">
+        <div>
+          <div data-pccoe-sidebar="about"></div>
+          <div data-pccoe-video></div>
         </div>
-        <!-- ===== PAGE CONTENT END ===== -->
+      </aside>
 
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+        <div class="page-article">
+
+          <article class="content-card">
+            <div class="content-card-header">
+              <h2 class="content-card-title"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> ABOUT DEPARTMENT</h2>
+              <span class="content-card-badge">Since 2001</span>
+            </div>
+            <p class="lead-paragraph text-justify">
+              <strong>Information Technology</strong> Course, initiated in 2001 with a vision to develop high quality Information Technology professional through Quality Education and dedicated faculty, now aspires to become a front-runner in the western region in preparing Information Technology Engineers with academic excellence and research skills empowering their roles in technology and society. The Information Technology Department has well established state of the art computer laboratories and class rooms equipped with modern teaching aids and computing facilities. It is a measure of its success that in a short span of time, the institution gives out a promise of attaining excellence and keeping abreast of latest technological developments around, for utility thereon.
+            </p>
+            <p class="lead-paragraph text-justify mb-0">
+              Department has the competent Faculty and dedicated Staff do work hard to groom the technical and overall personality of students through meticulously planned, outcome based curriculum delivery with co-curricular and extra-curricular enjoyable learning activities.
+            </p>
+          </article>
+
+          <article class="content-card">
+            <div class="content-card-header">
+              <h2 class="content-card-title"><i class="fa-solid fa-list-check" aria-hidden="true"></i> OVERVIEW OF THE DEPARTMENT</h2>
+              <span class="content-card-badge">DTE Code: 6175</span>
+            </div>
+
+            <div class="info-pane mb-4">
+              <h3 class="info-pane-title">
+                <i class="fa-solid fa-chevron-circle-right" aria-hidden="true"></i> Year of Establishment
+              </h3>
+              <div class="dab-table-wrap">
+                <table class="dab-table">
+                  <tbody>
+                    <tr>
+                      <td>UG</td>
+                      <td>2019 (Intake: 120)</td>
+                    </tr>
+                    <tr>
+                      <td>PG (M. Tech. IT)</td>
+                      <td>2020 (Intake : 24)</td>
+                    </tr>
+                    <tr>
+                      <td>PG (M. Tech. AI-DS)</td>
+                      <td>2022 (Intake : 18)</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="overview-details-grid">
+              <div class="info-pane">
+                <h3 class="info-pane-title"><i class="fa-solid fa-chevron-circle-right" aria-hidden="true"></i> DTE Code</h3>
+                <ul class="spec-list">
+                  <li class="spec-item"><i class="fa-solid fa-id-card" aria-hidden="true"></i> <div><strong>6175</strong></div></li>
+                </ul>
+              </div>
+              <div class="info-pane">
+                <h3 class="info-pane-title"><i class="fa-solid fa-chevron-circle-right" aria-hidden="true"></i> Affiliated to</h3>
+                <ul class="spec-list">
+                  <li class="spec-item"><i class="fa-solid fa-university" aria-hidden="true"></i> <div>Savitribai Phule Pune University, Pune.</div></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+        </div>
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
+  </main>
 
-</main>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
-<div id="site-footer"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
