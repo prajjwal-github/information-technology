@@ -3,76 +3,76 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>Internships | PCCOE Information Technology</title>
   <meta name="description" content="Internships - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#06162d">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-  <!-- Bootstrap 5 (stored in assets/vendor) -->
+  <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
-<div id="site-header"></div>
 
-<main id="main-content">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
 
-  <!-- PAGE TITLE -->
-  <section class="it-page-hero">
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="it-page-hero-title">Internships</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item">Placements</li>
-          <li class="breadcrumb-item active" aria-current="page">Internships</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span>Placements</span>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">Internships</span>
       </nav>
+      <h1 class="page-title">Internships</h1>
+      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
     </div>
   </section>
 
-  <section class="it-page-body">
-    <div class="container">
-      <div class="row g-4">
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
 
-        <aside class="col-lg-3">
-          <div class="it-side-stack">
-            <nav id="side-menu" data-sidebar="placements" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
+      <aside class="col-lg-3 col-md-4" aria-label="Placements Navigation">
+        <div>
+          <div data-pccoe-sidebar="placements"></div>
+          <div data-pccoe-video></div>
+        </div>
+      </aside>
 
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 it-content">
-<div class="card">
-<h6 class="card-header text-uppercase"><b>Internship Highlights</b></h6>
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>Internship Highlights</b></h2>
 <div class="card-body">
-<div class="row">
+<div class="row g-3">
 <div class="col-md-12">
-<div class="card hover-shadow">
-<div class="text-center"><img alt="International Internship" class="img-fluid" loading="lazy" src="assets/images/internships/atharva-deshmukh-international-internship.webp"/></div>
+<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
+<div class="text-center"><img alt="International Internship" class="img-fluid" loading="lazy" src="assets/images/internships/atharva-deshmukh-international-internship.webp"></div>
 </div>
 </div>
 </div>
-<div class="row">
+<div class="row g-3">
 <div class="col-md-12">
-<div class="card hover-shadow">
-<img alt="International Internship" class="img-fluid" loading="lazy" src="assets/images/internships/assets-images-international-internship.webp"/>
+<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
+<img alt="International Internship" class="img-fluid" loading="lazy" src="assets/images/internships/assets-images-international-internship.webp">
 </div>
 </div>
 </div>
-<div class="row">
-<div class="col-md-4 card hover-shadow border">
+<div class="row g-3">
+<div class="col-md-4 card hover-shadow border shadow-sm border-0 h-100 overflow-hidden">
 <div class="card-body">
 <div class="text-center">
 <h5 class="card-title">Suyash Nehete</h5>
@@ -81,7 +81,7 @@
 </div>
 </div>
 </div>
-<div class="col-md-4 card hover-shadow border">
+<div class="col-md-4 card hover-shadow border shadow-sm border-0 h-100 overflow-hidden">
 <div class="card-body">
 <div class="text-center">
 <h5 class="card-title">Rutuja More</h5>
@@ -90,7 +90,7 @@
 </div>
 </div>
 </div>
-<div class="col-md-4 card hover-shadow border">
+<div class="col-md-4 card hover-shadow border shadow-sm border-0 h-100 overflow-hidden">
 <div class="card-body">
 <div class="text-center">
 <h5 class="card-title">Rahul Badgujar</h5>
@@ -100,8 +100,8 @@
 </div>
 </div>
 </div>
-<br/>
-<div class="row table-responsive">
+<br>
+<div class="row table-responsive g-3">
 <table class="table align-middle mb-0 bg-white table-hover table-bordered table-striped">
 <thead>
 <tr>
@@ -207,18 +207,18 @@
 </div>
 </div>
 </div>
-<div class="card">
-<h6 class="card-header text-uppercase"><b>
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>
                 List of Internship
-              </b></h6>
+              </b></h2>
 <div class="card-body">
-<div class="row">
+<div class="row g-3">
 <div class="col-md-4">
-<div class="card hover-shadow border border-dark">
+<div class="card hover-shadow border border-dark shadow-sm border-0 h-100 overflow-hidden">
 <div class="card-body">
 <div class="text-center">
 <h5 class="card-title">Internship list 2024-25</h5>
-<br/>
+<br>
 <p>
 <a class="btn btn-primary" href="assets/pdf/internship-list-2024-25.pdf" rel="noopener noreferrer" target="_blank">View</a>
 </p>
@@ -229,68 +229,65 @@
 </div>
 </div>
 </div>
-<div class="card">
-<h6 class="card-header">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header bg-info text-white text-uppercase py-3 px-4 m-0 h6">
 <b>
                 INDUSTRIAL INSTITUTE INTERACTION
               </b>
-</h6>
+</h2>
 <div class="card-body">
 </div>
 <section id="marquee">
 <div class="container">
 <div class="pic-container">
 <div class="pic">
-<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/cap-gem.png"/>
+<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/cap-gem.png">
 </div>
 <div class="pic">
-<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/directi.png"/>
+<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/directi.png">
 </div>
 <div class="pic">
-<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/amazon-png21.png"/>
+<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/amazon-png21.png">
 </div>
 <div class="pic">
-<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/accenture.png"/>
+<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/accenture.png">
 </div>
 <div class="pic">
-<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/yardi.png"/>
+<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/yardi.png">
 </div>
 <div class="pic">
-<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/tcs-logo.png"/>
+<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/tcs-logo.png">
 </div>
 <div class="pic">
-<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/vmware.png"/>
+<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/vmware.png">
 </div>
 <div class="pic">
-<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/schlumberger.png"/>
+<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/schlumberger.png">
 </div>
 <div class="pic">
-<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/morgan.png"/>
+<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/morgan.png">
 </div>
 <div class="pic">
-<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/ibm.png"/>
+<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/ibm.png">
 </div>
 <div class="pic">
-<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/quantiphi.png"/>
+<img alt="img" class="img-fluid" loading="lazy" src="assets/images/placements/quantiphi.png">
 </div>
 </div>
 </div>
 </section>
 </div>
-        </div>
-        <!-- ===== PAGE CONTENT END ===== -->
-
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
+  </main>
 
-</main>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
-<div id="site-footer"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
