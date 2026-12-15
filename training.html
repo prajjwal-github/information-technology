@@ -3,63 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>Industrial Visit &amp; Training Program | PCCOE Information Technology</title>
-  <meta name="description" content="Industrial Visit &amp; Training Program - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#06162d">
+  <meta name="description" content="Industrial Visit &amp;amp; Training Program - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-  <!-- Bootstrap 5 (stored in assets/vendor) -->
+  <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
-<div id="site-header"></div>
 
-<main id="main-content">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
 
-  <!-- PAGE TITLE -->
-  <section class="it-page-hero">
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="it-page-hero-title">Industrial Visit &amp; Training Program</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item">Placements</li>
-          <li class="breadcrumb-item active" aria-current="page">Industrial Visit &amp; Training Program</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span>Placements</span>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">Industrial Visit &amp; Training Program</span>
       </nav>
+      <h1 class="page-title">Industrial Visit &amp; Training Program</h1>
+      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
     </div>
   </section>
 
-  <section class="it-page-body">
-    <div class="container">
-      <div class="row g-4">
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
 
-        <aside class="col-lg-3">
-          <div class="it-side-stack">
-            <nav id="side-menu" data-sidebar="placements" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
+      <aside class="col-lg-3 col-md-4" aria-label="Placements Navigation">
+        <div>
+          <div data-pccoe-sidebar="placements"></div>
+          <div data-pccoe-video></div>
+        </div>
+      </aside>
 
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 it-content">
-<div class="card">
-<h6 class="card-header text-uppercase">
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>Industrial Visit</b>
-</h6>
+</h2>
 </div>
-<br/>
+
 <div class="accordion" id="accordionExample">
 <div class="accordion-item">
 <h2 class="accordion-header">
@@ -80,29 +80,29 @@
 </ol>
 <p></p>
 <div class="d-flex flex-wrap container-fluid mb-5 mt-2">
-<div class="card m-2">
+<div class="card m-2 shadow-sm border-0 mb-4 overflow-hidden">
 <a href="assets/images/training/screenshot-2024-03-12-at-2-38-32-pm.webp" target="_blank">
-<img alt="Parent Teacher Meet" class="card-img-top img-fluid" loading="lazy" src="assets/images/training/screenshot-2024-03-12-at-2-38-32-pm.webp"/></a>
+<img alt="Parent Teacher Meet" class="card-img-top img-fluid" loading="lazy" src="assets/images/training/screenshot-2024-03-12-at-2-38-32-pm.webp"></a>
 </div>
-<div class="card m-2">
+<div class="card m-2 shadow-sm border-0 mb-4 overflow-hidden">
 <a href="assets/images/training/screenshot-2024-03-12-at-2-38-43-pm.webp" target="_blank">
-<img alt="Parent Teacher Meet" class="card-img-top img-fluid" loading="lazy" src="assets/images/training/screenshot-2024-03-12-at-2-38-43-pm.webp"/></a>
+<img alt="Parent Teacher Meet" class="card-img-top img-fluid" loading="lazy" src="assets/images/training/screenshot-2024-03-12-at-2-38-43-pm.webp"></a>
 </div>
-<div class="card m-2">
+<div class="card m-2 shadow-sm border-0 mb-4 overflow-hidden">
 <a href="assets/images/training/screenshot-2024-03-12-at-2-38-55-pm.webp" target="_blank">
-<img alt="Parent Teacher Meet" class="card-img-top img-fluid" loading="lazy" src="assets/images/training/screenshot-2024-03-12-at-2-38-55-pm.webp"/></a>
+<img alt="Parent Teacher Meet" class="card-img-top img-fluid" loading="lazy" src="assets/images/training/screenshot-2024-03-12-at-2-38-55-pm.webp"></a>
 </div>
 </div>
 <strong>Details of Journey:</strong><p>
                             Industrial visit was organised on 11th January, 2024 to ThinkNEXT Technologies Pvt. Ltd. located in Sector 65, Mohali(Chandigarh) industrial Estate for the students of Third Year of Information Technology. Totally 45 students along with 2 faculty and 1 Technical staff were there in the journey.</p>
-<br/>
+<br>
 <strong>Company Profile</strong> <p>
 ThinkNEXT Technologies Private Limited, Mohali (Chandigarh) is an ISO 9001:2015 certified company. ThinkNEXT is approved from Ministry of Corporate Affairs and registered under Companies Act 1956.
 ThinkNEXT deals in Web designing, Web development, Digital Marketing, Mobile Apps, University/College/School ERP Software, Embedded/IoT Products, TechSmart Classes, Android Mobile Apps development, Bulk SMS, Voice SMS (sms5.thinknext.co.in), Biometric Time Attendance etc. ThinkNEXT Technologies provides IT/Electronics solutions using latest technologies e.g. Smart Card (Contact Type, Contactless), NFC, Biometrics, GPS, Barcode, RFID, SMS, Auto SMS (Shortcode), Android, Cloud Computing, Web, Windows and Mobile based technologies. ThinkNEXT has its numerous clients across the globe.
 ThinkNEXT is Google Partner for Google Adwords, Bing Ads Accredited, Hubspot Inbound and Email Marketing, Facebook Blueprint Certified, Microsoft Bing Ads Accredited Company. ThinkNEXT has wide expertise in .NET, Crystal Reports, Java, PHP, Android, Databases (SQL Server/MySQL), Networking etc. ThinkNEXT has its own multiple Smart Card printing, smart card encoding and barcode label printing machines to provide better and effective customer support solutions.
 ThinkNEXT has its sister concerns/associate partners RBH Solutions (Embedded System Products and Industrial Automation using PLC SCADA).
                                         </p>
-<br/>
+<br>
 <strong>Brief description of the industrial visit</strong>
 <p>
                                 During our industrial visit to ThinkNEXT in Chandigarh, Mr. Munish graciously welcomed us and provided a comprehensive overview of their industry. He began by highlighting the achievements of ThinkNEXT, shedding light on their significant milestones and contributions to their respective field. This set the stage for a deeper understanding of their operations and ethos.
@@ -115,22 +115,19 @@ As our visit drew to a close, Mr. Munish graciously arranged for a group photo w
 </div>
 </div>
 </div>
-<br/>
+<br>
 </div>
-        </div>
-        <!-- ===== PAGE CONTENT END ===== -->
-
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
+  </main>
 
-</main>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
-<div id="site-footer"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

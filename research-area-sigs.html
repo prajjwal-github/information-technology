@@ -3,87 +3,80 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>Research Areas - SIGs | PCCOE Information Technology</title>
   <meta name="description" content="Research Areas - SIGs - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#06162d">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
   <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
-<div id="site-header"></div>
 
-<main id="main-content">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
 
-  <!-- PAGE TITLE -->
-  <section class="it-page-hero">
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="it-page-hero-title">Research Areas - SIGs</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item">Research</li>
-          <li class="breadcrumb-item active" aria-current="page">Research Areas - SIGs</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span>Research</span>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">Research Areas - SIGs</span>
       </nav>
+      <h1 class="page-title">Research Areas - SIGs</h1>
+      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
     </div>
   </section>
 
-  <section class="it-page-body">
-    <div class="container">
-      <div class="row g-4">
-        <aside class="col-lg-3">
-          <div class="it-side-stack">
-            <nav id="side-menu" data-sidebar="research" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
 
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 it-content">
-<div class="card">
+      <aside class="col-lg-3 col-md-4" aria-label="Research Navigation">
+        <div>
+          <div data-pccoe-sidebar="research"></div>
+          <div data-pccoe-video></div>
+        </div>
+      </aside>
 
-                        <h6 class="card-header  text-uppercase"><b>
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+
+                        <h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>
 
 
 
                                 Research And Innovation Coordinator
 
-                            </b></h6>
+                            </b></h2>
 
                         
 
-                        <div class="card d-flex">
+                        <div class="card d-flex shadow-sm border-0 h-100 overflow-hidden">
 
                         <div class="card-body">
 
-                            <div class="row">
+                            <div class="row g-3">
 
                                 <div class="col-md-4">
 
-                                    <div class="card">
+                                    <div class="card shadow-sm border-0 h-100 overflow-hidden">
 
-                                        <img
-
-                                                src="assets/images/research-area-sigs/maya-bembde.jpg"
-
-                                                class="card-img-top "
-
-                                                style="display: block; margin-left: auto; margin-right: auto; height: 200px; object-fit : contain;"
-
-                                                alt="Research Areas - SIGs">
+                                        <img src="assets/images/research-area-sigs/maya-bembde.jpg" class="card-img-top " style="display: block; margin-left: auto; margin-right: auto; height: 200px; object-fit : contain;" alt="Research Areas - SIGs">
 
                                         <div class="card-body">
 
@@ -101,7 +94,7 @@
 
 </b>
 
-                                                    <br />
+                                                    <br>
 
                                                     (Information Technology Department)
 
@@ -109,7 +102,7 @@
 
             Contact: 8888541015
 
-                                                    <br />
+                                                    <br>
 
                                                     Email: maya.bembde@pccoepune.org
 
@@ -129,9 +122,9 @@
 
                                     <p style="margin: 20px 0;">
 
-                                        Being a R & D (Research & Development) coordinator of the Information Technology Department, I'd like to take this chance to expose you to the Department's R&D culture.
+                                        Being a R & D (Research & Development) coordinator of the Information Technology Department, I'd like to take this chance to expose you to the Department's R&D; culture.
 
-R & D is essential to any educational institution. Research and development produces novel concepts and applications that are useful to society.  All facets of society are now occupied by several disciplines, such as networks, information security, artificial intelligence, machine learning, blockchain, computer vision, Augmented Reality etc. We teachers take on a responsibility to mold our students' potential through various channels since we think they have enormous innovative potential. Through various R&D cell-led initiatives, we always place a priority on encouraging students to develop their research skills and innovative thinking. Special interest groups (SIGs) have been developed to cooperate research among academics and students with similar research interests in order to promote the culture of continuous learning. To provide teachers and students with the most recent technological capabilities, these SIGs sponsor various workshops and training sessions.
+R & D is essential to any educational institution. Research and development produces novel concepts and applications that are useful to society.  All facets of society are now occupied by several disciplines, such as networks, information security, artificial intelligence, machine learning, blockchain, computer vision, Augmented Reality etc. We teachers take on a responsibility to mold our students' potential through various channels since we think they have enormous innovative potential. Through various R&D; cell-led initiatives, we always place a priority on encouraging students to develop their research skills and innovative thinking. Special interest groups (SIGs) have been developed to cooperate research among academics and students with similar research interests in order to promote the culture of continuous learning. To provide teachers and students with the most recent technological capabilities, these SIGs sponsor various workshops and training sessions.
 
                                     </p>
 
@@ -163,19 +156,19 @@ R & D is essential to any educational institution. Research and development prod
 
 
 
-                    <div class="card">
+                    <div class="card shadow-sm border-0 mb-4 overflow-hidden">
 
-                        <h6 class="card-header  text-uppercase"><b>Artificial Intelligence and Machine
+                        <h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>Artificial Intelligence and Machine
 
-                                Learning (AI & ML)</b></h6>
+                                Learning (AI & ML)</b></h2>
 
                         <div class="card-body">
 
-                            <div class="row">
+                            <div class="row g-3">
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -189,7 +182,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -205,7 +198,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -219,7 +212,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -235,7 +228,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -251,7 +244,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -273,19 +266,19 @@ R & D is essential to any educational institution. Research and development prod
 
                     </div>
 
-                    <div class="card">
+                    <div class="card shadow-sm border-0 mb-4 overflow-hidden">
 
-                        <h6 class="card-header  text-uppercase"><b>Computer Network and
+                        <h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>Computer Network and
 
-                                Security(CNS)</b></h6>
+                                Security(CNS)</b></h2>
 
                         <div class="card-body">
 
-                            <div class="row">
+                            <div class="row g-3">
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -299,7 +292,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -315,7 +308,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -329,7 +322,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -343,7 +336,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -359,7 +352,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -375,7 +368,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -391,7 +384,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                 <div class="col-md-6">
 
-                                    <div class="card hover-shadow">
+                                    <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="card-body">
 
@@ -413,17 +406,17 @@ R & D is essential to any educational institution. Research and development prod
 
                     </div>
 
-                    <div class="card">
+                    <div class="card shadow-sm border-0 mb-4 overflow-hidden">
 
-                        <h6 class="card-header  text-uppercase"><b>Team Members</b></h6>
+                        <h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>Team Members</b></h2>
 
                         <div class="card-body">
 
-                            <div class="row">
+                            <div class="row g-3">
 
                                 <div class="col-md-6">
 
-                                    <div class="card">
+                                    <div class="card shadow-sm border-0 h-100 overflow-hidden">
 
                                         <h6 class="card-header  text-uppercase"><b>Artificial
 
@@ -433,15 +426,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://roshaniraut531.wixsite.com/roshaniraut"
-
-                                                                    target="_blank">
+                                                                <a href="https://roshaniraut531.wixsite.com/roshaniraut" target="_blank">
 
                                                                     Dr Roshani Raut (Convener)
 
@@ -457,15 +448,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://sites.google.com/view/dr-rajesh-phursule"
-
-                                                                    target="_blank">
+                                                                <a href="https://sites.google.com/view/dr-rajesh-phursule" target="_blank">
 
                                                                     Dr Rajesh Phursule (Secretary)
 
@@ -481,15 +470,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://sites.google.com/view/jaya-dewan"
-
-                                                                    target="_blank">
+                                                                <a href="https://sites.google.com/view/jaya-dewan" target="_blank">
 
                                                                     Dr. Jaya H. Dewan
 
@@ -505,15 +492,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://sites.google.com/pccoepune.org/sandhya-waghere/"
-
-                                                                    target="_blank">
+                                                                <a href="https://sites.google.com/pccoepune.org/sandhya-waghere/" target="_blank">
 
                                                                     Mrs. Sandhya Waghere
 
@@ -529,15 +514,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://sites.google.com/view/tanuja-patankar"
-
-                                                                    target="_blank">
+                                                                <a href="https://sites.google.com/view/tanuja-patankar" target="_blank">
 
                                                                     Mrs. Tanuja Patankar
 
@@ -555,15 +538,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://sites.google.com/view/babita-jane"
-
-                                                                    target="_blank">
+                                                                <a href="https://sites.google.com/view/babita-jane" target="_blank">
 
                                                                     Mrs. Babita Jane
 
@@ -579,15 +560,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://sites.google.com/view/ashviniladekar"
-
-                                                                    target="_blank">
+                                                                <a href="https://sites.google.com/view/ashviniladekar" target="_blank">
 
                                                                     Mrs. Ashwini Ladekar
 
@@ -633,15 +612,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://sites.google.com/view/drgulbaksheejdharmale"
-
-                                                                    target="_blank">
+                                                                <a href="https://sites.google.com/view/drgulbaksheejdharmale" target="_blank">
 
                                                                     Dr. Gulbakshi Dharmale
 
@@ -703,15 +680,13 @@ R & D is essential to any educational institution. Research and development prod
 
 
 
-                                            <div class="card hover-shadow">
+                                            <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                 <div class="card-body">
 
                                                     <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                            <a href="https://sites.google.com/view/sapanakolambe/home"
-
-                                                                target="_blank">
+                                                            <a href="https://sites.google.com/view/sapanakolambe/home" target="_blank">
 
                                                                 Mrs. Sapana A. Kolambe
 
@@ -723,7 +698,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                             </div>
 
-                                            <div class="card hover-shadow">
+                                            <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                 <div class="card-body">
 
@@ -763,15 +738,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             
 
-                                            <div class="card hover-shadow">
+                                            <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                 <div class="card-body">
 
                                                     <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                            <a href="https://sites.google.com/view/rakhispagar/bio"
-
-                                                                target="_blank">
+                                                            <a href="https://sites.google.com/view/rakhispagar/bio" target="_blank">
 
                                                                 
 
@@ -785,7 +758,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                             </div>
 
-                                            <div class="card hover-shadow">
+                                            <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                 <div class="card-body">
 
@@ -829,7 +802,7 @@ R & D is essential to any educational institution. Research and development prod
 
                                 <div class="col-md-6">
 
-                                    <div class="card">
+                                    <div class="card shadow-sm border-0 h-100 overflow-hidden">
 
                                         <h6 class="card-header  text-uppercase"><b>Computer Network
 
@@ -837,19 +810,17 @@ R & D is essential to any educational institution. Research and development prod
 
                                         <div class="card-body">
 
-                                        <div class="card hover-shadow">
+                                        <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                         <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://sites.google.com/view/dr-maya-s-bembde/home"
-
-                                                                    target="_blank">
+                                                                <a href="https://sites.google.com/view/dr-maya-s-bembde/home" target="_blank">
 
                                                                     Dr Maya S. Bembde (Convener)
 
@@ -865,15 +836,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://sites.google.com/pccoepune.org/radhadeoghare/home"
-
-                                                                    target="_blank">
+                                                                <a href="https://sites.google.com/pccoepune.org/radhadeoghare/home" target="_blank">
 
                                                                     Prof. Radha Deoghare (Secretary)
 
@@ -889,15 +858,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://sonalidpatil.com"
-
-                                                                    target="_blank">
+                                                                <a href="https://sonalidpatil.com" target="_blank">
 
                                                                     Dr. Sonali Patil
 
@@ -913,15 +880,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://sites.google.com/view/dr-jayashree-katti/?pli=1"
-
-                                                                    target="_blank">
+                                                                <a href="https://sites.google.com/view/dr-jayashree-katti/?pli=1" target="_blank">
 
                                                                     Dr. Jayashree Katti
 
@@ -937,15 +902,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://sites.google.com/pccoepune.org/ramkrishna-vadali"
-
-                                                                    target="_blank">
+                                                                <a href="https://sites.google.com/pccoepune.org/ramkrishna-vadali" target="_blank">
 
                                                                     Dr. Ramkrishna S. Vadali
 
@@ -963,15 +926,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://sites.google.com/view/mrsrohinipise"
-
-                                                                    target="_blank">
+                                                                <a href="https://sites.google.com/view/mrsrohinipise" target="_blank">
 
                                                                     Prof. Rohini Pise
 
@@ -987,15 +948,13 @@ R & D is essential to any educational institution. Research and development prod
 
                                             <div class="col-md-12">
 
-                                                <div class="card hover-shadow">
+                                                <div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
 
                                                     <div class="card-body">
 
                                                         <span><b><i class="fas fa-check"></i>&nbsp;&nbsp;
 
-                                                                <a href="https://shradhatawde.netlify.app/"
-
-                                                                    target="_blank">
+                                                                <a href="https://shradhatawde.netlify.app/" target="_blank">
 
                                                                     Prof. Shraddha Tawade
 
@@ -1030,19 +989,17 @@ R & D is essential to any educational institution. Research and development prod
 
 
             </div>
-        </div>
-        <!-- ===== PAGE CONTENT END ===== -->
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
+  </main>
 
-</main>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
-<div id="site-footer"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

@@ -3,93 +3,96 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>HOD Desk | PCCOE Information Technology</title>
   <meta name="description" content="HOD Desk - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#06162d">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-  <!-- Bootstrap 5 (stored in assets/vendor) -->
+  <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
-<div id="site-header"></div>
 
-<main id="main-content">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
 
-  <!-- PAGE TITLE -->
-  <section class="it-page-hero">
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="it-page-hero-title">HOD Desk</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item">About us</li>
-          <li class="breadcrumb-item active" aria-current="page">HOD Desk</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span>About us</span>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">HOD Desk</span>
       </nav>
+      <h1 class="page-title">HOD Desk</h1>
+      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
     </div>
   </section>
 
-  <section class="it-page-body">
-    <div class="container">
-      <div class="row g-4">
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
 
-        <aside class="col-lg-3">
-          <div class="it-side-stack">
-            <nav id="side-menu" data-sidebar="about" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
-
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 it-content">
-<div class="card">
-<h6 class="card-header text-uppercase">MESSAGE FROM HONORABLE HOD</h6>
-<div class="card-body">
-<div class="row">
-<div class="col-md-4">
-<div class="card">
-<img alt="HOD Desk" class="card-img-top hover-shadow img-cover img-fluid" loading="lazy" src="assets/images/hod/dr-jayashree-katti.jpg"/>
-<div class="card-body">
-<h5 class="card-title"><div class="text-center">Dr. Jayashree V. Katti</div></h5>
-<p class="card-text">
-</p><div class="text-center"> Head of IT Department</div>
-<p></p>
-</div>
-</div>
-</div>
-<br/>
-<div class="col-md-8 text-justify">
-<p>The Department of Information Technology at Pimpri Chinchwad College of Engineering (PCCoE) focuses on producing globally competent IT professionals. The department emphasizes quality education, research, and innovation. It offers excellent resources to address technological needs, including highly qualified faculty and state-of-the-art infrastructure. Emphasizing a student-centric approach, the department fosters overall personality development through diverse co-curricular and extracurricular activities under reputed professional chapters and clubs. It fosters industry-academia collaboration, preparing students for emerging technologies like ARVR, Deep Learning, IoT, and cloud computing. The department also contributes to societal development through initiatives aligned with Sustainable Development Goals. With a strong focus on excellence, the IT department ensures students are equipped to address real-world challenges and excel in their careers.</p>
-</div>
-</div>
-</div>
-</div>
+      <aside class="col-lg-3 col-md-4" aria-label="About Navigation">
+        <div>
+          <div data-pccoe-sidebar="about"></div>
+          <div data-pccoe-video></div>
         </div>
-        <!-- ===== PAGE CONTENT END ===== -->
+      </aside>
 
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+        <section class="content-card mb-4">
+          <div class="content-card-header">
+            <h2 class="content-card-title m-0">
+              <i class="fa-solid fa-user-tie" aria-hidden="true"></i> MESSAGE FROM HONORABLE HOD
+            </h2>
+            <span class="content-card-badge">Head of Department</span>
+          </div>
+          <div class="content-card-body">
+            <div class="row g-4 align-items-start">
+              <div class="col-md-4">
+                <div class="card shadow-sm border-0 overflow-hidden text-center" style="border-top: 3px solid var(--pccoe-gold-primary) !important;">
+                  <img alt="HOD Desk" class="card-img-top img-cover img-fluid" src="assets/images/hod/dr-jayashree-katti.jpg">
+                  <div class="card-body p-3">
+                    <h3 class="h5 fw-bold mb-1" style="color: var(--pccoe-navy);">Dr. Jayashree V. Katti</h3>
+                    <p class="small text-muted fw-semibold mb-0">Head of IT Department</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-8">
+                <div class="info-pane mb-0">
+                  <p class="mb-0" style="line-height: 1.75; color: var(--text-secondary);">
+                    The Department of Information Technology at Pimpri Chinchwad College of Engineering (PCCoE) focuses on producing globally competent IT professionals. The department emphasizes quality education, research, and innovation. It offers excellent resources to address technological needs, including highly qualified faculty and state-of-the-art infrastructure. Emphasizing a student-centric approach, the department fosters overall personality development through diverse co-curricular and extracurricular activities under reputed professional chapters and clubs. It fosters industry-academia collaboration, preparing students for emerging technologies like ARVR, Deep Learning, IoT, and cloud computing. The department also contributes to societal development through initiatives aligned with Sustainable Development Goals. With a strong focus on excellence, the IT department ensures students are equipped to address real-world challenges and excel in their careers.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
+  </main>
 
-</main>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
-<div id="site-footer"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

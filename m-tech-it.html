@@ -3,68 +3,68 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>M.Tech(AI &amp; DS) IT Engineering | PCCOE Information Technology</title>
-  <meta name="description" content="M.Tech(AI &amp; DS) IT Engineering - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#06162d">
+  <meta name="description" content="M.Tech(AI &amp;amp; DS) IT Engineering - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-  <!-- Bootstrap 5 (stored in assets/vendor) -->
+  <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
-<div id="site-header"></div>
 
-<main id="main-content">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
 
-  <!-- PAGE TITLE -->
-  <section class="it-page-hero">
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="it-page-hero-title">M.Tech(AI &amp; DS) IT Engineering</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item">Academics</li>
-          <li class="breadcrumb-item active" aria-current="page">M.Tech(AI &amp; DS) IT Engineering</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span>Academics</span>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">M.Tech(AI &amp; DS) IT Engineering</span>
       </nav>
+      <h1 class="page-title">M.Tech(AI &amp; DS) IT Engineering</h1>
+      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
     </div>
   </section>
 
-  <section class="it-page-body">
-    <div class="container">
-      <div class="row g-4">
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
 
-        <aside class="col-lg-3">
-          <div class="it-side-stack">
-            <nav id="side-menu" data-sidebar="academics" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
+      <aside class="col-lg-3 col-md-4" aria-label="Academics Navigation">
+        <div>
+          <div data-pccoe-sidebar="academics"></div>
+          <div data-pccoe-video></div>
+        </div>
+      </aside>
 
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 it-content">
-<div class="card">
-<h6 class="card-header text-uppercase">
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>M.Tech.(AI &amp; DS) Academic Coordinator Team </b>
-</h6>
+</h2>
 </div>
-<div class="card d-flex">
+<div class="card d-flex shadow-sm border-0 mb-4 overflow-hidden">
 <div class="card-body">
-<div class="row">
+<div class="row g-3">
 <div class="col-md-4">
-<div class="card">
-<a href="https://sites.google.com/view/mrsrohinipise" rel="noopener noreferrer" target="_blank"><img alt="M.Tech(AI &amp; DS) IT Engineering" class="card-img-top img-fluid" loading="lazy" src="assets/images/faculty-profile/rohini-pise.jpg"/></a>
+<div class="card shadow-sm border-0 h-100 overflow-hidden">
+<a href="https://sites.google.com/view/mrsrohinipise" rel="noopener noreferrer" target="_blank"><img alt="M.Tech(AI &amp; DS) IT Engineering" class="card-img-top img-fluid" loading="lazy" src="assets/images/faculty-profile/rohini-pise.jpg"></a>
 <div class="card-body">
 <div class="text-center">
 <h5 class="card-title">Dr. Rohini Pise</h5>
@@ -72,9 +72,9 @@
 <div class="text-center">
 <p class="card-text">
 <b>PG Coordinator</b>
-<br/>
+<br>
                                                     (Associate Professor)
-                                                    <br/>
+                                                    <br>
                                                     Email: rohini.pise@pccoepune.org
                                                 </p>
 </div>
@@ -95,7 +95,7 @@
                                         is
                                         replaced
                                         by M.Tech.(AI &amp; DS) with new curriculum.
-                                        <br/>
+                                        <br>
                                         The curriculum is designed in a such way that it adds the technical value
                                         additions to
                                         the technical capabilities of the students and it also inculcates the
@@ -107,7 +107,7 @@
 </div>
 </div>
 </div>
-<br/>
+
 <div class="accordion" id="accordionExample">
 <div class="accordion-item">
 <h2 class="accordion-header" id="aboutPage">
@@ -125,21 +125,21 @@
                                     The Program aims to
                                     equip the students with the required skill set in Artificial Intelligence &amp; Data
                                     Science and make them job ready.
-                                    <br/>
+                                    <br>
                                     It supports the Research, Entrepreneurship, Startups and Employability. Clustering
                                     of
                                     elective subjects leads to specialization.
-                                    <br/>
+                                    <br>
                                     In addition to the curriculum, Academic and Research environment of PCCOE flourish
                                     the
                                     overall personality of the students to succeed in their future endeavors.
-                                    <br/>
+                                    <br>
 <div class="card-body">
 <p>
                                             Year of Establishment
                                         </p>
 <div class="table-responsive">
-<table class="table">
+<table class="table align-middle">
 <tbody><tr>
 <th>
                                                         PG (Year)
@@ -195,7 +195,7 @@
 <strong>
 <p>
                                                     DTE CODE: 6175
-                                                    <br/>
+                                                    <br>
                                                     Affiliated to: Savitribai Phule Pune University, Pune.
                                                 </p>
 </strong>
@@ -212,11 +212,11 @@
 </h2>
 <div aria-labelledby="syllabusPage" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseTwo">
 <div class="accordion-body">
-<div class="card">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
 <div class="card-body">
-<div class="row">
+<div class="row g-3">
 <div class="card-body">
-<div class="row">
+<div class="row g-3">
 <div class="accordion" id="nestedAccordion">
 <div class="accordion-item">
 <h2 class="accordion-header" id="heading22-24">
@@ -226,10 +226,7 @@
 </h2>
 <div aria-labelledby="heading26-28" class="accordion-collapse collapse" data-bs-parent="#nestedAccordion" id="collapse26-28">
 <div class="accordion-body">
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/mtech-ai-ds-syllabus-wef-2026-27-regulation-2026.pdf" rel="noopener noreferrer" target="_blank">
-<i class="fas fa-file-pdf"></i>
-<b>  Mtech AI &amp; DS syllabus WEF 2026-27 Regulation 2026</b>
-</a>
+<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/mtech-ai-ds-syllabus-wef-2026-27-regulation-2026.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> Mtech AI &amp; DS syllabus WEF 2026-27 Regulation 2026</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
 </div>
 </div>
 </div>
@@ -241,10 +238,7 @@
 </h2>
 <div aria-labelledby="heading88" class="accordion-collapse collapse" data-bs-parent="#nestedAccordion" id="collapse88">
 <div class="accordion-body">
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/mtech-ai-ds-syllabus-wef-2024-25-version-3-240724-182912.pdf" rel="noopener noreferrer" target="_blank">
-<i class="fas fa-file-pdf"></i>
-<b>  Mtech AI &amp; DS syllabus WEF 2024-25 Version 3</b>
-</a>
+<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/mtech-ai-ds-syllabus-wef-2024-25-version-3-240724-182912.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> Mtech AI &amp; DS syllabus WEF 2024-25 Version 3</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
 </div>
 </div>
 </div>
@@ -256,10 +250,7 @@
 </h2>
 <div aria-labelledby="heading23-25" class="accordion-collapse collapse" data-bs-parent="#nestedAccordion" id="collapse23-25">
 <div class="accordion-body">
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/mtech-ai-ds-syllabus-wef-2023-24-version-2-240724-182958.pdf" rel="noopener noreferrer" target="_blank">
-<i class="fas fa-file-pdf"></i>
-<b>  MTech AI &amp; DS syllabus WEF 2023-24 Version 2</b>
-</a>
+<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/mtech-ai-ds-syllabus-wef-2023-24-version-2-240724-182958.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> MTech AI &amp; DS syllabus WEF 2023-24 Version 2</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
 </div>
 </div>
 </div>
@@ -271,10 +262,7 @@
 </h2>
 <div aria-labelledby="heading22-24" class="accordion-collapse collapse" data-bs-parent="#nestedAccordion" id="collapse22-24">
 <div class="accordion-body">
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/mtech-ai-ds-syllabus-wef-2022-23-version-1-240724-183030.pdf" rel="noopener noreferrer" target="_blank">
-<i class="fas fa-file-pdf"></i>
-<b>  MTech-AI-DS syllabus WEF 2022-23 Version 1</b>
-</a>
+<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/mtech-ai-ds-syllabus-wef-2022-23-version-1-240724-183030.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> MTech-AI-DS syllabus WEF 2022-23 Version 1</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
 </div>
 </div>
 </div>
@@ -295,16 +283,16 @@
 </h2>
 <div aria-labelledby="facultyPage" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseFaculty">
 <div class="accordion-body">
-<div class="card">
-<h6 class="card-header text-uppercase">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>LIST OF FACULTY MEMBERS</b>
-</h6>
+</h2>
 </div>
-<hr/>
+<hr>
 <div class="container d-flex flex-wrap justify-content-center">
-<div class="card my-3">
+<div class="card my-3 shadow-sm border-0 mb-4 overflow-hidden">
 <div class="card-body">
-<img alt="M.Tech(AI &amp; DS) IT Engineering" class="card-img-top rounded-4 img-fluid" loading="lazy" src="assets/images/m-tech-it/1-9.jpg"/>
+<img alt="M.Tech(AI &amp; DS) IT Engineering" class="card-img-top rounded-4 img-fluid" loading="lazy" src="assets/images/m-tech-it/1-9.jpg">
 <h5 class="card-title text-center mt-1">Dr.Jayshree Katti
                                                 </h5>
 <p class="text-center">Professor &amp; Head</p>
@@ -326,11 +314,11 @@
 </li>
 </ul>
 </div>
-<hr/>
+<hr>
 <div class="container d-flex flex-wrap justify-content-center">
-<div class="card my-3">
+<div class="card my-3 shadow-sm border-0 mb-4 overflow-hidden">
 <div class="card-body">
-<img alt="M.Tech(AI &amp; DS) IT Engineering" class="card-img-top rounded-4 img-fluid" loading="lazy" src="assets/images/faculty-profile/roshani-raut.jpg"/>
+<img alt="M.Tech(AI &amp; DS) IT Engineering" class="card-img-top rounded-4 img-fluid" loading="lazy" src="assets/images/faculty-profile/roshani-raut.jpg">
 <h5 class="card-title text-center mt-1"> Dr.Roshani Raut </h5>
 <p class="text-center">Professor, Dean
                                                     International
@@ -354,11 +342,11 @@
 </li>
 </ul>
 </div>
-<hr/>
+<hr>
 <div class="container d-flex flex-wrap justify-content-center">
-<div class="card my-3">
+<div class="card my-3 shadow-sm border-0 mb-4 overflow-hidden">
 <div class="card-body">
-<img alt="M.Tech(AI &amp; DS) IT Engineering" class="card-img-top rounded-4 img-fluid" loading="lazy" src="assets/images/faculty-profile/1-6.jpg"/>
+<img alt="M.Tech(AI &amp; DS) IT Engineering" class="card-img-top rounded-4 img-fluid" loading="lazy" src="assets/images/faculty-profile/1-6.jpg">
 <h5 class="card-title text-center mt-1"> Dr. Rajesh N. Phursule
                                                 </h5>
 <p class="text-center">Associate Professor</p>
@@ -379,15 +367,15 @@
 </li>
 </ul>
 </div>
-<hr/>
-<hr/>
-<br/>
-<div class="card">
-<h6 class="card-header text-uppercase">
+<hr>
+<hr>
+<br>
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>LIST OF STAFF MEMBERS</b>
-</h6>
+</h2>
 </div>
-<div class="table-responsive"><table class="table">
+<div class="table-responsive"><table class="table align-middle">
 <thead>
 <tr>
 <th scope="col">Sr.no</th>
@@ -430,7 +418,7 @@
                                         Artifical Intelligence &amp; Data Science necessary for the development of the
                                         Engineer.
                                     </p>
-<hr/>
+<hr>
 <h5>Best Practices</h5>
 <ul class="mx-3 list-group">
 <li class="mx-2">Effective course delivery</li>
@@ -449,11 +437,11 @@
 <li class="mx-2">Dedicated year for the Project and Internship</li>
 </ul>
 <div class="my-5">
-<h6 class="card-header text-uppercase">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>University Rank Holders: 2016-17 </b>
-</h6>
+</h2>
 <div>
-<div class="table-responsive"><table class="table table-striped border">
+<div class="table-responsive"><table class="table table-striped border align-middle">
 <thead>
 <tr>
 <th scope="col">Sr.No</th>
@@ -509,11 +497,11 @@
 </tbody>
 </table></div>
 </div>
-<h6 class="card-header text-uppercase">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>University Rank Holders: 2015-16 </b>
-</h6>
+</h2>
 <div>
-<div class="table-responsive"><table class="table table-striped border">
+<div class="table-responsive"><table class="table table-striped border align-middle">
 <thead>
 <tr>
 <th scope="col">Sr.No</th>
@@ -593,13 +581,13 @@
 <ul class="mx-3 list-group">
 <li class="mx-2">Guest Session Organized on "DATA SCIENCE CAREERS: CURRENT OPPORTUNITIES" hosted by our esteemed speaker Surabhi Metre, Data scientist Associate at JP Morgan chase &amp; Co., India.</li>
 </ul>
-<hr/>
+<hr>
 <a href="assets/images/m-tech-it/g1.jpg" target="_blank">
-<img alt="M.Tech(AI &amp; DS) IT Engineering" class="aligncenter size-full wp-image-3405 img-fluid" loading="lazy" src="assets/images/m-tech-it/g1.jpg" title="img"/></a>
+<img alt="M.Tech(AI &amp; DS) IT Engineering" class="aligncenter size-full wp-image-3405 img-fluid" loading="lazy" src="assets/images/m-tech-it/g1.jpg" title="img"></a>
 <a href="assets/images/m-tech-it/g2.jpg" target="_blank">
-<img alt="M.Tech(AI &amp; DS) IT Engineering" class="aligncenter size-full wp-image-3406 img-fluid" loading="lazy" src="assets/images/m-tech-it/g2.jpg" title="img"/></a>
+<img alt="M.Tech(AI &amp; DS) IT Engineering" class="aligncenter size-full wp-image-3406 img-fluid" loading="lazy" src="assets/images/m-tech-it/g2.jpg" title="img"></a>
 <a href="assets/images/m-tech-it/g3.jpg" target="_blank">
-<img alt="M.Tech(AI &amp; DS) IT Engineering" class="aligncenter size-full wp-image-3405 img-fluid" loading="lazy" src="assets/images/m-tech-it/g3.jpg" title="img"/>
+<img alt="M.Tech(AI &amp; DS) IT Engineering" class="aligncenter size-full wp-image-3405 img-fluid" loading="lazy" src="assets/images/m-tech-it/g3.jpg" title="img">
 </a>
 </div>
 </div>
@@ -613,36 +601,36 @@
 <div aria-labelledby="syllabusPage" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapsePlacement">
 <div class="accordion-body">
 <div class="border my-2 p-2">
-<h6 class="card-header text-uppercase">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>Major Recruiters </b>
-</h6>
+</h2>
 <div class="recruiters-img-container m-auto p-2 d-flex flex-wrap">
-<div class="card m-1">
+<div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden">
 <a href="assets/images/m-tech-it/accenture-symbol.png" target="_blank">
-<img alt="Accenture" class="card-img-top img-fluid" loading="lazy" src="assets/images/m-tech-it/accenture-symbol.png"/></a>
+<img alt="Accenture" class="card-img-top img-fluid" loading="lazy" src="assets/images/m-tech-it/accenture-symbol.png"></a>
 </div>
-<div class="card m-1">
+<div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden">
 <a href="assets/images/m-tech-it/bitwise.png" target="_blank">
-<img alt="Bitwise" class="card-img-top p-2 img-fluid" loading="lazy" src="assets/images/m-tech-it/bitwise.png"/></a>
+<img alt="Bitwise" class="card-img-top p-2 img-fluid" loading="lazy" src="assets/images/m-tech-it/bitwise.png"></a>
 </div>
-<div class="card m-1">
+<div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden">
 <a href="assets/images/m-tech-it/l-t-infotech-logo.jpg" target="_blank">
-<img alt="L&amp;T_Infotech" class="card-img-top p-2 img-fluid" loading="lazy" src="assets/images/m-tech-it/l-t-infotech-logo.jpg"/></a>
+<img alt="L&amp;T_Infotech" class="card-img-top p-2 img-fluid" loading="lazy" src="assets/images/m-tech-it/l-t-infotech-logo.jpg"></a>
 </div>
-<div class="card m-1">
+<div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden">
 <a href="assets/images/m-tech-it/capgemini-logo-2col-rgb.png" target="_blank">
-<img alt="Capgemini" class="card-img-top p-2 img-fluid" loading="lazy" src="assets/images/m-tech-it/capgemini-logo-2col-rgb.png"/></a>
+<img alt="Capgemini" class="card-img-top p-2 img-fluid" loading="lazy" src="assets/images/m-tech-it/capgemini-logo-2col-rgb.png"></a>
 </div>
-<div class="card m-1">
+<div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden">
 <a href="assets/images/m-tech-it/schindler-logo.jpg" target="_blank">
-<img alt="Schindler" class="card-img-top p-2 img-fluid" loading="lazy" src="assets/images/m-tech-it/schindler-logo.jpg"/></a>
+<img alt="Schindler" class="card-img-top p-2 img-fluid" loading="lazy" src="assets/images/m-tech-it/schindler-logo.jpg"></a>
 </div>
-<div class="card m-1">
+<div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden">
 <a href="assets/images/m-tech-it/persistent-systems-logo.jpg" target="_blank">
-<img alt="Persistent_Systems" class="card-img-top p-2 img-fluid" loading="lazy" src="assets/images/m-tech-it/persistent-systems-logo.jpg"/></a>
+<img alt="Persistent_Systems" class="card-img-top p-2 img-fluid" loading="lazy" src="assets/images/m-tech-it/persistent-systems-logo.jpg"></a>
 </div>
 </div>
-<hr/>
+<hr>
 <h6 class="m-2">Companies Providing Internship Opportunities</h6>
 <ul>
 <li>
@@ -675,7 +663,7 @@
 </div>
 <div>
 <h6 class="m-3">Placement Data</h6>
-<div class="table-responsive"><table class="table table-striped border">
+<div class="table-responsive"><table class="table table-striped border align-middle">
 <thead>
 <tr>
 <th scope="col">Sr.No</th>
@@ -733,18 +721,18 @@
 <h6><i>Our students received Best paper award in iPGCon 2019 and 2021.</i></h6>
 <div class="my-2 p-2">
 <div class="achievements-img-container m-auto p-2 d-flex flex-wrap">
-<div class="card m-1">
+<div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden">
 <a href="assets/images/m-tech-it/achievement1.png" target="_blank">
-<img alt="Accenture" class="card-img-top img-fluid" loading="lazy" src="assets/images/m-tech-it/achievement1.png"/></a>
+<img alt="Accenture" class="card-img-top img-fluid" loading="lazy" src="assets/images/m-tech-it/achievement1.png"></a>
 </div>
-<div class="card m-1">
+<div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden">
 <a href="assets/images/m-tech-it/achievement2.png" target="_blank">
-<img alt="Bitwise" class="card-img-top img-fluid" loading="lazy" src="assets/images/m-tech-it/achievement2.png"/></a>
+<img alt="Bitwise" class="card-img-top img-fluid" loading="lazy" src="assets/images/m-tech-it/achievement2.png"></a>
 </div>
 </div>
 <div class="border">
 <h6 class="m-3">Research &amp; Publications</h6>
-<div class="table-responsive"><table class="table m-3 table-striped border">
+<div class="table-responsive"><table class="table m-3 table-striped border align-middle">
 <thead>
 <tr>
 <th scope="col">International Publications</th>
@@ -774,7 +762,7 @@
 </h2>
 <div aria-labelledby="alumniPage" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseAlumni">
 <div class="accordion-body">
-<div class="table-responsive"><table class="table table-striped border">
+<div class="table-responsive"><table class="table table-striped border align-middle">
 <thead>
 <tr>
 <th scope="col">Sr.No</th>
@@ -820,10 +808,10 @@
 </tr>
 </tbody>
 </table></div>
-<h6 class="card-header text-uppercase">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>Entrepreneur </b>
-</h6>
-<div class="table-responsive"><table class="table table-striped border">
+</h2>
+<div class="table-responsive"><table class="table table-striped border align-middle">
 <tbody>
 <tr>
 <th scope="row">1</th>
@@ -847,22 +835,19 @@
 </div>
 </div>
 </div>
-<br/>
+<br>
 </div>
-        </div>
-        <!-- ===== PAGE CONTENT END ===== -->
-
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
+  </main>
 
-</main>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
-<div id="site-footer"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

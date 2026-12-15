@@ -3,66 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>Professional Body Student Chapter | PCCOE Information Technology</title>
   <meta name="description" content="Professional Body Student Chapter - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#06162d">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-  <!-- Bootstrap 5 (stored in assets/vendor) -->
+  <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
-<div id="site-header"></div>
 
-<main id="main-content">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
 
-  <!-- PAGE TITLE -->
-  <section class="it-page-hero">
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="it-page-hero-title">Professional Body Student Chapter</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item">Student Corner</li>
-          <li class="breadcrumb-item active" aria-current="page">Professional Body Student Chapter</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span>Student Corner</span>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">Professional Body Student Chapter</span>
       </nav>
+      <h1 class="page-title">Professional Body Student Chapter</h1>
+      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
     </div>
   </section>
 
-  <section class="it-page-body">
-    <div class="container">
-      <div class="row g-4">
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
 
-        <aside class="col-lg-3">
-          <div class="it-side-stack">
-            <nav id="side-menu" data-sidebar="student" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
+      <aside class="col-lg-3 col-md-4" aria-label="Student Corner Navigation">
+        <div>
+          <div data-pccoe-sidebar="student"></div>
+          <div data-pccoe-video></div>
+        </div>
+      </aside>
 
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 it-content">
-<h6 class="card-header text-uppercase">
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>Professional Body Student Chapter</b>
-</h6>
-<br/>
+</h2>
+
 <div class="chapter-container">
 <div class="w20">
 <div class="border-box mt-30">
 <a class="padd15" href="https://www.ieee.org" rel="noopener noreferrer" target="_blank">
-<img alt="ieee-LOGO" class="img-responsive img-fluid" loading="lazy" src="assets/images/professional-chapters/ieee-logo.jpg"/>
+<img alt="ieee-LOGO" class="img-responsive img-fluid" loading="lazy" src="assets/images/professional-chapters/ieee-logo.jpg">
 </a>
 </div>
 <a class="chapter-link" href="https://www.ieee.org" rel="noopener noreferrer" target="_blank">
@@ -74,7 +74,7 @@
 <div class="w20">
 <div class="border-box mt-30">
 <a class="padd15" href="https://gdgcpccoe.vercel.app/" rel="noopener noreferrer" target="_blank">
-<img alt="gdgc-LOGO" class="img-responsive img-fluid" loading="lazy" src="assets/images/professional-chapters/gdgc-logo.jpg"/>
+<img alt="gdgc-LOGO" class="img-responsive img-fluid" loading="lazy" src="assets/images/professional-chapters/gdgc-logo.jpg">
 </a>
 </div>
 <a class="chapter-link" href="https://gdgcpccoe.vercel.app/" rel="noopener noreferrer" target="_blank">
@@ -86,7 +86,7 @@
 <div class="w20">
 <div class="border-box mt-30">
 <a class="padd15" href="https://mlscpccoe.pages.dev/" rel="noopener noreferrer" target="_blank">
-<img alt="mlsc-LOGO" class="img-responsive img-fluid" loading="lazy" src="assets/images/professional-chapters/mlsc-logo.jpg"/>
+<img alt="mlsc-LOGO" class="img-responsive img-fluid" loading="lazy" src="assets/images/professional-chapters/mlsc-logo.jpg">
 </a>
 </div>
 <a class="chapter-link" href="https://mlscpccoe.pages.dev/" rel="noopener noreferrer" target="_blank">
@@ -96,20 +96,17 @@
 </a>
 </div>
 </div>
-        </div>
-        <!-- ===== PAGE CONTENT END ===== -->
-
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
+  </main>
 
-</main>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
-<div id="site-footer"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
