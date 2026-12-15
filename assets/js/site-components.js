@@ -1,5 +1,5 @@
 /**
- * Shared PCCOE department portal shell loader (aligned with PCCOE Computer Dept).
+ * Shared PCCOE department portal shell loader.
  * Header, navigation, footer, video card, and sidebars load via data-pccoe-* attributes.
  */
 (function () {
