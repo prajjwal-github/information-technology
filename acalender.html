@@ -3,104 +3,83 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>Academic Calender | PCCOE Information Technology</title>
   <meta name="description" content="Academic Calender - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#06162d">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-  <!-- Bootstrap 5 (stored in assets/vendor) -->
+  <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
-<div id="site-header"></div>
 
-<main id="main-content">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
 
-  <!-- PAGE TITLE -->
-  <section class="it-page-hero">
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="it-page-hero-title">Academic Calender</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item">Academics</li>
-          <li class="breadcrumb-item active" aria-current="page">Academic Calender</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span>Academics</span>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">Academic Calender</span>
       </nav>
+      <h1 class="page-title">Academic Calender</h1>
+      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
     </div>
   </section>
 
-  <section class="it-page-body">
-    <div class="container">
-      <div class="row g-4">
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
 
-        <aside class="col-lg-3">
-          <div class="it-side-stack">
-            <nav id="side-menu" data-sidebar="academics" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
-
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 it-content">
-<div class="card">
-<h6 class="card-header text-uppercase">
-<b>Academic Calendar</b>
-</h6>
-<div class="card-body">
-<div class="row">
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/ac-btech-2026-27-sem-i.pdf" rel="noopener noreferrer" target="_blank">
-<i class="fas fa-file-pdf"></i>
-<b>  B.Tech. 2026-27, Sem-I</b>
-</a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/ac-b-tech-2025-26-sem-ii.pdf" rel="noopener noreferrer" target="_blank">
-<i class="fas fa-file-pdf"></i>
-<b>  B.Tech. 2025-26, Sem-II</b>
-</a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/ac-b-tech-2025-26-sem-i.pdf" rel="noopener noreferrer" target="_blank">
-<i class="fas fa-file-pdf"></i>
-<b>  B.Tech. 2025-26, Sem-I</b>
-</a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/ac-b-tech-2024-25-sem-ii.pdf" rel="noopener noreferrer" target="_blank">
-<i class="fas fa-file-pdf"></i>
-<b>  B.Tech. 2024-25, Sem-II</b>
-</a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/event-calender-of-the-department-2024-25-sem-i.pdf" rel="noopener noreferrer" target="_blank">
-<i class="fas fa-file-pdf"></i>
-<b>  B.Tech. 2024-25, Sem-I</b>
-</a>
-<a class="col-md-4 hover-shadow p-md-4 rounded" href="assets/pdf/event-calender-of-the-department-2023-24-sem-i.pdf" rel="noopener noreferrer" target="_blank">
-<i class="fas fa-file-pdf"></i>
-<b>  Btech. 2023-24</b>
-</a>
-</div>
-</div>
-</div>
+      <aside class="col-lg-3 col-md-4" aria-label="Academics Navigation">
+        <div>
+          <div data-pccoe-sidebar="academics"></div>
+          <div data-pccoe-video></div>
         </div>
-        <!-- ===== PAGE CONTENT END ===== -->
+      </aside>
 
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
+<b>Academic Calendar</b>
+</h2>
+<div class="card-body">
+<div class="row g-3">
+<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/ac-btech-2026-27-sem-i.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> B.Tech. 2026-27, Sem-I</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
+<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/ac-b-tech-2025-26-sem-ii.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> B.Tech. 2025-26, Sem-II</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
+<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/ac-b-tech-2025-26-sem-i.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> B.Tech. 2025-26, Sem-I</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
+<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/ac-b-tech-2024-25-sem-ii.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> B.Tech. 2024-25, Sem-II</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
+<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/event-calender-of-the-department-2024-25-sem-i.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> B.Tech. 2024-25, Sem-I</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
+<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/event-calender-of-the-department-2023-24-sem-i.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> Btech. 2023-24</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
+</div>
+</div>
+</div>
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
+  </main>
 
-</main>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
-<div id="site-footer"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

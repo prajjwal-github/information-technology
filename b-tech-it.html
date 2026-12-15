@@ -3,70 +3,70 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>B.Tech Information Technology | PCCOE Information Technology</title>
   <meta name="description" content="B.Tech Information Technology - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#06162d">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-  <!-- Bootstrap 5 (stored in assets/vendor) -->
+  <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
-<div id="site-header"></div>
 
-<main id="main-content">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
 
-  <!-- PAGE TITLE -->
-  <section class="it-page-hero">
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="it-page-hero-title">B.Tech Information Technology</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item">Academics</li>
-          <li class="breadcrumb-item active" aria-current="page">B.Tech Information Technology</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span>Academics</span>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">B.Tech Information Technology</span>
       </nav>
+      <h1 class="page-title">B.Tech Information Technology</h1>
+      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
     </div>
   </section>
 
-  <section class="it-page-body">
-    <div class="container">
-      <div class="row g-4">
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
 
-        <aside class="col-lg-3">
-          <div class="it-side-stack">
-            <nav id="side-menu" data-sidebar="academics" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
+      <aside class="col-lg-3 col-md-4" aria-label="Academics Navigation">
+        <div>
+          <div data-pccoe-sidebar="academics"></div>
+          <div data-pccoe-video></div>
+        </div>
+      </aside>
 
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 it-content">
-<div class="card">
-<h6 class="card-header text-uppercase">
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>
                                 B-tech academic coordinator Team
                             </b>
-</h6>
+</h2>
 </div>
-<div class="card">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
 <div class="card-body">
-<div class="row">
+<div class="row g-3">
 <div class="col-md-3">
-<div class="card">
-<img alt="B.Tech Information Technology" class="card-img-top img-fluid" loading="lazy" src="assets/images/faculty-profile/1-6.jpg"/>
+<div class="card shadow-sm border-0 h-100 overflow-hidden">
+<img alt="B.Tech Information Technology" class="card-img-top img-fluid" loading="lazy" src="assets/images/faculty-profile/1-6.jpg">
 <div class="card-body">
 <div class="text-center">
 <h5 class="card-title">Dr. Rajesh Phursule</h5>
@@ -88,18 +88,18 @@
                         class rooms equipped with modern teaching aids and computing facilities. It is a measure of its
                         success that in a short span of time, the institution gives out a promise of attaining excellence and
                         keeping abreast of latest technological developments around, for utility thereon.
-                        <br/>Department has the competent Faculty and dedicated Staff do work hard to groom the technical and
+                        <br>Department has the competent Faculty and dedicated Staff do work hard to groom the technical and
                         overall personality of students through meticulously planned, outcome based curriculum delivery with
                         co-curricular and extra-curricular enjoyable learning activities.
                     </p>
 </div>
 </div>
 </div>
-<br/>
-<div class="row">
+<br>
+<div class="row g-3">
 <div class="col-md-4">
-<div class="card">
-<img alt="B.Tech Information Technology" class="card-img-top img-fluid" loading="lazy" src="assets/images/faculty-profile/madhuri-kethari.jpg"/>
+<div class="card shadow-sm border-0 h-100 overflow-hidden">
+<img alt="B.Tech Information Technology" class="card-img-top img-fluid" loading="lazy" src="assets/images/faculty-profile/madhuri-kethari.jpg">
 <div class="card-body">
 <div class="text-center">
 <h5 class="card-title">Mrs. Madhuri Kethari</h5>
@@ -111,8 +111,8 @@
 </div>
 </div>
 <div class="col-md-4">
-<div class="card">
-<img alt="B.Tech Information Technology" class="card-img-top img-fluid" loading="lazy" src="assets/images/faculty-profile/sapana-kolambe.jpg"/>
+<div class="card shadow-sm border-0 h-100 overflow-hidden">
+<img alt="B.Tech Information Technology" class="card-img-top img-fluid" loading="lazy" src="assets/images/faculty-profile/sapana-kolambe.jpg">
 <div class="card-body">
 <div class="text-center">
 <h5 class="card-title"> Mrs. Sapana Kolambe</h5>
@@ -126,8 +126,8 @@
 </div>
 </div>
 <div class="col-md-4">
-<div class="card">
-<img alt="B.Tech Information Technology" class="card-img-top img-fluid" loading="lazy" src="assets/images/faculty-profile/rakhi-pagar.jpg"/>
+<div class="card shadow-sm border-0 h-100 overflow-hidden">
+<img alt="B.Tech Information Technology" class="card-img-top img-fluid" loading="lazy" src="assets/images/faculty-profile/rakhi-pagar.jpg">
 <div class="card-body">
 <div class="text-center">
 <h5 class="card-title">Ms. Rakhi Pagar</h5>
@@ -143,15 +143,15 @@
 </div>
 </div>
 </div>
-<br/>
-<div class="card">
-<h6 class="card-header text-uppercase">
+
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>Department Overview</b>
-</h6>
+</h2>
 <div class="card-body">
 <p>Year of Establishment</p>
-<div class="row">
-<div class="table-responsive"><table class="table">
+<div class="row g-3">
+<div class="table-responsive"><table class="table align-middle">
 <tbody><tr>
 <th>
                                             UG (Year)
@@ -179,27 +179,24 @@
 </tbody></table></div>
 <strong>
 <p> DTE CODE: 6175
-                                        <br/>
+                                        <br>
                                         Affiliated to: Savitribai Phule Pune University, Pune.
                                     </p>
 </strong>
 </div>
 </div>
 </div>
-        </div>
-        <!-- ===== PAGE CONTENT END ===== -->
-
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
+  </main>
 
-</main>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
-<div id="site-footer"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
