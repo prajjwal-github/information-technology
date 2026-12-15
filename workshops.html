@@ -3,67 +3,68 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>Workshops | PCCOE Information Technology</title>
   <meta name="description" content="Workshops - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#06162d">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
   <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
-<div id="site-header"></div>
 
-<main id="main-content">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
 
-  <!-- PAGE TITLE -->
-  <section class="it-page-hero">
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="it-page-hero-title">Workshops</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item">Activities</li>
-          <li class="breadcrumb-item active" aria-current="page">Workshops</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span>Activities</span>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">Workshops</span>
       </nav>
+      <h1 class="page-title">Workshops</h1>
+      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
     </div>
   </section>
 
-  <section class="it-page-body">
-    <div class="container">
-      <div class="row g-4">
-        <aside class="col-lg-3">
-          <div class="it-side-stack">
-            <nav id="side-menu" data-sidebar="activities" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
 
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 it-content">
-<div class="card">
+      <aside class="col-lg-3 col-md-4" aria-label="Activities Navigation">
+        <div>
+          <div data-pccoe-sidebar="activities"></div>
+          <div data-pccoe-video></div>
+        </div>
+      </aside>
 
-                        <h6 class="card-header  text-uppercase">
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+
+                        <h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 
                             <b>Workshops</b>
 
-                        </h6>
+                        </h2>
 
                     </div>
 
-                    <br>
+                    
 
 
 
@@ -77,19 +78,15 @@
 
                             <h2 class="accordion-header" id="webHeading">
 
-                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
-
-                                    data-bs-target="#webWorkshop" aria-expanded="true" aria-controls="webWorkshop">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#webWorkshop" aria-expanded="true" aria-controls="webWorkshop">
 
                                     <b> PBL Orientation and Front End Workshop for Second Year B. Tech Students
 
-                                </button></b>
+                                </b></button>
 
                             </h2>
 
-                            <div id="webWorkshop" class="accordion-collapse collapse show" aria-labelledby="webHeading"
-
-                                data-bs-parent="#accordionExample">
+                            <div id="webWorkshop" class="accordion-collapse collapse show" aria-labelledby="webHeading" data-bs-parent="#accordionExample">
 
                                 <div class="accordion-body">
 
@@ -149,31 +146,19 @@
 
                                     <div id="workshop-image-container" class="d-flex flex-wrap ">
 
-                                        <div class="card m-1" style="max-width:16rem;">
+                                        <div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden" style="max-width:16rem;">
 
-                                            <a href="assets/images/workshops/front-end-workshop1.jpg"
+                                            <a href="assets/images/workshops/front-end-workshop1.jpg" target="_blank">
 
-                                                target="_blank">
-
-                                                <img style="background:gray;"
-
-                                                    src="assets/images/workshops/front-end-workshop1.jpg"
-
-                                                    class="card-img-top" alt="Deep Learning Workshop"></a>
+                                                <img style="background:gray;" src="assets/images/workshops/front-end-workshop1.jpg" class="card-img-top" alt="Deep Learning Workshop"></a>
 
                                         </div>
 
-                                        <div class="card m-1" style="max-width:16rem;">
+                                        <div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden" style="max-width:16rem;">
 
-                                            <a href="assets/images/workshops/front-end-workshop2.jpg"
+                                            <a href="assets/images/workshops/front-end-workshop2.jpg" target="_blank">
 
-                                                target="_blank">
-
-                                                <img style="background:gray;"
-
-                                                    src="assets/images/workshops/front-end-workshop2.jpg"
-
-                                                    class="card-img-top" alt="Deep Learning Workshop"></a>
+                                                <img style="background:gray;" src="assets/images/workshops/front-end-workshop2.jpg" class="card-img-top" alt="Deep Learning Workshop"></a>
 
                                         </div>
 
@@ -193,21 +178,17 @@
 
                             <h2 class="accordion-header" id="aboutPage">
 
-                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
-
-                                    data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
 
                                     <b> Three - Days Workshop on <i>“Model Building Using Deep Learning”</i> under SIG
 
                                         AI-ML
 
-                                </button></b>
+                                </b></button>
 
                             </h2>
 
-                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="aboutPage"
-
-                                data-bs-parent="#accordionExample">
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="aboutPage" data-bs-parent="#accordionExample">
 
                                 <div class="accordion-body">
 
@@ -279,59 +260,35 @@
 
                                     <div id="workshop-image-container" class="d-flex flex-wrap ">
 
-                                        <div class="card m-1" style="max-width:16rem;">
+                                        <div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden" style="max-width:16rem;">
 
-                                            <a href="assets/images/workshops/workshop-deeplearning1.jpg"
+                                            <a href="assets/images/workshops/workshop-deeplearning1.jpg" target="_blank">
 
-                                                target="_blank">
-
-                                                <img style="background:gray;"
-
-                                                    src="assets/images/workshops/workshop-deeplearning1.jpg"
-
-                                                    class="card-img-top" alt="Deep Learning Workshop"></a>
+                                                <img style="background:gray;" src="assets/images/workshops/workshop-deeplearning1.jpg" class="card-img-top" alt="Deep Learning Workshop"></a>
 
                                         </div>
 
-                                        <div class="card m-1" style="max-width:16rem;">
+                                        <div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden" style="max-width:16rem;">
 
-                                            <a href="assets/images/workshops/workshop-deeplearning2.jpg"
+                                            <a href="assets/images/workshops/workshop-deeplearning2.jpg" target="_blank">
 
-                                                target="_blank">
-
-                                                <img style="background:gray;"
-
-                                                    src="assets/images/workshops/workshop-deeplearning2.jpg"
-
-                                                    class="card-img-top" alt="Deep Learning Workshop"></a>
+                                                <img style="background:gray;" src="assets/images/workshops/workshop-deeplearning2.jpg" class="card-img-top" alt="Deep Learning Workshop"></a>
 
                                         </div>
 
-                                        <div class="card m-1" style="max-width:16rem;">
+                                        <div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden" style="max-width:16rem;">
 
-                                            <a href="assets/images/workshops/workshop-deeplearning3.jpg"
+                                            <a href="assets/images/workshops/workshop-deeplearning3.jpg" target="_blank">
 
-                                                target="_blank">
-
-                                                <img style="background:gray;"
-
-                                                    src="assets/images/workshops/workshop-deeplearning3.jpg"
-
-                                                    class="card-img-top" alt="Deep Learning Workshop"></a>
+                                                <img style="background:gray;" src="assets/images/workshops/workshop-deeplearning3.jpg" class="card-img-top" alt="Deep Learning Workshop"></a>
 
                                         </div>
 
-                                        <div class="card m-1" style="max-width:16rem;">
+                                        <div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden" style="max-width:16rem;">
 
-                                            <a href="assets/images/workshops/workshop-deeplearning4.jpg"
+                                            <a href="assets/images/workshops/workshop-deeplearning4.jpg" target="_blank">
 
-                                                target="_blank">
-
-                                                <img style="background:gray;"
-
-                                                    src="assets/images/workshops/workshop-deeplearning4.jpg"
-
-                                                    class="card-img-top" alt="Deep Learning Workshop"></a>
+                                                <img style="background:gray;" src="assets/images/workshops/workshop-deeplearning4.jpg" class="card-img-top" alt="Deep Learning Workshop"></a>
 
                                         </div>
 
@@ -352,19 +309,17 @@
                         <br>
 
                     </div>
-        </div>
-        <!-- ===== PAGE CONTENT END ===== -->
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
+  </main>
 
-</main>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
-<div id="site-footer"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

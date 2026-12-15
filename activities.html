@@ -3,60 +3,61 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>Activities | PCCOE Information Technology</title>
   <meta name="description" content="Activities - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#06162d">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-  <!-- Bootstrap 5 (stored in assets/vendor) -->
+  <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
-<div id="site-header"></div>
 
-<main id="main-content">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
 
-  <!-- PAGE TITLE -->
-  <section class="it-page-hero">
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="it-page-hero-title">Activities</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item active" aria-current="page">Activities</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">Activities</span>
       </nav>
+      <h1 class="page-title">Activities</h1>
+      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
     </div>
   </section>
 
-  <section class="it-page-body">
-    <div class="container">
-      <div class="row g-4">
-        <aside class="col-lg-3">
-          <div class="it-side-stack">
-            <nav id="side-menu" data-sidebar="activities" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 it-content">
-<div class="card">
-<h6 class="card-header text-uppercase">
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
+
+      <aside class="col-lg-3 col-md-4" aria-label="Activities Navigation">
+        <div>
+          <div data-pccoe-sidebar="activities"></div>
+          <div data-pccoe-video></div>
+        </div>
+      </aside>
+
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>Activities</b>
-</h6>
+</h2>
 </div>
-<br/>
+
 <div class="accordion" id="accordionExample">
 <div class="accordion-item">
 <h2 class="accordion-header" id="heading-mvp-boot-camp">
@@ -66,27 +67,27 @@
 </h2>
 <div aria-labelledby="heading-mvp-boot-camp" class="accordion-collapse collapse show" data-bs-parent="#accordionExample" id="mvp-boot-camp">
 <div class="accordion-body">
-<div class="row">
+<div class="row g-3">
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/mvp-boot-camp-01.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mvp-boot-camp-01.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mvp-boot-camp-01.webp">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/mvp-boot-camp-02.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mvp-boot-camp-02.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mvp-boot-camp-02.webp">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/mvp-boot-camp-03.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mvp-boot-camp-03.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mvp-boot-camp-03.webp">
 </a>
 </div>
 </div>
-<p class="m-1"><strong>Department:</strong> Information Technology<br/>
-<strong>Academic Year:</strong> 2026–27, Semester-I<br/>
-<strong>Date:</strong> 24th to 25th August 2026<br/>
-<strong>Venue:</strong> PCCoE, Pune<br/>
+<p class="m-1"><strong>Department:</strong> Information Technology<br>
+<strong>Academic Year:</strong> 2026–27, Semester-I<br>
+<strong>Date:</strong> 24th to 25th August 2026<br>
+<strong>Venue:</strong> PCCoE, Pune<br>
 <strong>Coordinator- </strong> Dr. Ashwini Ladekar, Dr. Mukta Jamage</p>
 <p class="m-1">The Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCoE), Pune, in association with the Institute Innovation Council (IIC), successfully organized a two-phase “Lean Start-up &amp; MVP” Boot Camp / Mentoring programme on 24th and 25th August 2026 under the theme Entrepreneurship and Startup.</p>
 <p class="m-1">Phase-I on 24th August was conducted by Dr. Ashwini Ladekar, who guided students on Design Thinking and Innovation, focusing on problem identification, ideation and innovative solution development.</p>
@@ -106,17 +107,17 @@
 <div class="accordion-body">
 <div class="col-xs-12 col-sm-12 col-md-12">
 <a href="assets/images/activities/fdp-next-gen-collab.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/fdp-next-gen-collab.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/fdp-next-gen-collab.webp">
 </a>
 </div>
-<p class="m-1"><strong>Department:</strong> Information Technology<br/>
-<strong>Academic Year:</strong> 2026–27, Semester-I<br/>
-<strong>Date:</strong> 3rd to 10th August 2026<br/>
-<strong>Venue:</strong> Online Mode<br/>
+<p class="m-1"><strong>Department:</strong> Information Technology<br>
+<strong>Academic Year:</strong> 2026–27, Semester-I<br>
+<strong>Date:</strong> 3rd to 10th August 2026<br>
+<strong>Venue:</strong> Online Mode<br>
 <strong>Coordinator-</strong> Dr. Sandhya Waghere, Ms. Alpana Borase</p>
-<p class="m-1">The Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCoE), successfully organized a One-Week International Faculty Development Programme (FDP) on “Next-Generation AI and Industry 5.0” from 3rd to 10th August 2026 in online mode.<br/>
-								The FDP was coordinated under the guidance of Dr. Jayashree V. Katti by  Dr. Sandhya Waghere, Ms. Alpana Borase and Organizing Team- Mrs. Babita Jane, Dr. Maya Bembde,  Dr. Sapana Kolambe, Dr. Mukta Jamage, Mrs. Rakhi Pagar, Mrs. Madhuri Kethari. Total 636 participants successfully completed the programme and received certificates.<br/>
-								The programme featured seven expert-led sessions covering emerging areas such as Generative AI, Large Language Models, Industry 5.0, Quantum Computing, Sustainable AI, Intelligent Systems, and Practical AI Development. Eminent experts from academia and industry shared insights on securing LLMs, human–AI collaboration, quantum computing for AI applications, AI and SDGs for research impact, cognitive prediction in battery management systems, and hands-on AI development tools.<br/>
+<p class="m-1">The Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCoE), successfully organized a One-Week International Faculty Development Programme (FDP) on “Next-Generation AI and Industry 5.0” from 3rd to 10th August 2026 in online mode.<br>
+								The FDP was coordinated under the guidance of Dr. Jayashree V. Katti by  Dr. Sandhya Waghere, Ms. Alpana Borase and Organizing Team- Mrs. Babita Jane, Dr. Maya Bembde,  Dr. Sapana Kolambe, Dr. Mukta Jamage, Mrs. Rakhi Pagar, Mrs. Madhuri Kethari. Total 636 participants successfully completed the programme and received certificates.<br>
+								The programme featured seven expert-led sessions covering emerging areas such as Generative AI, Large Language Models, Industry 5.0, Quantum Computing, Sustainable AI, Intelligent Systems, and Practical AI Development. Eminent experts from academia and industry shared insights on securing LLMs, human–AI collaboration, quantum computing for AI applications, AI and SDGs for research impact, cognitive prediction in battery management systems, and hands-on AI development tools.<br>
 								The FDP provided valuable exposure to next-generation AI technologies, human-centric AI, quantum technologies, sustainable AI research, intelligent systems, and practical AI applications, contributing to professional development in teaching, research, innovation, and emerging technology practices.</p>
 </div>
 </div>
@@ -129,40 +130,40 @@
 </h2>
 <div aria-labelledby="heading-expert-session" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="expert-session">
 <div class="accordion-body">
-<div class="row">
+<div class="row g-3">
 <div class="col-xs-6 col-sm-6 col-md-6">
 <a href="assets/images/activities/early-stage-entrepreneurs-01.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/early-stage-entrepreneurs-01.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/early-stage-entrepreneurs-01.webp">
 </a>
 </div>
 <div class="col-xs-6 col-sm-6 col-md-6">
 <a href="assets/images/activities/early-stage-entrepreneurs-02.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/early-stage-entrepreneurs-02.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/early-stage-entrepreneurs-02.webp">
 </a>
 </div>
-</div><br/>
-<div class="row">
+</div><br>
+<div class="row g-3">
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/early-stage-entrepreneurs-05.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/early-stage-entrepreneurs-05.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/early-stage-entrepreneurs-05.webp">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/activities/early-stage-entrepreneurs-04.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/early-stage-entrepreneurs-04.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/early-stage-entrepreneurs-04.webp">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/early-stage-entrepreneurs-03.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/early-stage-entrepreneurs-03.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/early-stage-entrepreneurs-03.webp">
 </a>
 </div>
 </div>
-<p class="m-1"><strong>Date of the event:</strong> 25/08/2026<br/>
-<strong>No. of student participants:</strong> 71 <br/>
-<strong>Speaker Name:</strong> Mr. Sarvesh Gadkari, (CTO &amp; Founding Member – Track My Startup; Founder – Mulsetu Agrotech Pvt. Ltd.; GVI International Partner Coordinator)<br/>
-<strong>Event coordinators:</strong> Dr. Mukta Jamage, Dr. Ashwini Ladekar<br/>
-<strong>Objective:</strong> Understand the startup journey from idea identification to validation, prototyping and venture development.<br/>
+<p class="m-1"><strong>Date of the event:</strong> 25/08/2026<br>
+<strong>No. of student participants:</strong> 71 <br>
+<strong>Speaker Name:</strong> Mr. Sarvesh Gadkari, (CTO &amp; Founding Member – Track My Startup; Founder – Mulsetu Agrotech Pvt. Ltd.; GVI International Partner Coordinator)<br>
+<strong>Event coordinators:</strong> Dr. Mukta Jamage, Dr. Ashwini Ladekar<br>
+<strong>Objective:</strong> Understand the startup journey from idea identification to validation, prototyping and venture development.<br>
 <strong>Benefit: </strong>Participants gained awareness of incubation opportunities, idea validation, prototyping, startup development and venture creation</p>
 <p class="m-1">IT department in association with IIC/IEN PCCoE successfully conducted half day interactive session on “Incubation Opportunities for Students &amp; Faculties: Early-Stage Entrepreneurs” under the theme “Entrepreneurship and Startup” The session focused on familiarizing participants with the startup journey, beginning with idea identification and validation, followed by prototyping and early-stage venture development. The speaker, Mr. Sarvesh Gadkari,  CTO &amp; Founding Member – Track My Startup; Founder – Mulsetu Agrotech Pvt. Ltd.; GVI International Partner Coordinator,   shared practical insights related to startup development and incubation opportunities for students and faculty members. The session encouraged participants to view innovation as a pathway for developing and validating ideas and progressing towards entrepreneurial ventures.</p>
 </div>
@@ -179,7 +180,7 @@
 <p class="m-1">Department of Information Technology Department conducted one week FDP on “Revolutionizing Engineering Education with AI: ML, Deep Learning &amp; Generative AI” from Monday, 24th March 2025 to Saturday, 29th March 2025, aimed at to equip faculty members with the latest advancements in Artificial Intelligence (AI), including Machine Learning (ML), Deep Learning, and Generative AI, and their practical applications in teaching, learning, and research processes. The FDP conducted in online mode and co-ordinated by Dr. Harsha Bhute, Associate Professor, PCCoE-IT and Ms. Tanuja Patankar, Assistant Profesor, PCCoE-IT. A total of 220 participants benefited from this FDP. Session-wise feedback collected from all attendees to ensure engagement. Certificates are issued to participants on successful attempt of final online quiz, conducted on 29th March 2025.</p>
 <div class="col-xs-12 text-center">
 <a href="assets/images/activities/one-week-fdp-ree-collage.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/one-week-fdp-ree-collage.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/one-week-fdp-ree-collage.webp">
 </a>
 </div>
 </div>
@@ -193,14 +194,14 @@
 </h2>
 <div aria-labelledby="heading-trl" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="trl">
 <div class="accordion-body">
-<p class="m-1"><strong>Program Theme:</strong> Innovation &amp; Design Thinking<br/>
-<strong>Start Date:</strong> 25/02/2026<br/>
-<strong>Student Participants:</strong> 40 + 2 Faculty<br/>
+<p class="m-1"><strong>Program Theme:</strong> Innovation &amp; Design Thinking<br>
+<strong>Start Date:</strong> 25/02/2026<br>
+<strong>Student Participants:</strong> 40 + 2 Faculty<br>
 <strong>Coordinator:</strong> Mrs. Mukta Jamage</p>
 <p class="m-1">An expert talk was organized by the Institution’s Innovation Council (IIC) to introduce students and faculty to important frameworks used in transforming research ideas into real-world innovations. Session delivered by Dr. Rajesh Phursule, Associate dean SDW, author of 2 books, received 4 patet grant, research funding of  7.2 Lakhs from LA Fondation Dassault Systemes ,  5 Lac rupees for Development of 3D Concrete Printed Full  by SIRO.  The session focused on understanding different readiness levels in research and innovation, along with the processes involved in intellectual property commercialization and technology transfer. The talk helped participants learn how innovative ideas move from the laboratory stage to market-ready technologies and successful startup ventures.</p>
 <div class="col-xs-12 text-center">
 <a href="assets/images/pdc/expert-talk-on-innovation-development-trl.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/pdc/expert-talk-on-innovation-development-trl.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/pdc/expert-talk-on-innovation-development-trl.webp">
 </a>
 </div>
 </div>
@@ -217,95 +218,95 @@
 <p class="m-1">
 										The Information Technology department organized a parent-teacher meeting for the parents of Second Year, Third Year, and Final Year B.Tech Engineering students on 12th September 2025 at 02.00 PM in 5304 classroom, which was attended by 50+ parents. Dr. Jayashree Katti, Head of the Department, Dr. Rajesh Phursule, Academic Coordinator along with all class teachers, faculty members, and parents, attended the meeting.</p>
 <p class="m-1">The meeting formally began with the warm welcome by Mrs. Mukta Jamage. The Academic Coordinator Dr. Rajesh Phursule provided the information about the overall academics. Further, Dr. Harsha Bhute, Research and Development coordinator highlighted the department’s research and development achievements. Department Exam Coordinator Mrs. Babita Jane gave the insights of Exam pattern, schedule and related information to it. The Industry Institute Interaction coordinator Mrs. Sphurti Deshmukh gave information about placement cell, activities arranged for improving students placements. Mrs. Alpana Borse, On Job Training coordinator shared overall guidelines about internships. The previous years first 3 toppers from First Year, Second Year and Third Year are being felicitated for their outstanding academic performance. The Head of the Department (HOD) Dr. Jayashree Katti provided insights into various facets during the meeting, which included:</p>
-<div class="row">
+<div class="row g-3">
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-01.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-01.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-01.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-04.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-04.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-04.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-03.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-03.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-03.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-02.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-02.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-02.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-05.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-05.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-05.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-08.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-08.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-08.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-06.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-06.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-06.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-07.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-07.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-07.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-09.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-09.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-09.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-10.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-10.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-10.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-11.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-11.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-11.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-12.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-12.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-12.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-13.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-13.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-13.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-14.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-14.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-14.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-15.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-15.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-15.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-16.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-16.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-16.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-17.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-17.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-17.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parent-teacher-meet-25-26-sem-1-18.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-18.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parent-teacher-meet-25-26-sem-1-18.jpg">
 </a>
 </div>
 </div>
@@ -338,13 +339,13 @@
 										The Department of Information Technology &amp; Computer Engineering (Regional Language) (SWC), Pimpri Chinchwad College of Engineering (PCCOE), hosted an enlightening session titled “The Power of Meditation” on Friday, 12th September 2025. The session, led by Yoga Instructor Mrs. Sachita Shelke, took place from 4:00 PM to 5:00 PM in CR 5303, IT Department, Building No. 5. The program aimed to raise awareness about the significance of meditation in stress management, concentration enhancement, and overall well-being. Mrs. Sachita Shelke provided practical meditation techniques and elaborated on their benefits for everyday life. A total of 31 students—21 from the IT Department and 10 from the Computer Engineering (Regional Language) Department—actively engaged in the session. Participants found the experience both refreshing and informative, gaining valuable insights into integrating meditation into their daily routines. The event concluded successfully, with attendees expressing positive feedback and commending the department for its commitment to promoting wellness-focused initiatives
                                     </p>
 <p class="m-1"><b>Outcomes:</b>
-									•	Participants gained practical knowledge of simple meditation techniques.<br/>
-									•	Students realized the significance of incorporating meditation into their daily routine.<br/>
-									•	The session created a positive and peaceful environment, leaving participants refreshed and motivate.<br/>
+									•	Participants gained practical knowledge of simple meditation techniques.<br>
+									•	Students realized the significance of incorporating meditation into their daily routine.<br>
+									•	The session created a positive and peaceful environment, leaving participants refreshed and motivate.<br>
 </p>
 <div class="col-xs-12 col-sm-12 col-md-12">
 <a href="assets/images/activities/power-of-meditation-collage.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/power-of-meditation-collage.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/power-of-meditation-collage.webp">
 </a>
 </div>
 </div>
@@ -364,17 +365,17 @@
                                     </p>
 <div class="col-xs-12 col-sm-12 col-md-12">
 <a href="assets/images/activities/fy-mtech-induction-program-collage-1.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/fy-mtech-induction-program-collage-1.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/fy-mtech-induction-program-collage-1.webp">
 </a>
 </div>
-<p> <b> Induction program typically includes:</b><br/>
-									Introduction to the Curriculum<br/>
-									Faculty and Resource Introduction <br/>
-									Research and Industry Trends <br/>
-									Workshops and Technical Sessions  <br/>
-									Career Guidance and Skill Development <br/>
-									Research Projects and Internships <br/>
-									Ethics and Societal Impact<br/>
+<p> <b> Induction program typically includes:</b><br>
+									Introduction to the Curriculum<br>
+									Faculty and Resource Introduction <br>
+									Research and Industry Trends <br>
+									Workshops and Technical Sessions  <br>
+									Career Guidance and Skill Development <br>
+									Research Projects and Internships <br>
+									Ethics and Societal Impact<br>
 									Student Interaction and Networking.</p>
 <p>This induction program helps set the foundation for a successful academic journey by introducing students to both the theoretical and practical aspects of AI and Data Science while encouraging active participation in research and industry-relevant activities.</p>
 </div>
@@ -394,10 +395,10 @@
                                     </p>
 <div class="col-xs-12 col-sm-12 col-md-12">
 <a href="assets/images/activities/light-up-iot-collage.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/light-up-iot-collage.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/light-up-iot-collage.webp">
 </a>
 </div>
-<br/><br/>
+<br><br>
 <p>On completion of the workshop:</p>
 <ul>
 <li>Participants were gain knowledge of IoT Fundamentals and Practical knowledge of how sensors collect data and actuators respond, and how these components integrate with IoT platforms.</li>
@@ -415,35 +416,35 @@
 <div aria-labelledby="heading-meet24" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="meet24">
 <div class="accordion-body">
 <p class="m-1">A departmental faculty organized a parent-teacher gathering for the parents of Second-Year, Third-Year, and Final-Year B.Tech Engineering students on September 20, 2024, at 10:00 AM, which was attended by 50+ parents. Dr. Jayashree Katti, the Head of the Department, Dr. Rajesh Phursule, the Academic Coordinator, along with all class teachers, faculty members, and parents, attended the meeting.To begin, the Academic Coordinator extended a warm welcome to both the parents and dignitaries in attendance and provided the information about the academics. Further, Department Exam Coordinator Mrs. Babita Jane gave the insights of Exam schedule and points related to it.</p>
-<div class="row">
+<div class="row g-3">
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parentteachermeet-2024-01.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parentteachermeet-2024-01.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parentteachermeet-2024-01.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parentteachermeet-2024-03.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parentteachermeet-2024-03.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parentteachermeet-2024-03.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parentteachermeet-2024-05.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parentteachermeet-2024-05.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parentteachermeet-2024-05.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parentteachermeet-2024-04.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parentteachermeet-2024-04.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parentteachermeet-2024-04.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/activities/parentteachermeet-2024-06.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parentteachermeet-2024-06.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parentteachermeet-2024-06.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/parentteachermeet-2024-02.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parentteachermeet-2024-02.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/parentteachermeet-2024-02.jpg">
 </a>
 </div>
 </div>
@@ -477,35 +478,35 @@
                                   To begin, the Academic Coordinator extended a warm welcome to both the parents and dignitaries in attendance. Additionally, the top-performing students from the Academic Year 2023-2024 in the First-Year (Fy), Second-Year (Sy), And Third-Year (Ty) were honored.
                                   Furthermore, the parents received insights from the SDW (Student Development and Welfare) coordinator, Dr. Ashwini Ladekar, and the coordinator for the third year, Dr. Rajesh Phursule.
                                     </p>
-<div class="row">
+<div class="row g-3">
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/mpic4.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mpic4.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mpic4.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/activities/mpic2.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mpic2.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mpic2.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/mpic3.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mpic3.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mpic3.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/mpic5.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mpic5.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mpic5.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/activities/mpic1.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mpic1.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mpic1.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/mpic6.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mpic6.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/mpic6.jpg">
 </a>
 </div>
 </div>
@@ -522,7 +523,7 @@
 <li>Noteworthy achievements in placements and additional courses.</li>
 <li>Expectations and aspirations from parents regarding their involvement and support.</li>
 </ul>
-<br/>
+<br>
 <p>These topics were addressed comprehensively during the meeting by the HOD.
                                             Following the presentation of departmental information, parental inquiries were effectively and satisfactorily addressed. It was also assured that both the department and the college remain committed to providing comprehensive support to address any concerns or needs raised by parents.
                                             A productive and engaging session took place, resulting in valuable suggestions and feedback from parents. It's worth noting that nearly all parents expressed their appreciation for the college's dedicated efforts and expressed satisfaction with their child's academic advancement.
@@ -542,7 +543,7 @@
 <div class="accordion-body">
 <div class="col-xs-12 text-center">
 <a href="assets/images/activities/project-exhibition-1.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/project-exhibition-1.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/project-exhibition-1.jpg">
 </a>
 </div>
 </div>
@@ -556,15 +557,15 @@
 </h2>
 <div aria-labelledby="heading-congress" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="congress">
 <div class="accordion-body">
-<div class="row">
+<div class="row g-3">
 <div class="col-xs-6 col-sm-6 col-md-6">
 <a href="assets/images/activities/ieee-congress-1.png" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ieee-congress-1.png"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ieee-congress-1.png">
 </a>
 </div>
 <div class="col-xs-6 col-sm-6 col-md-6">
 <a href="assets/images/activities/ieee-congress-2.png" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ieee-congress-2.png"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ieee-congress-2.png">
 </a>
 </div>
 </div>
@@ -585,7 +586,7 @@
 </div>
 <div class="col-xs-12 text-center">
 <a href="assets/images/activities/fitstaff.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/fitstaff.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/fitstaff.webp">
 </a>
 </div>
 </div>
@@ -610,20 +611,20 @@
 </ul>
 <p></p>
 </div>
-<div class="row">
+<div class="row g-3">
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/eng1.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/eng1.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/eng1.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/activities/eng2.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/eng2.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/eng2.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/eng3.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/eng3.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/eng3.jpg">
 </a>
 </div>
 </div>
@@ -651,20 +652,20 @@
                                         Day!!
                                     </p>
 </div>
-<div class="row">
+<div class="row g-3">
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/teachers-day1.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/teachers-day1.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/teachers-day1.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/activities/teachers-day2.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/teachers-day2.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/teachers-day2.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/teachers-day3.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/teachers-day3.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/teachers-day3.jpg">
 </a>
 </div>
 </div>
@@ -700,35 +701,35 @@
 </div>
 </div>
 <div class="m-2 container"><i>Here are some of the Glimpses:</i></div>
-<div class="row">
+<div class="row g-3">
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/ar1.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ar1.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ar1.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/activities/ar2.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ar2.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ar2.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/ar4.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ar4.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ar4.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/ar5.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ar5.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ar5.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/ar7.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ar7.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ar7.jpg">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/ar8.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ar8.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/ar8.jpg">
 </a>
 </div>
 </div>
@@ -760,35 +761,35 @@
 </div>
 </div>
 <div class="m-2 container"><i>Here are some of the Glimpses:</i></div>
-<div class="row">
+<div class="row g-3">
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/addressing1.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/addressing1.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/addressing1.webp">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/activities/addressing2.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/addressing2.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/addressing2.webp">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/addressing3.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/addressing3.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/addressing3.webp">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/addressing4.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/addressing4.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/addressing4.webp">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/addressing5.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/addressing5.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/addressing5.webp">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/activities/addressing6.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/addressing6.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/addressing6.webp">
 </a>
 </div>
 </div>
@@ -829,15 +830,15 @@
                                             Prathamesh Patil</div>
 </div>
 <div class="m-2"><i>Here are some of the Glimpses:</i></div>
-<div class="row">
+<div class="row g-3">
 <div class="col-xs-6 col-sm-6 col-md-3">
 <a href="assets/images/activities/front-end-workshop1.webp" target="_blank">
-<img alt="HOD Address" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/front-end-workshop1.webp"/>
+<img alt="HOD Address" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/front-end-workshop1.webp">
 </a>
 </div>
 <div class="col-xs-6 col-sm-6 col-md-3">
 <a href="assets/images/activities/front-end-workshop2.webp" target="_blank">
-<img alt="HOD Address" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/front-end-workshop2.webp"/>
+<img alt="HOD Address" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/front-end-workshop2.webp">
 </a>
 </div>
 </div>
@@ -884,46 +885,44 @@
                                             Mukta Jamage</div>
 </div>
 <div class="m-2"><i>Here are some of the Glimpses:</i></div>
-<div class="row">
+<div class="row g-3">
 <div class="col-xs-3 col-sm-3 col-md-3">
 <a href="assets/images/activities/workshop-deeplearning1.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/workshop-deeplearning1.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/workshop-deeplearning1.jpg">
 </a>
 </div>
 <div class="col-xs-3 col-sm-3 col-md-3">
 <a href="assets/images/activities/workshop-deeplearning2.jpg" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/workshop-deeplearning2.jpg"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/workshop-deeplearning2.jpg">
 </a>
 </div>
 <div class="col-xs-3 col-sm-3 col-md-3">
 <a href="assets/images/activities/workshop-deeplearning3.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/workshop-deeplearning3.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/workshop-deeplearning3.webp">
 </a>
 </div>
 <div class="col-xs-3 col-sm-3 col-md-3">
 <a href="assets/images/activities/workshop-deeplearning4.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/workshop-deeplearning4.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/activities/workshop-deeplearning4.webp">
 </a>
 </div>
 </div>
 </div>
 </div>
 </div>
-<br/>
+<br>
 </div>
-        </div>
-        <!-- ===== PAGE CONTENT END ===== -->
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
+  </main>
 
-</main>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
-<div id="site-footer"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

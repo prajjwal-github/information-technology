@@ -3,55 +3,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>Notices | PCCOE Information Technology</title>
   <meta name="description" content="Notices - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#06162d">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-  <!-- Bootstrap 5 (stored in assets/vendor) -->
+  <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
-<div id="site-header"></div>
 
-<main id="main-content">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
 
-  <!-- PAGE TITLE -->
-  <section class="it-page-hero">
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="it-page-hero-title">Notices</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item active" aria-current="page">Notices</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">Notices</span>
       </nav>
+      <h1 class="page-title">Notices</h1>
+      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
     </div>
   </section>
 
-  <section class="it-page-body">
-    <div class="container">
-      <div class="row g-4">
-        <aside class="col-lg-3">
-          <div class="it-side-stack">
-            <nav id="side-menu" data-sidebar="activities" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 it-content">
-<div class="card"><h2 class="card-header">NOTICES</h2><div class="card-body"><ul class="notice-list notice-list-page">
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
+
+      <aside class="col-lg-3 col-md-4" aria-label="Activities Navigation">
+        <div>
+          <div data-pccoe-sidebar="activities"></div>
+          <div data-pccoe-video></div>
+        </div>
+      </aside>
+
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden"><h2 class="card-header">NOTICES</h2><div class="card-body"><ul class="notice-list notice-list-page">
 <li class="notice-item">
 <i aria-hidden="true" class="fa-solid fa-circle-chevron-right notice-icon"></i>
 <div class="notice-text">
@@ -115,41 +116,39 @@
 <li class="notice-item">
 <i aria-hidden="true" class="fa-solid fa-circle-chevron-right notice-icon"></i>
 <div class="notice-text">
-<strong>IT Department Student 2nd time received PCCoE Best Outgoing Student of 2023-24</strong><br/>Winner is Suraj Jha<br/>-Twice ICPC regionalist'22,23<br/>-Placed in Barclays<br/>IT has won this award earlier also -<br/>🏆2022 Nupur Kulkarni<br/>🥈2023 Esha Mohod (Runner Up)<br/>🏆2024 Suraj Jha<br/>Congratulations to all the shining stars.
+<strong>IT Department Student 2nd time received PCCoE Best Outgoing Student of 2023-24</strong><br>Winner is Suraj Jha<br>-Twice ICPC regionalist'22,23<br>-Placed in Barclays<br>IT has won this award earlier also -<br>🏆2022 Nupur Kulkarni<br>🥈2023 Esha Mohod (Runner Up)<br>🏆2024 Suraj Jha<br>Congratulations to all the shining stars.
                 </div>
 </li>
 <li class="notice-item">
 <i aria-hidden="true" class="fa-solid fa-circle-chevron-right notice-icon"></i>
 <div class="notice-text">
-<strong>An Engaging Learning Experience!</strong><br/>Renowned ACM India Consultant <a href="https://india.acm.org/education/learning/esp/abhijat-vichare" rel="noopener noreferrer" target="_blank">Dr. Abhijat Vichare</a> Imparts Invaluable Insights on Operating Systems to Third-Year Students by conducting an intriguing lecture.
+<strong>An Engaging Learning Experience!</strong><br>Renowned ACM India Consultant <a href="https://india.acm.org/education/learning/esp/abhijat-vichare" rel="noopener noreferrer" target="_blank">Dr. Abhijat Vichare</a> Imparts Invaluable Insights on Operating Systems to Third-Year Students by conducting an intriguing lecture.
                 </div>
 </li>
 <li class="notice-item">
 <i aria-hidden="true" class="fa-solid fa-circle-chevron-right notice-icon"></i>
 <div class="notice-text">
-<strong>PCET's infinity 90.4 FM New Podcast Series</strong><br/><a href="https://youtu.be/Cu03eST5p4Y" rel="noopener noreferrer" target="_blank">"ते सध्या काय करतात"</a> by Mr. Viraj Dhamdhere (2011 batch Alumni)
+<strong>PCET's infinity 90.4 FM New Podcast Series</strong><br><a href="https://youtu.be/Cu03eST5p4Y" rel="noopener noreferrer" target="_blank">"ते सध्या काय करतात"</a> by Mr. Viraj Dhamdhere (2011 batch Alumni)
                 </div>
 </li>
 <li class="notice-item">
 <i aria-hidden="true" class="fa-solid fa-circle-chevron-right notice-icon"></i>
 <div class="notice-text">
-                  Proud to receive 5 awards at the IEEE AGM for students (Rakshi and Laxman), faculty members:<br/>-Dr. Anuja Jadhav Pathak -Student Branch Counselor of the Year Award and<br/>-Dr. Ashvini Tonge Ladekar - Professional Member of the Year Award<br/>Special appreciation to PCCoE for good initiatives like Blockchain Group.
+                  Proud to receive 5 awards at the IEEE AGM for students (Rakshi and Laxman), faculty members:<br>-Dr. Anuja Jadhav Pathak -Student Branch Counselor of the Year Award and<br>-Dr. Ashvini Tonge Ladekar - Professional Member of the Year Award<br>Special appreciation to PCCoE for good initiatives like Blockchain Group.
                 </div>
 </li>
 </ul></div></div>
-        </div>
-        <!-- ===== PAGE CONTENT END ===== -->
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
+  </main>
 
-</main>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
-<div id="site-footer"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
