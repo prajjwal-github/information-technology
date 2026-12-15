@@ -3,61 +3,61 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>Student Development and Welfare | PCCOE Information Technology</title>
   <meta name="description" content="Student Development and Welfare - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#06162d">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/png" href="assets/images/logo/favicon-32x32.png">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-  <!-- Bootstrap 5 (stored in assets/vendor) -->
+  <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<!-- Header and menu: loaded from partials/site-header.html by assets/js/components.js -->
-<div id="site-header"></div>
 
-<main id="main-content">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
 
-  <!-- PAGE TITLE -->
-  <section class="it-page-hero">
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="it-page-hero-title">Student Development and Welfare</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item">Student Corner</li>
-          <li class="breadcrumb-item active" aria-current="page">Student Development and Welfare</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span>Student Corner</span>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">Student Development and Welfare</span>
       </nav>
+      <h1 class="page-title">Student Development and Welfare</h1>
+      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
     </div>
   </section>
 
-  <section class="it-page-body">
-    <div class="container">
-      <div class="row g-4">
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
 
-        <aside class="col-lg-3">
-          <div class="it-side-stack">
-            <nav id="side-menu" data-sidebar="student" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
+      <aside class="col-lg-3 col-md-4" aria-label="Student Corner Navigation">
+        <div>
+          <div data-pccoe-sidebar="student"></div>
+          <div data-pccoe-video></div>
+        </div>
+      </aside>
 
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 it-content">
-<div class="card">
-<h6 class="card-header text-uppercase">
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>SDW</b>
-</h6>
+</h2>
 </div>
 <div class="accordion" id="accordionExample">
 <div class="accordion-item">
@@ -70,8 +70,8 @@
 <div class="accordion-body">
 <div class="row g-3 justify-content-center">
 <div class="col-sm-6 col-md-4">
-<div class="card">
-<img alt="Student Development and Welfare" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/student-dev-welfare/tanuja-patankar.webp"/>
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<img alt="Student Development and Welfare" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/student-dev-welfare/tanuja-patankar.webp">
 <div class="card-body">
 <div class="text-center">
 <p class="card-text"><b>Mrs. Tanuja Patankar</b></p>
@@ -85,8 +85,8 @@
 </div>
 <div class="row g-3 justify-content-center mt-2">
 <div class="col-sm-6 col-md-4 col-lg-3">
-<div class="card">
-<img alt="Student Development and Welfare" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/student-dev-welfare/shradha-tawade.webp"/>
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<img alt="Student Development and Welfare" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/student-dev-welfare/shradha-tawade.webp">
 <div class="card-body">
 <div class="text-center">
 <p class="card-text"><b>Mrs. Shradha Tawade</b></p>
@@ -98,8 +98,8 @@
 </div>
 </div>
 <div class="col-sm-6 col-md-4 col-lg-3">
-<div class="card">
-<img alt="Student Development and Welfare" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/faculty-profile/radha.webp"/>
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<img alt="Student Development and Welfare" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/faculty-profile/radha.webp">
 <div class="card-body">
 <div class="text-center">
 <p class="card-text"><b>Mrs. Radha Deoghare</b></p>
@@ -111,8 +111,8 @@
 </div>
 </div>
 <div class="col-sm-6 col-md-4 col-lg-3">
-<div class="card">
-<img alt="Student Development and Welfare" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/faculty-profile/shwetad.jpg"/>
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<img alt="Student Development and Welfare" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/faculty-profile/shwetad.jpg">
 <div class="card-body">
 <div class="text-center">
 <p class="card-text"><b>Mrs. Shweta Devdas</b></p>
@@ -124,8 +124,8 @@
 </div>
 </div>
 <div class="col-sm-6 col-md-4 col-lg-3">
-<div class="card">
-<img alt="Rohit Tate" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/faculty-profile/rohit-tate.jpg"/>
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<img alt="Rohit Tate" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/faculty-profile/rohit-tate.jpg">
 <div class="card-body">
 <div class="text-center">
 <p class="card-text"><b>Mr. Rohit Tate</b></p>
@@ -137,8 +137,8 @@
 </div>
 </div>
 <div class="col-sm-6 col-md-4 col-lg-3">
-<div class="card">
-<img alt="Mr. Deepak Wankhedekar" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/student-dev-welfare/deepaksir.jpg"/>
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<img alt="Mr. Deepak Wankhedekar" class="card-img-top img-cover img-fluid" loading="lazy" src="assets/images/student-dev-welfare/deepaksir.jpg">
 <div class="card-body">
 <div class="text-center">
 <p class="card-text"><b>Mr. Deepak Wankhedekar</b></p>
@@ -209,16 +209,16 @@
 </div>
 </div>
 </div>
-<div class="card">
-<h6 class="card-header text-uppercase">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>Student Association and Cells</b>
-</h6>
+</h2>
 <div class="card-body">
 <div class="itsa-container">
 <div class="row row-cols-1 row-cols-md-3 row-cols-lg-5 g-3 text-center w-100 mx-0">
 <div class="col d-flex flex-column">
 <a class="card shadow-sm border-0 rounded-3 p-3 flex-grow-1 d-flex flex-column align-items-center justify-content-center text-decoration-none text-dark" href="itsa-event.html">
-<img alt="ITSA Logo" class="mw-100 img-fluid" loading="lazy" src="assets/images/student-dev-welfare/itsa-logo.png"/>
+<img alt="ITSA Logo" class="mw-100 img-fluid" loading="lazy" src="assets/images/student-dev-welfare/itsa-logo.png">
 <p class="mt-2 mb-0 small">ITSA</p>
 </a>
 <a class="chapter-link" href="itsa-event.html">
@@ -227,7 +227,7 @@
 </div>
 <div class="col d-flex flex-column">
 <a class="card shadow-sm border-0 rounded-3 p-3 flex-grow-1 d-flex flex-column align-items-center justify-content-center text-decoration-none text-dark" href="itsa-event.html">
-<img alt="NSS Logo" class="mw-100 img-fluid" loading="lazy" src="assets/images/student-dev-welfare/nss-logo.png"/>
+<img alt="NSS Logo" class="mw-100 img-fluid" loading="lazy" src="assets/images/student-dev-welfare/nss-logo.png">
 <p class="mt-2 mb-0 small">NSS / ISR CELL</p>
 </a>
 <a class="chapter-link" href="itsa-event.html">
@@ -236,7 +236,7 @@
 </div>
 <div class="col d-flex flex-column">
 <a class="card shadow-sm border-0 rounded-3 p-3 flex-grow-1 d-flex flex-column align-items-center justify-content-center text-decoration-none text-dark" href="itsa-event.html">
-<img alt="Art Circle Logo" class="mw-100 img-fluid" loading="lazy" src="assets/images/student-dev-welfare/art-circle-logo.jpg"/>
+<img alt="Art Circle Logo" class="mw-100 img-fluid" loading="lazy" src="assets/images/student-dev-welfare/art-circle-logo.jpg">
 <p class="mt-2 mb-0 small">Art Circle Cell</p>
 </a>
 <a class="chapter-link" href="itsa-event.html">
@@ -245,7 +245,7 @@
 </div>
 <div class="col d-flex flex-column">
 <a class="card shadow-sm border-0 rounded-3 p-3 flex-grow-1 d-flex flex-column align-items-center justify-content-center text-decoration-none text-dark" href="higher-study-cell-events.html">
-<img alt="Higher Study Cell Logo" class="mw-100 img-fluid" loading="lazy" src="assets/images/student-dev-welfare/higher-study-cell-logo.jpg"/>
+<img alt="Higher Study Cell Logo" class="mw-100 img-fluid" loading="lazy" src="assets/images/student-dev-welfare/higher-study-cell-logo.jpg">
 <p class="mt-2 mb-0 small">Higher Study Cell</p>
 </a>
 <a class="chapter-link" href="higher-study-cell-events.html">
@@ -254,7 +254,7 @@
 </div>
 <div class="col d-flex flex-column">
 <a class="card shadow-sm border-0 rounded-3 p-3 flex-grow-1 d-flex flex-column align-items-center justify-content-center text-decoration-none text-dark" href="itsa-event.html">
-<img alt="Sports Cell Logo" class="mw-100 img-fluid" loading="lazy" src="assets/images/student-dev-welfare/sports-logo.jpg"/>
+<img alt="Sports Cell Logo" class="mw-100 img-fluid" loading="lazy" src="assets/images/student-dev-welfare/sports-logo.jpg">
 <p class="mt-2 mb-0 small">Sports Cell</p>
 </a>
 <a class="chapter-link" href="itsa-event.html">
@@ -265,12 +265,12 @@
 </div>
 </div>
 </div>
-<div class="card">
-<h6 class="card-header text-uppercase">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
 <b>
                                 Student Satisfaction Index (%)
                             </b>
-</h6>
+</h2>
 <div class="container my-3">
 <div class="accordion-item">
 <h2 class="accordion-header" id="webHeading">
@@ -279,11 +279,11 @@
                                             "Student Satisfaction Index (%)"
                                     </b></button>
 </h2>
-<div class="card">
+<div class="card shadow-sm border-0 h-100 overflow-hidden">
 <div aria-labelledby="webHeading" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="satisfaction_index">
 <div class="accordion-body">
 <div class="table-responsive">
-<table class="table">
+<table class="table align-middle">
 <tbody><tr>
 <td></td>
 <td>AY 2023-24 </td>
@@ -354,10 +354,10 @@
 </div>
 </div>
 </div>
-<div class="card">
-<h6 class="card-header text-uppercase"><b>
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>
                                 Activities
-                            </b></h6>
+                            </b></h2>
 <div class="container my-3">
 <div class="accordion-item">
 <h2 class="accordion-header" id="webHeading">
@@ -365,7 +365,7 @@
 <b> "The Best Outgoing Student - IT PCCOE"
                                     </b></button>
 </h2>
-<div class="card">
+<div class="card shadow-sm border-0 h-100 overflow-hidden">
 <div aria-labelledby="webHeading" class="accordion-collapse collapse show" data-bs-parent="#accordionExample" id="bestt_stud">
 <div class="accordion-body">
 <p class="m-1">
@@ -377,7 +377,7 @@
 </div>
 <div class="col-xs-12 text-center">
 <a href="assets/images/student-dev-welfare/itrankers.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/student-dev-welfare/itrankers.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/student-dev-welfare/itrankers.webp">
 </a>
 </div>
 </div>
@@ -385,7 +385,7 @@
 </div>
 <div class="accordion-item">
 <h2 class="accordion-header" id="webHeading"> <button aria-controls="webWorkshop" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#att" data-bs-toggle="collapse" type="button"> <b> Workshop on "Research Opportunities in Computer Science" at IIT Bombay </b></button> </h2>
-<div class="card">
+<div class="card shadow-sm border-0 h-100 overflow-hidden">
 <div aria-labelledby="webHeading" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="att">
 <div class="accordion-body">
 <p class="m-1">
@@ -397,7 +397,7 @@
 </div>
 <div class="col-xs-12 col-sm-12 col-md-12">
 <a href="assets/images/student-dev-welfare/acm-it-collage.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/student-dev-welfare/acm-it-collage.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/student-dev-welfare/acm-it-collage.webp">
 </a>
 </div>
 </div>
@@ -411,7 +411,7 @@
                                             Educational Awareness
                                     </b></button>
 </h2>
-<div class="card">
+<div class="card shadow-sm border-0 h-100 overflow-hidden">
 <div aria-labelledby="webHeading" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="project_rise">
 <div class="accordion-body">
 <p class="m-1">
@@ -430,7 +430,7 @@
 </div>
 <div class="col-xs-12 col-sm-12 col-md-12">
 <a href="assets/images/student-dev-welfare/project-rise-collage.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/student-dev-welfare/project-rise-collage.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/student-dev-welfare/project-rise-collage.webp">
 </a>
 </div>
 </div>
@@ -442,7 +442,7 @@
 <b> A Three day State level event " PRAXIS "
                                     </b></button>
 </h2>
-<div class="card">
+<div class="card shadow-sm border-0 h-100 overflow-hidden">
 <div aria-labelledby="webHeading" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="praxi">
 <div class="accordion-body">
 <p class="m-1">
@@ -452,20 +452,20 @@
 </ul>
 <p></p>
 </div>
-<div class="row">
+<div class="row g-3">
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/student-dev-welfare/praxis-blue-bit-hackathon.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/student-dev-welfare/praxis-blue-bit-hackathon.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/student-dev-welfare/praxis-blue-bit-hackathon.webp">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4">
 <a href="assets/images/student-dev-welfare/praxis-1.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/student-dev-welfare/praxis-1.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/student-dev-welfare/praxis-1.webp">
 </a>
 </div>
 <div class="col-xs-4 col-sm-4 col-md-4">
 <a href="assets/images/student-dev-welfare/praxis-2-ipl-auction.webp" target="_blank">
-<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/student-dev-welfare/praxis-2-ipl-auction.webp"/>
+<img alt="Project Rise" class="img-responsive img-fluid" loading="lazy" src="assets/images/student-dev-welfare/praxis-2-ipl-auction.webp">
 </a>
 </div>
 </div>
@@ -474,20 +474,17 @@
 </div>
 </div>
 </div>
-        </div>
-        <!-- ===== PAGE CONTENT END ===== -->
-
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
+  </main>
 
-</main>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<!-- Footer: loaded from partials/site-footer.html by assets/js/components.js -->
-<div id="site-footer"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
