@@ -117,8 +117,20 @@
     }));
   }
 
+  function ensureSpotlightSlot() {
+    if (document.querySelector('[data-pccoe-spotlight], .spotlight-container')) return;
+    var headerSlot = document.querySelector('[data-pccoe-header]');
+    if (!headerSlot || !headerSlot.parentNode) return;
+    var spot = document.createElement('div');
+    spot.setAttribute('data-pccoe-spotlight', '');
+    headerSlot.parentNode.insertBefore(spot, headerSlot.nextSibling);
+  }
+
+  ensureSpotlightSlot();
+
   Promise.all([
     loadPartial('[data-pccoe-header]', 'partials/site-header.html'),
+    loadPartial('[data-pccoe-spotlight]', 'partials/spotlight.html'),
     loadPartial('[data-pccoe-video]', 'partials/video-card.html'),
     loadPartial('[data-pccoe-footer]', 'partials/site-footer.html')
   ]).then(function () {
