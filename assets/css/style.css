@@ -111,7 +111,7 @@ img {
 }
 
 a {
-  color: var(--pccoe-navy-mid);
+  color: var(--pccoe-navy-royal);
   text-decoration: none;
   transition: all var(--transition-fast);
 }
@@ -416,7 +416,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: linear-gradient(135deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 55%, var(--pccoe-navy-mid) 100%);
+  background: linear-gradient(135deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 55%, var(--pccoe-navy-royal) 100%);
   border-bottom: 2px solid var(--pccoe-gold-primary);
   box-shadow: 0 4px 20px rgba(3, 90, 145, 0.28);
   transition: all var(--transition-normal);
@@ -2032,7 +2032,7 @@ button {
 }
 
 .breadcrumbs-nav .current-page {
-  color: var(--pccoe-gold-bright);
+  color: var(--pccoe-gold-wash);
   font-weight: 600;
 }
 
