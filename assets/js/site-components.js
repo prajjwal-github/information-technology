@@ -17,16 +17,24 @@
     slots.forEach(function (slot) { slot.innerHTML = html; });
   }
 
+  function normalizePageToken(raw) {
+    if (!raw) return 'index.php';
+    var lower = raw.toLowerCase();
+    if (lower.endsWith('.php')) return lower;
+    if (lower.endsWith('.html')) return lower.slice(0, -5) + '.php';
+    return lower + '.php';
+  }
+
   function currentPageName() {
     var pathname = window.location.pathname;
-    var raw = decodeURIComponent(pathname.split('/').filter(Boolean).pop() || 'index.html').toLowerCase();
-    return raw.endsWith('.html') ? raw : raw + '.html';
+    var raw = decodeURIComponent(pathname.split('/').filter(Boolean).pop() || 'index.php');
+    return normalizePageToken(raw);
   }
 
   function resolveActivePage(currentPage) {
     var overrideEl = document.querySelector('[data-pccoe-active]');
     var override = overrideEl ? (overrideEl.getAttribute('data-pccoe-active') || '').toLowerCase().trim() : '';
-    return override || currentPage;
+    return override ? normalizePageToken(override) : currentPage;
   }
 
   function setActiveNavigation() {
@@ -42,10 +50,9 @@
       try { linkUrl = new URL(href, window.location.href); } catch (_) { return; }
       if (linkUrl.origin !== window.location.origin) return;
 
-      var linkPage = decodeURIComponent(linkUrl.pathname.split('/').filter(Boolean).pop() || 'index.html').toLowerCase();
-      if (!linkPage.endsWith('.html')) linkPage += '.html';
+      var linkPage = normalizePageToken(decodeURIComponent(linkUrl.pathname.split('/').filter(Boolean).pop() || 'index.php'));
       var matches = linkPage === activePage || linkPage === currentPage ||
-        (currentPage === 'index.html' && (href === './' || href === 'index.html'));
+        (currentPage === 'index.php' && (href === './' || href === 'index.php'));
       if (!matches) return;
 
       link.classList.add('active');
@@ -57,7 +64,8 @@
 
   function markActiveSidebarLinks(container, currentPage, activePage) {
     container.querySelectorAll('a.list-group-item').forEach(function (a) {
-      var href = (a.getAttribute('href') || '').split('#')[0].split('/').pop().toLowerCase();
+      var raw = (a.getAttribute('href') || '').split('#')[0].split('?')[0].split('/').pop().trim();
+      var href = raw ? normalizePageToken(raw) : '';
       if (href === currentPage || href === activePage) {
         a.classList.add('active');
         a.setAttribute('aria-current', 'page');
@@ -107,7 +115,7 @@
         return;
       }
 
-      var partialPath = 'partials/sidebar-' + rawKey + '.html';
+      var partialPath = 'partials/sidebar-' + rawKey + '.php';
       try {
         var resp = await fetch(new URL(partialPath, siteRoot), { cache: 'no-store' });
         if (!resp.ok) return;
@@ -129,10 +137,10 @@
   ensureSpotlightSlot();
 
   Promise.all([
-    loadPartial('[data-pccoe-header]', 'partials/site-header.html'),
-    loadPartial('[data-pccoe-spotlight]', 'partials/spotlight.html'),
-    loadPartial('[data-pccoe-video]', 'partials/video-card.html'),
-    loadPartial('[data-pccoe-footer]', 'partials/site-footer.html')
+    loadPartial('[data-pccoe-header]', 'partials/site-header.php'),
+    loadPartial('[data-pccoe-spotlight]', 'partials/spotlight.php'),
+    loadPartial('[data-pccoe-video]', 'partials/video-card.php'),
+    loadPartial('[data-pccoe-footer]', 'partials/site-footer.php')
   ]).then(function () {
     setActiveNavigation();
     return loadSidebars();

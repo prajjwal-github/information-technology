@@ -13,7 +13,7 @@ const IT_FACULTY_DATA = [
     "experience": "20 Years",
     "aoi": "Cryptography,Parallel Computing, Augmented and Virtual Reality",
     "email": "jayashree.katti@pccoepune.org",
-    "image": "assets/images/hod/faculty-jayashree-katti.jpg",
+    "image": "assets/images/common/hod/faculty-jayashree-katti.jpg",
     "personalWebsite": "https://sites.google.com/pccoepune.org/jayashree-katti",
     "googleScholar": "https://scholar.google.com/citations?hl=en&user=fNMBY8gAAAAJ",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=56857621900"
@@ -28,7 +28,7 @@ const IT_FACULTY_DATA = [
     "experience": "",
     "aoi": "Data Mining, Machine Learning, Deep Learning",
     "email": "roshani.raut@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-roshani-raut.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-roshani-raut.jpg",
     "personalWebsite": "https://sites.google.com/view/roshani-raut",
     "googleScholar": "https://scholar.google.com/citations?user=l8uw64UAAAAJ",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=56405465100"
@@ -43,7 +43,7 @@ const IT_FACULTY_DATA = [
     "experience": "18 Years",
     "aoi": "IOT, 3D Printing, Cyber Security, Machine Learning",
     "email": "rajesh.phursule@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-rajesh-phursule.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-rajesh-phursule.jpg",
     "personalWebsite": "https://sites.google.com/view/dr-rajesh-phursule?pli=1",
     "googleScholar": "https://scholar.google.com/citations?user=9gisL74AAAAJ&hl=en",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57835559400"
@@ -58,7 +58,7 @@ const IT_FACULTY_DATA = [
     "experience": "",
     "aoi": "Image Processing, Image Retrieval, Biometric Recognition",
     "email": "jaya.dewan@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-jaya-dewan.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-jaya-dewan.jpg",
     "personalWebsite": "https://sites.google.com/view/jaya-dewan?pli=1",
     "googleScholar": "https://scholar.google.com/citations?user=LKlJnQoAAAAJ&hl=en&authuser=1",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=55811814600"
@@ -73,7 +73,7 @@ const IT_FACULTY_DATA = [
     "experience": "",
     "aoi": "Cloud Computing and Security",
     "email": "ramkrishna.vadali1@gmail.com",
-    "image": "assets/images/faculty-profile/faculty-ramkrishna-vadali.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-ramkrishna-vadali.jpg",
     "personalWebsite": "https://sites.google.com/pccoepune.org/ramkrishna-vadali",
     "googleScholar": "",
     "scopus": ""
@@ -88,7 +88,7 @@ const IT_FACULTY_DATA = [
     "experience": "",
     "aoi": "Information Security,Cryptography, Blockchain Technology",
     "email": "rohini.pise@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-rohini-pise.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-rohini-pise.jpg",
     "personalWebsite": "https://sites.google.com/view/mrsrohinipise",
     "googleScholar": "https://scholar.google.com/citations?user=2_GJMwUAAAAJ",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57201976488"
@@ -103,7 +103,7 @@ const IT_FACULTY_DATA = [
     "experience": "",
     "aoi": "Machine Learning, Deep Learning, Natural Language Processing, Data Science",
     "email": "sandhya.shinde@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-sandhya-waghere.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-sandhya-waghere.jpg",
     "personalWebsite": "https://sites.google.com/view/sandhyaswaghere/home",
     "googleScholar": "",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57191415393"
@@ -118,7 +118,7 @@ const IT_FACULTY_DATA = [
     "experience": "",
     "aoi": "Image & Video Processing Bio metrics Authentication and Algorithms",
     "email": "tanuja.sali@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-tanuja-patankar.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-tanuja-patankar.jpg",
     "personalWebsite": "https://sites.google.com/view/tanuja-patankar",
     "googleScholar": "https://scholar.google.co.in/citations?user=OEXNSpIAAAAJ",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=55816540900"
@@ -133,7 +133,7 @@ const IT_FACULTY_DATA = [
     "experience": "",
     "aoi": "Image Processing and Machine learning",
     "email": "",
-    "image": "assets/images/faculty-profile/faculty-babita-jane.png",
+    "image": "assets/images/common/faculty-profile/faculty-babita-jane.png",
     "personalWebsite": "https://sites.google.com/view/babita-jane",
     "googleScholar": "https://scholar.google.com/citations?user=vOSBO88AAAAJ&hl=en",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57228039800"
@@ -148,7 +148,7 @@ const IT_FACULTY_DATA = [
     "experience": "",
     "aoi": "Computer Vision , Video Processing",
     "email": "ashvini.ladekar@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-ashvini-ladekar.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-ashvini-ladekar.jpg",
     "personalWebsite": "https://sites.google.com/view/ashviniladekar",
     "googleScholar": "https://scholar.google.com/citations?user=qMH8KCcAAAAJ",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=56441391800"
@@ -163,7 +163,7 @@ const IT_FACULTY_DATA = [
     "experience": "16 Years",
     "aoi": "Networking and Security, Internet of Things, Data Analytics",
     "email": "maya.bembde@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-maya-bembde.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-maya-bembde.jpg",
     "personalWebsite": "https://sites.google.com/view/dr-maya-s-bembde/home",
     "googleScholar": "https://scholar.google.com/citations?user=UPSVINIAAAAJ&hl=en",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57191991646"
@@ -178,7 +178,7 @@ const IT_FACULTY_DATA = [
     "experience": "13 years",
     "aoi": "Biomedical Image Processing, Machine Learning, Software Engineering, Project-Based Learning, Quantum Computing",
     "email": "mukta.jamage@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-mukta-jamage.png",
+    "image": "assets/images/common/faculty-profile/faculty-mukta-jamage.png",
     "personalWebsite": "https://sites.google.com/pccoepune.org/muktajamage?usp=sharing",
     "googleScholar": "https://scholar.google.com/citations?user=Z0X5u0EAAAAJ&hl=en",
     "scopus": "https://www.scopus.com/freelookup/form/author.uri?st1=kore&st2=Mukta"
@@ -193,7 +193,7 @@ const IT_FACULTY_DATA = [
     "experience": "12 years",
     "aoi": "NLP, Machine Learning, Data Science",
     "email": "sapana.kolambe@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-sapana-kolambe.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-sapana-kolambe.jpg",
     "personalWebsite": "https://sites.google.com/view/sapanakolambe",
     "googleScholar": "https://scholar.google.com/citations?hl=en&authuser=1&user=30jhszcAAAAJ",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=58650867800"
@@ -208,7 +208,7 @@ const IT_FACULTY_DATA = [
     "experience": "8 years",
     "aoi": "DevOps, Theory of Computation, Computer Architecture",
     "email": "radha.deoghare@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-radha-deoghare.webp",
+    "image": "assets/images/common/faculty-profile/faculty-radha-deoghare.webp",
     "personalWebsite": "https://sites.google.com/pccoepune.org/radhadeoghare/home",
     "googleScholar": "",
     "scopus": ""
@@ -223,7 +223,7 @@ const IT_FACULTY_DATA = [
     "experience": "10 Years",
     "aoi": "Data Science, Natural Language Processing",
     "email": "rakhi.pagar@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-rakhi-pagar.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-rakhi-pagar.jpg",
     "personalWebsite": "https://rakhi-pagar.vercel.app",
     "googleScholar": "https://scholar.google.com/citations?view_op=list_works&hl=en&user=LecfVDkAAAAJ",
     "scopus": ""
@@ -238,7 +238,7 @@ const IT_FACULTY_DATA = [
     "experience": "14 Years",
     "aoi": "Machine & Deep Learning, Optimization & Data StructureAlgorithm, Data Science",
     "email": "alpana.borse@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-alpana-borse.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-alpana-borse.jpg",
     "personalWebsite": "https://sites.google.com/view/alpanaborse",
     "googleScholar": "https://scholar.google.com/citations?user=L54Gg1kAAAAJ&hl=en",
     "scopus": ""
@@ -253,7 +253,7 @@ const IT_FACULTY_DATA = [
     "experience": "8 years",
     "aoi": "Data Structures and algorithms, Database Management Systems, Data Science, Computer Networks",
     "email": "sphurti.deshmukh@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-sphurti-deshmukh.webp",
+    "image": "assets/images/common/faculty-profile/faculty-sphurti-deshmukh.webp",
     "personalWebsite": "https://sphurtideshmukh.wordpress.com/about/",
     "googleScholar": "",
     "scopus": ""
@@ -268,7 +268,7 @@ const IT_FACULTY_DATA = [
     "experience": "10.3 Years",
     "aoi": "Python, Web Development",
     "email": "rohit.tate@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-rohit-tate.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-rohit-tate.jpg",
     "personalWebsite": "https://sites.google.com/pccoepune.org/rohit-v-tate/about",
     "googleScholar": "",
     "scopus": ""
@@ -283,7 +283,7 @@ const IT_FACULTY_DATA = [
     "experience": "5 years",
     "aoi": "Data Structures and algorithms, MANET, Computer Networks",
     "email": "shradha.tawade@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-shradha-tawade.webp",
+    "image": "assets/images/common/faculty-profile/faculty-shradha-tawade.webp",
     "personalWebsite": "https://shradha-tawade.netlify.app/",
     "googleScholar": "",
     "scopus": ""
@@ -298,7 +298,7 @@ const IT_FACULTY_DATA = [
     "experience": "6 Years",
     "aoi": "Data Security, AIML, Quantum computing, Blockchain",
     "email": "madhuri.kethari@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-madhuri-kethari.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-madhuri-kethari.jpg",
     "personalWebsite": "https://sites.google.com/pccoepune.org/mrs-madhuri-kethari/home?authuser=0",
     "googleScholar": "https://scholar.google.com/citations?authuser=1&user=3sjRsJkAAAAJ",
     "scopus": ""
@@ -313,7 +313,7 @@ const IT_FACULTY_DATA = [
     "experience": "6+ years",
     "aoi": "Digital Image Processing, Sensors & Automation",
     "email": "shweta.devdas@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-shweta-devdas.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-shweta-devdas.jpg",
     "personalWebsite": "https://sites.google.com/pccoepune.org/shwetadevdas/academics",
     "googleScholar": "https://scholar.google.co.in/citations?view_op=list_works&hl=en&user=aSBWlGsAAAAJ",
     "scopus": ""
@@ -328,7 +328,7 @@ const IT_FACULTY_DATA = [
     "experience": "12 years",
     "aoi": "Data Science, Artificial Intelligence, Machine Learning",
     "email": "vidhya.vasekar@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-vidhya-vasekar.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-vidhya-vasekar.jpg",
     "personalWebsite": "https://vidhya-vasekar.my.canva.site/",
     "googleScholar": "https://scholar.google.com/citations?user=DKyrvywAAAAJ&hl=en",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57200145957"
@@ -343,7 +343,7 @@ const IT_FACULTY_DATA = [
     "experience": "10.2 years",
     "aoi": "Artificial Intelligence, Machine Learning",
     "email": "prachi.karale@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-prachi-karale.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-prachi-karale.jpg",
     "personalWebsite": "https://sites.google.com/view/prachi-karale/home",
     "googleScholar": "https://scholar.google.com/citations?hl=en&user=Tj",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=60546645500"
@@ -358,7 +358,7 @@ const IT_FACULTY_DATA = [
     "experience": "14 years",
     "aoi": "Image Processing, Algorithms, Cryptography, Information Technology Retrieval",
     "email": "jyoti.manoorkar@pccoepune.org",
-    "image": "assets/images/faculty-profile/faculty-jyoti-manoorkar.webp",
+    "image": "assets/images/common/faculty-profile/faculty-jyoti-manoorkar.webp",
     "personalWebsite": "",
     "googleScholar": "https://scholar.google.com/citations?user=t3896KcAAAAJ&hl=en",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=55334252400"
@@ -373,7 +373,7 @@ const IT_FACULTY_DATA = [
     "experience": "17+ Years",
     "aoi": "",
     "email": "venkateswaranr@gmail.com",
-    "image": "assets/images/faculty-profile/faculty-r-venkateswaran.jpg",
+    "image": "assets/images/common/faculty-profile/faculty-r-venkateswaran.jpg",
     "personalWebsite": "",
     "googleScholar": "",
     "scopus": ""
