@@ -1,526 +1,188 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="view-transition" content="same-origin">
-  <title>ITSA Events | PCCOE Information Technology</title>
-  <meta name="description" content="ITSA Events - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#035a91">
-  <link rel="icon" type="image/png" href="assets/images/common/logo/favicon-32x32.png">
+<?php
+$pageTitle = 'ITSA Events | PCCOE Information Technology';
+$pageDescription = 'ITSA Events - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$bannerTitle = 'ITSA Events';
+$breadcrumbs = ['Student Corner', 'ITSA Events'];
+$sidebarSection = 'student';
+$activePage = 'itsa.php';
 
-  <!-- Fonts and icons -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-
-  <!-- Bootstrap 5 -->
-  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
-
-  <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
-
-  <!-- Shared Site Header & Navigation -->
-  <div data-pccoe-header data-pccoe-active="itsa.php"></div>
-
-  <!-- Page Header Banner -->
-  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
-    <div class="container">
-      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
-        <a href="index.php"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span>Student Corner</span>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span class="current-page">ITSA Events</span>
-      </nav>
-      <h1 class="page-title">ITSA Events</h1>
-      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
-    </div>
-  </section>
+include __DIR__ . '/partials/head.php';
+include __DIR__ . '/partials/header.php';
+include __DIR__ . '/partials/spotlight.php';
+include __DIR__ . '/partials/page-banner.php';
+?>
 
   <!-- Main Content with Sidebar -->
-  <main class="container py-4" id="main-content">
+  <div class="container py-4">
     <div class="row g-4">
 
-      <aside class="col-lg-3 col-md-4" aria-label="Student Corner Navigation">
-        <div>
-          <div data-pccoe-sidebar="student"></div>
-          <div data-pccoe-video></div>
-        </div>
+      <aside class="col-lg-3 col-md-4 sidebar-wrapper" aria-label="Student Corner Navigation">
+        <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
       <!-- ===== PAGE CONTENT START ===== -->
-      <div class="col-lg-9 col-md-8">
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
-<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
-<b>ITSA</b>
-</h2>
-</div>
-<div class="accordion" id="accordionExample">
-<div class="accordion-item">
-<h2 class="accordion-header">
-<button aria-controls="webWorkshop" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapse2" data-bs-toggle="collapse" type="button">
-<b> ITSA CORE TEAM
-									</b></button>
-</h2>
-<div aria-labelledby="webHeading" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapse2">
-<div class="accordion-body">
-<div class="row g-3">
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/common/itsa-event/faculty-tanuja-patankar.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Mrs. Tanuja Patankar</h5>
-<p class="card-text">(SDW Co-ordinator)</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/common/itsa-event/faculty-shradha-tawade.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Mrs. Shradha Tawade</h5>
-<p class="card-text">(ITSA Coordinator)</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/trijal-katti.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Trijal Katti</h5>
-<p class="card-text">(President)</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/viraj-pathare.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Viraj Pathare</h5>
-<p class="card-text">ITSA Vice President</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/mandar-patil.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Mandar Patil</h5>
-<p class="card-text">ITSA Secretary</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/prajjwal-singh.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Prajjwal Singh</h5>
-<p class="card-text">ITSA Treasurer</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/nishtha-parve.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Nishtha Parve </h5>
-<p class="card-text">Sponsorship and Budget Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/atharva-vikhe.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Atharva Vikhe</h5>
-<p class="card-text">Sponsorship and Budget Co-Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/ayush-chandwadkar.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Ayush Chandwadkar</h5>
-<p class="card-text">Event Management Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/saleha-shaikh.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Saleha Shaikh</h5>
-<p class="card-text">Event Management Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/kaumudi-gite.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Kaumudi Gite</h5>
-<p class="card-text">Event Management Co-Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/shriya-amilkanthwar.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Shriya Amilkanthwar</h5>
-<p class="card-text">Event Documentation Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/khushi-fulwani.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Khushi Fulwani</h5>
-<p class="card-text">Publicity and Social Media Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/aniket-gawande.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Aniket Gawande</h5>
-<p class="card-text">Technical Team Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/nikita-patil.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Nikita Patil</h5>
-<p class="card-text">Technical Team Co-Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/yashodhan-suryawanshi.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Yashodhan Suryawanshi</h5>
-<p class="card-text">Webmasters Team Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/shraddha-khalikar.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Shraddha Khalikar </h5>
-<p class="card-text">NSS Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/vishal-ganbote.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Vishal Ganbote </h5>
-<p class="card-text">NSS Co-Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/shrejal-bhardwaj.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Shrejal Bhardwaj</h5>
-<p class="card-text">ISR Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/reeya-patidar.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Reeya Patidar </h5>
-<p class="card-text">Art Circle Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/siddhesh-parkar.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Siddhesh Parkar </h5>
-<p class="card-text">Sports Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/sarthak-bhandari.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Sarthak Bhandari</h5>
-<p class="card-text">Sports Co-Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/sarang-kolekar.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Sarang Kolekar </h5>
-<p class="card-text">Logistics Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/om-shete.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Om Shete</h5>
-<p class="card-text">Logistics Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/shravani-patil.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Shravani Patil</h5>
-<p class="card-text">Design Lead</p>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 mb-4 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/abiral-subedi.webp"></div>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title">Abiral Subedi</h5>
-<p class="card-text">Higher Studies and CDPC</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
-<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>ITSA Events</b></h2>
-<div class="card-body">
-<div class="row g-3">
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/itsa-induction.png"></div>
-<a href="https://itsa-pccoe.pages.dev/" rel="noopener noreferrer" target="_blank">
-<div class="mask"> </div>
-</a>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title"><a href="https://itsa-pccoe.pages.dev/" rel="noopener noreferrer" target="_blank">  ITSA Website</a> </h5>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/2025/itsa-event/paxis-2025-logo.png"></div>
-<a href="assets/pdf/praxis-report-2025.pdf" rel="noopener noreferrer" target="_blank"> <div class="mask"> </div> </a>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title"><a href="assets/pdf/praxis-report-2025.pdf" rel="noopener noreferrer" target="_blank">  Paxis 2025  </a> </h5>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="अक्षरधारा" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/akshardhara-marathi-bhasha-divas.png"></div>
-<a href="assets/pdf/marathi-bhasha-divas-report.pdf" rel="noopener noreferrer" target="_blank">
-<div class="mask"> </div>
-</a>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title"><a href="assets/pdf/marathi-bhasha-divas-report.pdf" rel="noopener noreferrer" target="_blank">  अक्षरधारा</a> </h5>
-</div>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<div class="text-center"> <img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/2025/itsa-event/tech-plus-2025.jpg"></div>
-<a href="assets/pdf/itsa-induction-2025.pdf" rel="noopener noreferrer" target="_blank">
-<div class="mask"> </div>
-</a>
-</div>
-<div class="card-body">
-<div class="text-center">
-<h5 class="card-title"><a href="assets/pdf/itsa-induction-2025.pdf" rel="noopener noreferrer" target="_blank">  ITSA Induction</a> </h5>
-</div>
-</div>
-</div>
-</div>
-</div>
-<h6 class="card-header text-uppercase"><b>Gallery</b></h6>
-<div class="row g-3">
-<div class="col-md-3">
-<img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/marathi-bhasha-divas-01.jpg">
-</div>
-<div class="col-md-3">
-<img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/marathi-bhasha-divas-02.jpg">
-</div>
-<div class="col-md-3">
-<img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/marathi-bhasha-divas-03.webp">
-</div>
-<div class="col-md-3">
-<img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/marathi-bhasha-divas-04.jpg">
-</div>
-<div class="col-md-3">
-<img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/marathi-bhasha-divas-05.jpg">
-</div>
-<div class="col-md-3">
-<img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/marathi-bhasha-divas-06.jpg">
-</div>
-<div class="col-md-3">
-<img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/marathi-bhasha-divas-07.jpg">
-</div>
-<div class="col-md-3">
-<img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/marathi-bhasha-divas-08.jpg">
-</div>
-<div class="col-md-3">
-<img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/innoveda.webp">
-</div>
-<div class="col-md-3">
-<img alt="ITSA Events" class="img-fluid" loading="lazy" src="assets/images/undated/itsa-event/iot-workshop.webp">
-</div>
-</div>
-</div>
-</div>
-      </div>
+      <main class="col-lg-9 col-md-8 main-content-stream" id="main-content">
+
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-users" aria-hidden="true"></i> ITSA
+            </h2>
+          </div>
+          <div class="content-card-body">
+            <div class="accordion pccoe-accordion" id="itsaTeamAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header" id="itsaTeamHeading1">
+                  <button aria-controls="itsaTeamCollapse1" aria-expanded="true" class="accordion-button" data-bs-target="#itsaTeamCollapse1" data-bs-toggle="collapse" type="button">
+                    ITSA CORE TEAM
+                  </button>
+                </h3>
+                <div aria-labelledby="itsaTeamHeading1" class="accordion-collapse collapse show" data-bs-parent="#itsaTeamAccordion" id="itsaTeamCollapse1">
+                  <div class="accordion-body">
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3 text-center">
+                      <?php
+                      $itsaTeam = [
+                        ['assets/images/common/itsa-event/faculty-tanuja-patankar.webp', 'Mrs. Tanuja Patankar', '(SDW Co-ordinator)'],
+                        ['assets/images/common/itsa-event/faculty-shradha-tawade.webp', 'Mrs. Shradha Tawade', '(ITSA Coordinator)'],
+                        ['assets/images/undated/itsa-event/trijal-katti.webp', 'Trijal Katti', '(President)'],
+                        ['assets/images/undated/itsa-event/viraj-pathare.webp', 'Viraj Pathare', 'ITSA Vice President'],
+                        ['assets/images/undated/itsa-event/mandar-patil.webp', 'Mandar Patil', 'ITSA Secretary'],
+                        ['assets/images/undated/itsa-event/prajjwal-singh.webp', 'Prajjwal Singh', 'ITSA Treasurer'],
+                        ['assets/images/undated/itsa-event/nishtha-parve.webp', 'Nishtha Parve', 'Sponsorship and Budget Lead'],
+                        ['assets/images/undated/itsa-event/atharva-vikhe.webp', 'Atharva Vikhe', 'Sponsorship and Budget Co-Lead'],
+                        ['assets/images/undated/itsa-event/ayush-chandwadkar.webp', 'Ayush Chandwadkar', 'Event Management Lead'],
+                        ['assets/images/undated/itsa-event/saleha-shaikh.webp', 'Saleha Shaikh', 'Event Management Lead'],
+                        ['assets/images/undated/itsa-event/kaumudi-gite.webp', 'Kaumudi Gite', 'Event Management Co-Lead'],
+                        ['assets/images/undated/itsa-event/shriya-amilkanthwar.webp', 'Shriya Amilkanthwar', 'Event Documentation Lead'],
+                        ['assets/images/undated/itsa-event/khushi-fulwani.webp', 'Khushi Fulwani', 'Publicity and Social Media Lead'],
+                        ['assets/images/undated/itsa-event/aniket-gawande.webp', 'Aniket Gawande', 'Technical Team Lead'],
+                        ['assets/images/undated/itsa-event/nikita-patil.webp', 'Nikita Patil', 'Technical Team Co-Lead'],
+                        ['assets/images/undated/itsa-event/yashodhan-suryawanshi.webp', 'Yashodhan Suryawanshi', 'Webmasters Team Lead'],
+                        ['assets/images/undated/itsa-event/shraddha-khalikar.webp', 'Shraddha Khalikar', 'NSS Lead'],
+                        ['assets/images/undated/itsa-event/vishal-ganbote.webp', 'Vishal Ganbote', 'NSS Co-Lead'],
+                        ['assets/images/undated/itsa-event/shrejal-bhardwaj.webp', 'Shrejal Bhardwaj', 'ISR Lead'],
+                        ['assets/images/undated/itsa-event/reeya-patidar.webp', 'Reeya Patidar', 'Art Circle Lead'],
+                        ['assets/images/undated/itsa-event/siddhesh-parkar.webp', 'Siddhesh Parkar', 'Sports Lead'],
+                        ['assets/images/undated/itsa-event/sarthak-bhandari.webp', 'Sarthak Bhandari', 'Sports Co-Lead'],
+                        ['assets/images/undated/itsa-event/sarang-kolekar.webp', 'Sarang Kolekar', 'Logistics Lead'],
+                        ['assets/images/undated/itsa-event/om-shete.webp', 'Om Shete', 'Logistics Lead'],
+                        ['assets/images/undated/itsa-event/shravani-patil.webp', 'Shravani Patil', 'Design Lead'],
+                        ['assets/images/undated/itsa-event/abiral-subedi.webp', 'Abiral Subedi', 'Higher Studies and CDPC'],
+                      ];
+                      foreach ($itsaTeam as $member): ?>
+                      <div class="col">
+                        <article class="card h-100 border shadow-sm overflow-hidden">
+                          <div class="team-avatar-box">
+                            <img alt="ITSA Events" loading="lazy" decoding="async" src="<?= pccoe_e($member[0]) ?>">
+                          </div>
+                          <div class="card-body">
+                            <h4 class="h6 fw-bold text-navy-dark mb-1"><?= pccoe_e($member[1]) ?></h4>
+                            <p class="small text-secondary mb-0"><?= pccoe_e($member[2]) ?></p>
+                          </div>
+                        </article>
+                      </div>
+                      <?php endforeach; ?>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-calendar-week" aria-hidden="true"></i> ITSA Events
+            </h2>
+          </div>
+          <div class="content-card-body d-flex flex-column gap-4">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 text-center">
+              <div class="col">
+                <a class="text-decoration-none d-block h-100" href="https://itsa-pccoe.pages.dev/" rel="noopener noreferrer" target="_blank">
+                  <article class="card h-100 border shadow-sm overflow-hidden">
+                    <div class="p-3 bg-light d-flex align-items-center justify-content-center flex-grow-1">
+                      <img alt="ITSA Events" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/undated/itsa-event/itsa-induction.png">
+                    </div>
+                    <div class="card-body bg-white border-top py-2">
+                      <h3 class="h6 fw-bold text-navy-dark mb-0">ITSA Website</h3>
+                    </div>
+                  </article>
+                </a>
+              </div>
+              <div class="col">
+                <a class="text-decoration-none d-block h-100" href="assets/pdf/praxis-report-2025.pdf" rel="noopener noreferrer" target="_blank">
+                  <article class="card h-100 border shadow-sm overflow-hidden">
+                    <div class="p-3 bg-light d-flex align-items-center justify-content-center flex-grow-1">
+                      <img alt="ITSA Events" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/2025/itsa-event/paxis-2025-logo.png">
+                    </div>
+                    <div class="card-body bg-white border-top py-2">
+                      <h3 class="h6 fw-bold text-navy-dark mb-0">Paxis 2025</h3>
+                    </div>
+                  </article>
+                </a>
+              </div>
+              <div class="col">
+                <a class="text-decoration-none d-block h-100" href="assets/pdf/marathi-bhasha-divas-report.pdf" rel="noopener noreferrer" target="_blank">
+                  <article class="card h-100 border shadow-sm overflow-hidden">
+                    <div class="p-3 bg-light d-flex align-items-center justify-content-center flex-grow-1">
+                      <img alt="अक्षरधारा" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/undated/itsa-event/akshardhara-marathi-bhasha-divas.png">
+                    </div>
+                    <div class="card-body bg-white border-top py-2">
+                      <h3 class="h6 fw-bold text-navy-dark mb-0">अक्षरधारा</h3>
+                    </div>
+                  </article>
+                </a>
+              </div>
+              <div class="col">
+                <a class="text-decoration-none d-block h-100" href="assets/pdf/itsa-induction-2025.pdf" rel="noopener noreferrer" target="_blank">
+                  <article class="card h-100 border shadow-sm overflow-hidden">
+                    <div class="p-3 bg-light d-flex align-items-center justify-content-center flex-grow-1">
+                      <img alt="ITSA Events" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/2025/itsa-event/tech-plus-2025.jpg">
+                    </div>
+                    <div class="card-body bg-white border-top py-2">
+                      <h3 class="h6 fw-bold text-navy-dark mb-0">ITSA Induction</h3>
+                    </div>
+                  </article>
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="h6 fw-bold text-navy-dark text-uppercase mb-3">Gallery</h3>
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3">
+                <?php
+                $itsaGallery = [
+                  'assets/images/undated/itsa-event/marathi-bhasha-divas-01.jpg',
+                  'assets/images/undated/itsa-event/marathi-bhasha-divas-02.jpg',
+                  'assets/images/undated/itsa-event/marathi-bhasha-divas-03.webp',
+                  'assets/images/undated/itsa-event/marathi-bhasha-divas-04.jpg',
+                  'assets/images/undated/itsa-event/marathi-bhasha-divas-05.jpg',
+                  'assets/images/undated/itsa-event/marathi-bhasha-divas-06.jpg',
+                  'assets/images/undated/itsa-event/marathi-bhasha-divas-07.jpg',
+                  'assets/images/undated/itsa-event/marathi-bhasha-divas-08.jpg',
+                  'assets/images/undated/itsa-event/innoveda.webp',
+                  'assets/images/undated/itsa-event/iot-workshop.webp',
+                ];
+                foreach ($itsaGallery as $src): ?>
+                <div class="col">
+                  <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="<?= pccoe_e($src) ?>" data-lightbox-caption="ITSA Events" tabindex="0" role="button" aria-label="View ITSA Event photo">
+                    <div class="aiml-gallery-thumb">
+                      <img alt="ITSA Events" loading="lazy" decoding="async" src="<?= pccoe_e($src) ?>">
+                      <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </div>
+                  </figure>
+                </div>
+                <?php endforeach; ?>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
       <!-- ===== PAGE CONTENT END ===== -->
 
     </div>
-  </main>
+  </div>
 
-  <!-- Shared Master Footer & Back to Top -->
-  <div data-pccoe-footer></div>
-
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/site-components.js"></script>
-  <script src="assets/js/main.js"></script>
-</body>
-</html>
+<?php include __DIR__ . '/partials/footer.php'; ?>

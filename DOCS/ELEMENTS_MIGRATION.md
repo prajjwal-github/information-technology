@@ -42,14 +42,14 @@
 | 28 | `infrastructure.php` | Batch 5 | Departmental Laboratories, Classrooms & Hardware | `#01, #02, #03, #05, #06, #07, #08, #10, #16, #17, #22, #29, #34` | Done |
 | 29 | `research_facilities.php` | Batch 5 | R&D Facility & Embedded Video Showcase | `#01, #02, #03, #05, #06, #07, #08, #17, #20, #29, #31` | Done |
 | 30 | `library.php` | Batch 5 | Department Library Rules & E-Resources | `#01, #02, #03, #05, #06, #07, #08, #17, #22, #24, #29, #35` | Done |
-| 31 | `professional-chapters.php` | Batch 6 | Professional Body Student Chapters (IEEE, MLSC, GDGC) | `#01, #02, #03, #05, #06, #07, #08, #13, #17, #22, #29, #31` | Pending |
-| 32 | `student-dev-welfare.php` | Batch 6 | SDW Cells, Team, Initiatives & Best Outgoing Awards | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #11, #16, #17, #22, #29, #34` | Pending |
-| 33 | `stud_satisfaction.php` | Batch 6 | Student Satisfaction Index (Table + Chart.js Canvas) | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #29` | Pending |
-| 34 | `stud-achievements.php` | Batch 6 | Student Achievements (Carousel, Accordions, Tables & Gallery) | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #16, #17, #25, #28, #29, #34` | Pending |
-| 35 | `pdc.php` | Batch 6 | Events Conducted Under PDC / IIC | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Pending |
-| 36 | `itsa.php` | Batch 6 | IT Student Association & Chapters Hub | `#01, #02, #03, #05, #06, #07, #08, #13, #17, #22, #29, #31` | Pending |
-| 37 | `itsa-event.php` | Batch 6 | ITSA Coordinators, Core Team & Event Reports | `#01, #02, #03, #05, #06, #07, #08, #09, #11, #12, #16, #17, #29, #34` | Pending |
-| 38 | `codechef-core-team.php` | Batch 6 | CodeChef Chapter Core Team & Events | `#01, #02, #03, #05, #06, #07, #08, #11, #16, #17, #29, #34` | Pending |
+| 31 | `professional-chapters.php` | Batch 6 | Professional Body Student Chapter (IEEE, MLSC, GDGC) | `#01, #02, #03, #05, #06, #07, #08, #13, #17, #22, #29, #31` | Done |
+| 32 | `student-dev-welfare.php` | Batch 6 | SDW Cells, Team, Initiatives & Best Outgoing Awards | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #11, #16, #17, #22, #29, #34` | Done |
+| 33 | `stud_satisfaction.php` | Batch 6 | Student Satisfaction Index (Table + Chart.js Canvas) | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #29` | Done |
+| 34 | `stud-achievements.php` | Batch 6 | Student Achievements (Carousel, Accordions, Tables & Gallery) | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #16, #17, #25, #28, #29, #34` | Done |
+| 35 | `pdc.php` | Batch 6 | Events Conducted Under PDC / IIC | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Done |
+| 36 | `itsa.php` | Batch 6 | IT Student Association & Chapters Hub | `#01, #02, #03, #05, #06, #07, #08, #13, #17, #22, #29, #31` | Done |
+| 37 | `itsa-event.php` | Batch 6 | ITSA Coordinators, Core Team & Event Reports | `#01, #02, #03, #05, #06, #07, #08, #09, #11, #12, #16, #17, #29, #34` | Done |
+| 38 | `codechef-core-team.php` | Batch 6 | CodeChef Chapter Core Team & Events | `#01, #02, #03, #05, #06, #07, #08, #11, #16, #17, #29, #34` | Done |
 | 39 | `gdgc-core-team.php` | Batch 6 | GDGC Core Team & Chapter Events | `#01, #02, #03, #05, #06, #07, #08, #11, #16, #17, #29, #34` | Pending |
 | 40 | `ieee-core-team.php` | Batch 6 | IEEE Core Team & Chapter Events | `#01, #02, #03, #05, #06, #07, #08, #11, #16, #17, #29, #34` | Pending |
 | 41 | `mlsc-core-team.php` | Batch 6 | MLSC Core Team & Chapter Events | `#01, #02, #03, #05, #06, #07, #08, #11, #16, #17, #29, #34` | Pending |
