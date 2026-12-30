@@ -6,7 +6,7 @@ $pageKeywords = 'Higher Study Cell Events, PCCOE Information Technology, Departm
 $bannerTitle = 'Higher Study Cell Events';
 $breadcrumbs = ['Student Corner', 'Higher Study Cell Events'];
 $sidebarSection = 'student';
-$activePage = 'higher-studies.php';
+$activePage = 'student-dev-welfare.php';
 
 include __DIR__ . '/partials/head.php';
 include __DIR__ . '/partials/header.php';

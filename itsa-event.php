@@ -6,7 +6,7 @@ $pageKeywords = 'ITSA Events, PCCOE Information Technology, Department of Inform
 $bannerTitle = 'ITSA Events';
 $breadcrumbs = ['Student Corner', 'ITSA Events'];
 $sidebarSection = 'student';
-$activePage = 'itsa.php';
+$activePage = 'student-dev-welfare.php';
 
 include __DIR__ . '/partials/head.php';
 include __DIR__ . '/partials/header.php';

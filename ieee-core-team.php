@@ -6,7 +6,7 @@ $pageKeywords = 'IEEE Core Team, PCCOE Information Technology, Department of Inf
 $bannerTitle = 'IEEE Core Team';
 $breadcrumbs = ['Student Corner', 'IEEE Core Team'];
 $sidebarSection = 'student';
-$activePage = 'itsa.php';
+$activePage = 'student-dev-welfare.php';
 
 include __DIR__ . '/partials/head.php';
 include __DIR__ . '/partials/header.php';

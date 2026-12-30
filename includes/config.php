@@ -117,7 +117,6 @@ $NAV_MENU = [
             ['label' => 'B.Tech Information Technology', 'href' => 'b-tech-it.php'],
             ['label' => 'M.Tech(AI & DS) IT Engineering', 'href' => 'm-tech-it.php'],
             ['label' => 'Syllabus', 'href' => 'btechsyllabus.php'],
-            ['label' => 'Syllabi Archives', 'href' => 'archives_syllabi.php'],
             ['label' => 'Examination', 'href' => 'https://www.pccoepune.com/timetable-examinations.php', 'external' => true],
             ['label' => 'Timetable', 'href' => 'timetables.php'],
             ['label' => 'Academic Calendar', 'href' => 'acalender.php'],
@@ -130,7 +129,6 @@ $NAV_MENU = [
         'href'  => '#',
         'items' => [
             ['label' => 'Research Coordinator Desk', 'href' => 'research-coordinator-desk.php'],
-            ['label' => 'Research Areas - SIGs', 'href' => 'research-area-sigs.php'],
             ['label' => 'Intellectual Property Rights', 'href' => 'patents-and-copyrights.php'],
             ['label' => 'Publication', 'href' => 'publication.php'],
             ['label' => 'Research Funding', 'href' => 'research-grants-publications.php'],
@@ -148,14 +146,9 @@ $NAV_MENU = [
         'href'  => '#',
         'items' => [
             ['label' => 'Professional Body Student Chapter', 'href' => 'professional-chapters.php'],
-            ['label' => 'Student Development & Welfare', 'href' => 'student-dev-welfare.php'],
-            ['label' => 'Student Satisfaction Index', 'href' => 'stud_satisfaction.php'],
+            ['label' => 'Student Development and Welfare', 'href' => 'student-dev-welfare.php'],
             ['label' => 'Student Achievement', 'href' => 'stud-achievements.php'],
             ['label' => 'Events Conducted', 'href' => 'pdc.php'],
-            ['label' => 'IT Student Association (ITSA)', 'href' => 'itsa.php'],
-            ['label' => 'NSS & ISR', 'href' => 'nss-and-isr.php'],
-            ['label' => 'Higher Studies', 'href' => 'higher-studies.php'],
-            ['label' => 'Student Activities', 'href' => 'stud-activities.php'],
         ],
     ],
     [
@@ -180,18 +173,15 @@ $NAV_MENU = [
             ['label' => 'Infrastructure', 'href' => 'infrastructure.php'],
             ['label' => 'Research Facilities', 'href' => 'research_facilities.php'],
             ['label' => 'Library', 'href' => 'library.php'],
+            ['label' => 'Tutorial Room', 'href' => 'tutorial-room.php'],
         ],
     ],
     [
         'key'   => 'activities',
         'label' => 'Activities',
         'icon'  => 'fa-solid fa-calendar-check',
-        'href'  => '#',
-        'items' => [
-            ['label' => 'Department Activities', 'href' => 'activities.php'],
-            ['label' => 'Workshops', 'href' => 'workshops.php'],
-            ['label' => 'Notices & Announcements', 'href' => 'notices.php'],
-        ],
+        'href'  => 'activities.php',
+        'items' => [],
     ],
     [
         'key'   => 'contact',
@@ -210,9 +200,8 @@ $HOME_PORTAL_LINKS = [
     ['label' => 'B.Tech Information Technology', 'href' => 'b-tech-it.php'],
     ['label' => 'M.Tech(AI & DS) IT Engineering', 'href' => 'm-tech-it.php'],
     ['label' => 'Syllabus', 'href' => 'btechsyllabus.php'],
-    ['label' => 'Research Areas - SIGs', 'href' => 'research-area-sigs.php'],
     ['label' => 'Placements', 'href' => 'placements.php'],
-    ['label' => 'Student Development & Welfare', 'href' => 'student-dev-welfare.php'],
+    ['label' => 'Student Development and Welfare', 'href' => 'student-dev-welfare.php'],
     ['label' => 'Contact us', 'href' => 'contact.php'],
 ];
 
