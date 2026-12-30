@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Faculty Profile | PCCOE Information Technology';
 $pageDescription = 'Faculty Profile - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Faculty Profile, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Faculty Profile';
 $breadcrumbs = ['People', 'Faculty Profile'];
 $sidebarSection = 'people';

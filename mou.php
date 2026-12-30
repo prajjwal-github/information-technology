@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'MOU | PCCOE Information Technology';
 $pageDescription = 'MOU - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'MOU, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'MOU';
 $breadcrumbs = ['Placements', 'MOU'];
 $sidebarSection = 'placements';

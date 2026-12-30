@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Intellectual Property Rights | PCCOE Information Technology';
 $pageDescription = 'Intellectual Property Rights - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Intellectual Property Rights, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Intellectual Property Rights';
 $breadcrumbs = ['Research', 'Intellectual Property Rights'];
 $sidebarSection = 'research';

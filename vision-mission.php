@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Vision and Mission | PCCOE Information Technology';
 $pageDescription = 'Vision and Mission - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Vision and Mission, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Vision and Mission';
 $breadcrumbs = ['About us', 'Vision and Mission'];
 $sidebarSection = 'about';

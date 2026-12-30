@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Industrial Visit &amp; Training Program | PCCOE Information Technology';
 $pageDescription = 'Industrial Visit &amp; Training Program - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Industrial Visit &amp; Training Program, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Industrial Visit &amp; Training Program';
 $breadcrumbs = ['Placements', 'Industrial Visit & Training Program'];
 $sidebarSection = 'placements';

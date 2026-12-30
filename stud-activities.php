@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Student Activities | PCCOE Information Technology';
 $pageDescription = 'Student Activities - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Student Activities, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Student Activities';
 $breadcrumbs = ['Student Corner', 'Student Activities'];
 $sidebarSection = 'student';

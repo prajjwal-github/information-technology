@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'M.Tech(AI & DS) IT Engineering | PCCOE Information Technology';
 $pageDescription = 'M.Tech(AI &amp; DS) IT Engineering - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'M.Tech(AI & DS) IT Engineering, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'M.Tech(AI & DS) IT Engineering';
 $breadcrumbs = ['Academics', 'M.Tech(AI & DS) IT Engineering'];
 $sidebarSection = 'academics';

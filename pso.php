@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = "PO's/PSO/PEO's | PCCOE Information Technology";
 $pageDescription = "PO's/PSO/PEO's - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.";
+$pageKeywords = 'Pso, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = "PO's/PSO/PEO's";
 $breadcrumbs = ['About us', "PO's/PSO/PEO's"];
 $sidebarSection = 'about';

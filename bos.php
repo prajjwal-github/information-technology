@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Board of Studies | PCCOE Information Technology';
 $pageDescription = 'Board of Studies - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Board of Studies, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Board of Studies';
 $breadcrumbs = ['About us', 'Board of Studies'];
 $sidebarSection = 'about';

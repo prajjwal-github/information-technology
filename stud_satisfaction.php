@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Student Satisfaction Index | PCCOE Information Technology';
 $pageDescription = 'Student Satisfaction Index - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Student Satisfaction Index, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Student Satisfaction Index';
 $breadcrumbs = ['Student Corner', 'Student Satisfaction Index'];
 $sidebarSection = 'student';

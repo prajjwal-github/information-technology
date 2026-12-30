@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Consultancy Work | PCCOE Information Technology';
 $pageDescription = 'Consultancy Work - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Consultancy Work, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Consultancy Work';
 $breadcrumbs = ['Research', 'Consultancy Work'];
 $sidebarSection = 'research';

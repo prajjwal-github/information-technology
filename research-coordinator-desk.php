@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Research Coordinator Desk | PCCOE Information Technology';
 $pageDescription = 'Research Coordinator Desk - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Research Coordinator Desk, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Research Coordinator Desk';
 $breadcrumbs = ['Research', 'Research Coordinator Desk'];
 $sidebarSection = 'research';

@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Academic Calender | PCCOE Information Technology';
 $pageDescription = 'Academic Calender - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Academic Calender, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Academic Calender';
 $breadcrumbs = ['Academics', 'Academic Calender'];
 $sidebarSection = 'academics';

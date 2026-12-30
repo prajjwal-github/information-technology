@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Infrastructure | PCCOE Information Technology';
 $pageDescription = 'Infrastructure - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Infrastructure, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Infrastructure';
 $breadcrumbs = ['Facilities', 'Infrastructure'];
 $sidebarSection = 'facilities';

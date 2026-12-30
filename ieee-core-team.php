@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'IEEE Core Team | PCCOE Information Technology';
 $pageDescription = 'IEEE Core Team - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'IEEE Core Team, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'IEEE Core Team';
 $breadcrumbs = ['Student Corner', 'IEEE Core Team'];
 $sidebarSection = 'student';

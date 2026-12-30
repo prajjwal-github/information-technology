@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Timetable | PCCOE Information Technology';
 $pageDescription = 'Timetable - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Timetable, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Timetable';
 $breadcrumbs = ['Academics', 'Timetable'];
 $sidebarSection = 'academics';

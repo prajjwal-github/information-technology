@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'PCCOE | Information Technology';
 $pageDescription = 'Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune. Course started in the year 2001.';
+$pageKeywords = 'PCCOE, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $sidebarSection = 'home';
 $showHomeSidebarExtras = true;
 

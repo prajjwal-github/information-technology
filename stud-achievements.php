@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Student Achievement | PCCOE Information Technology';
 $pageDescription = 'Student Achievement - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Student Achievement, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Student Achievement';
 $breadcrumbs = ['Student Corner', 'Student Achievement'];
 $sidebarSection = 'student';

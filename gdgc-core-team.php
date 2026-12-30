@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'GDGC Core Team | PCCOE Information Technology';
 $pageDescription = 'GDGC Core Team - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'GDGC Core Team, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'GDGC Core Team';
 $breadcrumbs = ['Student Corner', 'GDGC Core Team'];
 $sidebarSection = 'student';

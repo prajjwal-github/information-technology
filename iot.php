@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Internet Of Things Lab | PCCOE Information Technology';
 $pageDescription = 'Internet Of Things Lab - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Internet Of Things Lab, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Internet Of Things Lab';
 $breadcrumbs = ['Research', 'Internet Of Things Lab'];
 $sidebarSection = 'research';

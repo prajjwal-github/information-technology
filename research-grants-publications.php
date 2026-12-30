@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Research Funding | PCCOE Information Technology';
 $pageDescription = 'Research Funding - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Research Funding, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Research Funding';
 $breadcrumbs = ['Research', 'Research Funding'];
 $sidebarSection = 'research';

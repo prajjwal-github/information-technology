@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Research Areas - SIGs | PCCOE Information Technology';
 $pageDescription = 'Research Areas - SIGs - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Research Areas - SIGs, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Research Areas - SIGs';
 $breadcrumbs = ['Research', 'Research Areas - SIGs'];
 $sidebarSection = 'research';

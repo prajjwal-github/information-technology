@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Center of Excellence | PCCOE Information Technology';
 $pageDescription = 'Center of Excellence - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Center of Excellence, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Center of Excellence';
 $breadcrumbs = ['Research', 'Center of Excellence'];
 $sidebarSection = 'research';

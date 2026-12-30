@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Syllabus | PCCOE Information Technology';
 $pageDescription = 'Syllabus - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Syllabus, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Syllabus';
 $breadcrumbs = ['Academics', 'Syllabus'];
 $sidebarSection = 'academics';

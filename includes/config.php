@@ -4,11 +4,20 @@
  * for PCCOE Department of Information Technology.
  */
 
+if (!defined('SITE_BASE_URL')) {
+    define('SITE_BASE_URL', 'https://it.pccoepune.com');
+}
 if (!defined('SITE_URL')) {
-    define('SITE_URL', 'https://it.pccoepune.com/');
+    define('SITE_URL', SITE_BASE_URL . '/');
 }
 if (!defined('ASSET_VERSION')) {
     define('ASSET_VERSION', '20261230');
+}
+if (!defined('DEFAULT_OG_IMAGE')) {
+    define('DEFAULT_OG_IMAGE', SITE_BASE_URL . '/assets/images/common/logo/pccoe-logo.webp');
+}
+if (!defined('DEFAULT_FAVICON')) {
+    define('DEFAULT_FAVICON', 'assets/images/common/logo/favicon-32x32.png');
 }
 if (!defined('TRUST_NAME')) {
     define('TRUST_NAME', "PIMPRI CHINCHWAD EDUCATION TRUST's");

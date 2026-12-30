@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'DevOps Center of Excellence | PCCOE Information Technology';
 $pageDescription = 'DevOps Center of Excellence - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'DevOps Center of Excellence, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'DevOps Center of Excellence';
 $breadcrumbs = ['Research', 'DevOps Center of Excellence'];
 $sidebarSection = 'research';

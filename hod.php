@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'HOD Desk | PCCOE Information Technology';
 $pageDescription = 'HOD Desk - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'HOD Desk, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'HOD Desk';
 $breadcrumbs = ['About us', 'HOD Desk'];
 $sidebarSection = 'about';

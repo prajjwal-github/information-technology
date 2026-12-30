@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Higher Study Cell Events | PCCOE Information Technology';
 $pageDescription = 'Higher Study Cell Events - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Higher Study Cell Events, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Higher Study Cell Events';
 $breadcrumbs = ['Student Corner', 'Higher Study Cell Events'];
 $sidebarSection = 'student';

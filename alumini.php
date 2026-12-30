@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Alumni | PCCOE Information Technology';
 $pageDescription = 'Alumni - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Alumni, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Alumni';
 $breadcrumbs = ['Placements', 'Alumni'];
 $sidebarSection = 'placements';

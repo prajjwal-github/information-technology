@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'CodeChef Core Team | PCCOE Information Technology';
 $pageDescription = 'CodeChef Core Team - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'CodeChef Core Team, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'CodeChef Core Team';
 $breadcrumbs = ['Student Corner', 'CodeChef Core Team'];
 $sidebarSection = 'student';

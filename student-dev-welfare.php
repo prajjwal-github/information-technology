@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Student Development and Welfare | PCCOE Information Technology';
 $pageDescription = 'Student Development and Welfare - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Student Development and Welfare, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Student Development and Welfare';
 $breadcrumbs = ['Student Corner', 'Student Development and Welfare'];
 $sidebarSection = 'student';

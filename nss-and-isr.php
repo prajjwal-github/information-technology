@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'NSS &amp; ISR | PCCOE Information Technology';
 $pageDescription = 'NSS &amp; ISR - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'NSS &amp; ISR, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'NSS &amp; ISR';
 $breadcrumbs = ['Student Corner', 'NSS & ISR'];
 $sidebarSection = 'student';

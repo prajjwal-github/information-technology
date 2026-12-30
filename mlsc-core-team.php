@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'MLSC Core Team | PCCOE Information Technology';
 $pageDescription = 'MLSC Core Team - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'MLSC Core Team, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'MLSC Core Team';
 $breadcrumbs = ['Student Corner', 'MLSC Core Team'];
 $sidebarSection = 'student';

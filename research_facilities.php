@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Research Facilities | PCCOE Information Technology';
 $pageDescription = 'Research Facilities - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Research Facilities, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Research Facilities';
 $breadcrumbs = ['Facilities', 'Research Facilities'];
 $sidebarSection = 'facilities';
@@ -28,13 +30,11 @@ include __DIR__ . '/partials/page-banner.php';
             </h2>
           </div>
           <div class="content-card-body">
-            <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm border">
-              <iframe src="https://it.pccoepune.com/assets/videos/rd_vid.mp4" title="Research and Development Facility Tour" allowfullscreen></iframe>
-            </div>
-            <div class="mt-3">
-              <a class="btn btn-primary btn-sm" href="https://it.pccoepune.com/assets/videos/rd_vid.mp4" rel="noopener noreferrer" target="_blank">
-                <i class="fa-solid fa-up-right-from-square me-1" aria-hidden="true"></i> Open R&amp;D Video Directly
-              </a>
+            <div class="ratio ratio-16x9 bg-dark rounded overflow-hidden shadow-sm border">
+              <video controls preload="metadata" class="w-100 h-100 object-fit-contain">
+                <source src="assets/videos/rd_vid.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
             </div>
           </div>
         </section>

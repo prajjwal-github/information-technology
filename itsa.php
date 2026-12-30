@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'IT Student Association (ITSA) | PCCOE Information Technology';
 $pageDescription = 'IT Student Association (ITSA) - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'IT Student Association (ITSA), PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'IT Student Association (ITSA)';
 $breadcrumbs = ['Student Corner', 'IT Student Association (ITSA)'];
 $sidebarSection = 'student';

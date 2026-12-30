@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Internships | PCCOE Information Technology';
 $pageDescription = 'Internships - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Internships, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Internships';
 $breadcrumbs = ['Placements', 'Internships'];
 $sidebarSection = 'placements';

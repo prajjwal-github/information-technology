@@ -1,6 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Professional Body Student Chapter | PCCOE Information Technology';
 $pageDescription = 'Professional Body Student Chapter - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$pageKeywords = 'Professional Body Student Chapter, PCCOE Information Technology, Department of Information Technology, PCCOE Pune';
 $bannerTitle = 'Professional Body Student Chapter';
 $breadcrumbs = ['Student Corner', 'Professional Body Student Chapter'];
 $sidebarSection = 'student';
