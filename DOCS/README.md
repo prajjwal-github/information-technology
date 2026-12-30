@@ -1,95 +1,117 @@
 # Department of Information Technology – PCCOE Pune (Developer Handover)
 
-Website for the **Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune**, now structured as **`.php` pages with year-wise local media folders** for **Apache + PHP** hosting (`FileZilla` upload target), built using **HTML5, PHP-served static markup, CSS3, Bootstrap 5, Vanilla JavaScript, and Font Awesome** (no frameworks, no build step).
+Website for the **Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune**, structured as **server-rendered PHP include pages (`includes/` + `partials/`) following the PCCOE Elements Library & Coding Standards**, with **year-wise local media folders** for **Apache + PHP** hosting (`FileZilla` upload target). Built with **HTML5, PHP includes, CSS3, Bootstrap 5.3.3, Vanilla JavaScript, and Font Awesome** (no frameworks, no build step).
 
-## 1. Design Source & Architecture
+> **Note on Handover PDF:** `DOCS/IT_Department_Website_Handover.pdf` reflects an earlier revision and is **out of date** (intentionally not regenerated in the `elements-standards` migration). See `DOCS/ELEMENTS_MIGRATION.md` for the full 53-page elements mapping table.
 
-- **Unified Design System:** Adopted from the PCCOE departmental reference design (`MayurKharat0390/PCCOE-Computer-Dept`) so all PCCOE departments share one consistent visual identity, `:root` CSS tokens, layout structure, and reusable shell architecture.
-- **Department-Agnostic Shared Assets:**
-  - `assets/css/style.css` — `:root` design tokens (`--shadow-sidebar`, `--pccoe-navy-royal`, `--pccoe-gold-wash`), typography (`Outfit` + `Plus Jakarta Sans`), top strip, brand header pill (`+1px` `.dept-title-text`, `-1px` `.college-name`), cerulean sticky navigation (`font-weight: 700`), spotlight ticker bar, compact breadcrumbs (`0.75rem`, `gap: 6px`), hero slider, KPI counters, sidebars (`--shadow-sidebar: 0 1px 4px rgba(4, 40, 71, 0.12)`), footer, page banners, cards, tables, accordions, PDF cards, WCAG AA contrast fixes, and accessibility rules (`prefers-reduced-motion`, `body.contrast-high`, `A-/A/A+`).
-  - `assets/js/site-components.js` — Reusable loader for `[data-pccoe-header]`, `[data-pccoe-spotlight]` (auto-inserted below header on every page), `[data-pccoe-footer]`, `[data-pccoe-video]`, and `[data-pccoe-sidebar]`. Handles `.php`, legacy `.html`, and extensionless Apache URLs (`/about` → `about.php`); child sub-pages pass `data-pccoe-active="<parent>.php"`.
-  - `assets/js/main.js` — Sticky nav, mobile drawer & accordions, hero slider & touch swipe, testimonial carousel & `"Read more"` toggle, KPI counters, back-to-top, accessibility font scale & high-contrast persistence, notice board auto-scroll, welcome FDP popup, and reusable `window.PCCOE_UI` directory helpers.
-- **Department Content Separation:** All IT copy, photos, faculty records (`data/faculty-data.js`), PDFs, contacts (`Pccoeitdept@gmail.com`, `pccoeadmin@gmail.com`, `+91 - 9960984347`, `020-27600061-2222`), and navigation items live strictly inside the root `.php` files, `partials/*.php`, and `data/`.
+---
+
+## 1. Architecture & Layered Stylesheets
+
+- **Server-Side PHP Shell (`includes/` & `partials/`):**
+  - `includes/config.php` — Central site constants (`SITE_URL`, `ASSET_VERSION`, institute/department contact details), `$SOCIAL_LINKS`, `$NAV_MENU` dropdown definition, `$HOME_PORTAL_LINKS`, and active-route helpers (`pccoe_current_page()`, `pccoe_resolved_active_page()`, `pccoe_link_is_active()`).
+  - `partials/head.php` — Document `<head>`, fonts, icons, local Bootstrap 5.3.3, layered CSS, and `<noscript>` fallback styles.
+  - `partials/header.php` — Elements `#01` Top Utility Strip, `#02` Brand Header (`+1px` department pill / `-1px` college name), and `#03` Sticky Department Navigation Bar (bold `700` single-row menu on desktop + mobile drawer).
+  - `partials/spotlight.php` — Element `#05` Spotlight Breaking Updates Ticker rendered on every page.
+  - `partials/page-banner.php` — Element `#06` Page Header Banner and compact Breadcrumbs (`0.75rem`, `gap: 6px`).
+  - `partials/sidebar.php` — Element `#07` Dynamic Portal Navigation Sidebar + Element `#20` 16:9 YouTube Virtual Tour Card (plus optional home Notices/Helpdesk extras).
+  - `partials/footer.php` — Element `#17` Quick-Access Social Bar, 4-Column Master Footer (16:9 Campus Map), shared `#lightboxModal` (`#16`/`#34`), Back-to-Top button, Bootstrap bundle, and `assets/js/main.js`.
+- **Mandatory Stylesheet Load Order (`partials/head.php`):**
+  1. `assets/vendor/bootstrap/css/bootstrap.min.css` (local Bootstrap 5.3.3)
+  2. `assets/css/main.css` (byte-identical copy of `elements/css/main.css`)
+  3. `assets/css/elements.css` (byte-identical copy of `elements/css/elements.css`)
+  4. `assets/css/it-style.css` (scoped IT-only overrides and page/component styles)
+- **Interactive JavaScript (`assets/js/main.js`):** Vanilla JS only — sticky nav, hero slider & touch swipe (`#04`), testimonial carousel & `"Read more"` toggle (`#15`), animated KPI counters (`#14`), mobile drawer (`< 1200px`, `#03`), sidebar accordion (`#07`), bootstrap accordion Expand/Collapse toolbars (`#09`), shared gallery lightbox (`#16`/`#28`/`#34`), accessibility font-scale & contrast controls, notice auto-scroll, welcome FDP modal, and `window.PCCOE_UI` directory helpers.
+- **Dev-Only Reference Files (Excluded from Production Upload):**
+  - `CODING_STANDARDS.md`
+  - `elements/` (`HOW_TO_USE.md`, `CODE_REGULATIONS.md`, `common/`, `css/`, `aiml-new/`, `entc-new/`, `mca-new/`)
+  - `DOCS/` (`README.md`, `ELEMENTS_MIGRATION.md`, `IT_Department_Website_Handover.pdf`)
+
+---
 
 ## 2. Folder Structure
 
 ```text
 information-technology/
-├── index.php                           # Home page (9-slide hero, KPI counters, notices, testimonials)
+├── index.php                           # Home page (9-slide hero, KPI counters, overview, testimonials, events)
 ├── *.php                               # 52 inner pages (53 root .php pages total)
+├── includes/
+│   └── config.php                      # Central navigation array, site constants, and route helpers
 ├── partials/
-│   ├── site-header.php                 # Top utility strip, PCCOE IT brand header, sticky navigation bar
-│   ├── spotlight.php                   # Shared Spotlight ticker (injected below header on all pages)
-│   ├── site-footer.php                 # 4-column master footer, campus map, legal strip, back-to-top button
-│   └── video-card.php                  # IT Department Virtual Tour card
+│   ├── head.php                        # Layered CSS & font/icon loader + <noscript> accordion fallback
+│   ├── header.php                      # #01 top strip, #02 brand header, #03 sticky navbar & drawer
+│   ├── spotlight.php                   # #05 shared Spotlight ticker bar
+│   ├── page-banner.php                 # #06 page header banner & compact breadcrumbs
+│   ├── sidebar.php                     # #07 portal accordion sidebar, #20 video card & home extras
+│   └── footer.php                      # #17 sticky social bar, 4-col footer, #lightboxModal, JS scripts
 ├── data/
-│   └── faculty-data.js                 # Structured array (IT_FACULTY_DATA) of 25 faculty & industry profiles
+│   └── faculty-data.js                 # Structured array (IT_FACULTY_DATA) of 25 faculty profiles
 ├── assets/
-│   ├── css/style.css                   # Shared design system & component styles
-│   ├── js/site-components.js           # Shared shell, spotlight & auto-sidebar loader
-│   ├── js/main.js                      # Interactive behaviors & accessibility controls
+│   ├── css/
+│   │   ├── main.css                    # Standard shell CSS (unmodified from elements/css/main.css)
+│   │   ├── elements.css                # Standard elements CSS (unmodified from elements/css/elements.css)
+│   │   └── it-style.css                # IT-scoped overrides (header sizes, 1-row bold nav, card headers, etc.)
+│   ├── js/
+│   │   └── main.js                     # Unified portal interactivity & accessibility scripts
 │   ├── images/
 │   │   ├── <year>/<section>/           # Dated media (2021..2026 or academic year e.g. 2024-25, 2025-26)
-│   │   ├── common/<section>/           # Permanent photos (logos, faculty/HoD portraits, labs, club & company logos)
+│   │   ├── common/<section>/           # Permanent photos (logos, faculty/HoD portraits, labs, club logos)
 │   │   ├── undated/<section>/          # Event-type images where no year can be verified
 │   │   └── README.md                   # Image & video year-wise folder guide
 │   ├── pdf/                            # Local department PDFs (never moved/renamed)
 │   ├── videos/undated/                 # Local student feedback MP4 clips
 │   └── vendor/bootstrap/               # Local Bootstrap 5.3.3 CSS & JS bundle
-├── DOCS/
-│   ├── README.md                       # Developer guide
-│   └── IT_Department_Website_Handover.pdf
+├── elements/                           # Dev-only PCCOE elements catalog & templates (do not upload)
+├── CODING_STANDARDS.md                 # Dev-only coding standards (do not upload)
+├── DOCS/                               # Documentation & migration tracker (do not upload)
 ├── .htaccess                           # Live Apache PHP + mod_rewrite 301 & extensionless config
 └── _redirects                          # Courtesy redirect mirror (Netlify does not run PHP)
 ```
 
-## 3. Asset Folder & Year-Wise Naming Rules
+---
 
-- **How Media Years Are Decided (Strict Priority Order):**
-  1. Text directly beside the image on the page (date, event title, caption, alt text, card/accordion heading).
-  2. Year present in the filename.
-  3. Year in an associated data record.
-  4. Year in the section's own heading.
-  5. Image EXIF `DateTimeOriginal` metadata (only when steps 1–4 give nothing).
-  6. Otherwise placed under `undated/<section>/` (never guessed from git or filesystem timestamps).
-- **Calendar vs Academic Years:** Calendar years (`2026/`, `2025/`, `2024/`, etc.) are used by default whenever a calendar date is present. Academic-year folders (`2021-22/`, `2023-24/`, `2024-25/`, `2025-26/`, `2026-27/`) are used when the only evidence is an academic year (batch photos, A.Y. PTM galleries, placement stats).
-- **Permanent Assets (`common/`):** Logos, favicons, apple touch icons, HoD & faculty portraits, admin/SDW staff, lab & classroom infrastructure photos, MoU collages, Centre of Excellence icons, club logos, recruiter logos, and permanent testimonials/alumni profiles live under `assets/images/common/<section>/`.
-- **Naming Format:** Lowercase ASCII only, single hyphens (`-`), no spaces/underscores/uppercase, two-digit sequences (`-01`, `-02`), original extension preserved.
+## 3. Coding Rules & Asset Guidelines
 
-## 4. How to Add a New Image or Video
+- **Markup & Components:** Use Bootstrap 5.3.3 utilities and standard PCCOE components (`.content-card`, `.pccoe-accordion` with only the first `.accordion-collapse.show`, `.table-responsive.pccoe-table-wrap > table.table.table-bordered.align-middle.pccoe-table`, `.pdf-card`, `.aiml-gallery-card` lightbox triggers, `.pccoe-outcome-card`, `.metric-card`, `.pccoe-contact-list`, `.ratio` around `<video>`/`<iframe>`).
+- **Zero Inline CSS / Style Tags:** Do not add `style="..."` attributes or `<style>` blocks inside pages. Place reusable IT rules in `assets/css/it-style.css`.
+- **Year-Wise Media:** Dated event images go into `assets/images/<year>/<section>/`, permanent assets into `assets/images/common/<section>/`, and local videos into `assets/videos/<year>/` with lowercase-hyphen filenames and accurate `alt` text. Keep `.htaccess` single-hop `301` redirects intact if moving published files.
 
-1. Name the file lowercase-hyphenated (e.g., `assets/images/2026/activities/ai-symposium-01.webp`). Keep files `< 10 MB` where possible (`< 100 MB` hard limit for GitHub).
-2. Place dated event/achievement images in `assets/images/<year>/<section>/`, permanent assets in `assets/images/common/<section>/`, and local videos in `assets/videos/<year>/`.
-3. Update the `.php` file or `data/faculty-data.js` with exact case-sensitive relative path, `loading="lazy"`, and accurate `alt` text taken from page words (`alt=""` if decorative).
-4. If renaming or moving a previously published media file, add a **single-hop `301` redirect** from the old path to the final path in `.htaccess` (and mirror in `_redirects`). Never create multi-hop redirect chains.
+---
 
-## 5. How to Run Locally (PHP CLI)
+## 4. How to Run Locally (PHP CLI)
 
-Because `assets/js/site-components.js` loads `partials/*.php` asynchronously, **do not open `.php` files via `file://`**. Serve with PHP's built-in server:
+Serve via PHP's built-in development server (required for `includes/` and `partials/`):
 
 ```bash
 php -S localhost:8000
 ```
 
-Then visit `http://localhost:8000/index.php` (tested on `PHP 8.3.38`).
+Visit `http://localhost:8000/index.php`.
 
-## 6. How to Add a New Page
+---
 
-1. Copy any inner `.php` page (e.g., `about.php`) to a **lowercase** root filename (e.g., `new-page.php`).
-2. Update `<title>`, `<meta name="description">`, `.breadcrumbs-nav`, `<h1 class="page-title">`, and `<p class="page-subtitle">`.
-3. Set `data-pccoe-sidebar="<section>"` (`about`, `people`, `academics`, `research`, `student`, `placements`, `facilities`, or `activities`). If it is a sub-page not in the top dropdown, set `data-pccoe-active="<parent>.php"` on `[data-pccoe-header]`. Spotlight loads automatically.
-4. Add `<page>.html -> <page>.php` `301` rule in `.htaccess` if replacing an older `.html` route, and add the link inside `partials/site-header.php`.
+## 5. How to Add a New Page
 
-## 7. Server Requirements, Deployment & Rollback
+1. Create a lowercase root `.php` file (e.g., `new-page.php`).
+2. At the top, set `$pageTitle`, `$pageDescription`, `$bannerTitle`, `$breadcrumbs`, `$sidebarSection` (and optional `$activePage` if it is a sub-page not listed in `$NAV_MENU`), then `include` `partials/head.php`, `header.php`, `spotlight.php`, and `page-banner.php`.
+3. Wrap the sidebar (`partials/sidebar.php`) and `<main class="col-lg-9 col-md-8 main-content-stream" id="main-content">` inside `<div class="container py-4"><div class="row g-4">...</div></div>`, then `include __DIR__ . '/partials/footer.php';` (optional `$extraFooterScripts` before footer).
+4. Add the route to `$NAV_MENU` in `includes/config.php` (so navigation and sidebar populate automatically), and add a `301` redirect in `.htaccess` if replacing an older `.html` path.
 
-- **Production Hosting (Apache + PHP):** Upload the web root (without `.git/`, `DOCS/`, or `_redirects`) via FileZilla to Apache.
-  - Requires **PHP 8.x** (tested on `PHP 8.3.38`), **Apache `mod_rewrite` enabled**, and **`AllowOverride All`** so `.htaccess` (`AddDefaultCharset UTF-8`, `DirectoryIndex index.php index.html`, `53` `.html → .php` redirects, `568` flat 1-hop media redirects, and extensionless routes) executes properly.
-- **Obsolete Server Cleanup:** Delete old `*.html` files and legacy root media folders (`assets/images/<section>/` outside `common/`, `undated/`, and year folders; and `assets/videos/feedback1.mp4`, `feedback2.mp4`) after deploying `.php` + `.htaccess`.
-- **Rollback Checkpoints:** Git tag `before-php-year-wise` restores pre-PHP static `.html` state (`f7a3bad`). Earlier tags: `before-asset-update`, `before-mayur-design`, `before-animation-update`.
+---
 
-## 8. Remaining Items & Pending Confirmations
+## 6. Deployment & Rollback
 
-- **External Research Video (`rd_vid.mp4`):** `research_facilities.php` retains `https://it.pccoepune.com/assets/videos/rd_vid.mp4` (`130.24 MB`, over GitHub's `100 MB` limit) until re-hosted on YouTube.
-- **Missing Flyer (`kalpataru-poster.pdf`):** `m-tech-it.php` links to `assets/pdf/kalpataru-poster.pdf` (HTTP `404` on official source, missing locally).
+- **Production Upload (`it-php-upload`):** Upload site root **excluding** `.git/`, `DOCS/`, `_redirects`, `elements/`, and `CODING_STANDARDS.md`, while **including `.htaccess`**.
+- **Server Requirements:** PHP 8.x, Apache with `mod_rewrite` enabled, and `AllowOverride All`.
+- **Rollback Checkpoints:**
+  - `before-elements-standards` (`73ba0ff`) — pre-elements PHP + year-wise state.
+  - Earlier tags: `before-php-year-wise`, `before-asset-update`, `before-mayur-design`, `before-animation-update`.
+
+---
+
+## 7. Known Remaining Items & Follow-Ups
+
+- **External Research Video (`rd_vid.mp4`):** `research_facilities.php` retains `https://it.pccoepune.com/assets/videos/rd_vid.mp4` (`130.24 MB`, above GitHub's `100 MB` limit) inside `.ratio.ratio-16x9` until re-hosted on YouTube.
+- **Missing Flyer (`kalpataru-poster.pdf`):** `m-tech-it.php` links to `assets/pdf/kalpataru-poster.pdf` (missing from official source and PC archive).
 - **Files Over `10 MB`:** `assets/pdf/bos-mom-5.pdf` (`10.8 MB`) and `assets/pdf/pcet-brochure-2026.pdf` (`15.02 MB`); `0` files exceed `50 MB`.
-- **Editorial Source Confirmations:** `Visiting / Industry` faculty pill (`Dr. R. Venkateswaran`), `Vadali` spelling standardization, and omitted NBA Documents/Portal links.
+- **Deferred Scope / Follow-Ups:** Contact-form server handler (`contact.php` remains mailto-assisted static JS), custom `404` error page, SEO `sitemap.xml` / `robots.txt` / Open Graph tags, WebP conversion of the `287` non-WebP images under `assets/images/`, and department decision on local Bootstrap 5.3.3 vs CDN.
