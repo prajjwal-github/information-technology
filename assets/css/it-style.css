@@ -1,9 +1,8 @@
 /* ==========================================================================
    PCCOE Department of Information Technology — Scoped Stylesheet (it-style.css)
-   Loads AFTER Bootstrap 5.3.3, main.css, and elements.css.
-   Contains ONLY:
-   1. IT shell adjustments preserving the 5 approved UI requirements
-   2. IT-specific page/component classes not defined in main.css or elements.css
+   Loaded after Bootstrap 5.3.3, main.css, and elements.css.
+   Contains ONLY IT shell adjustments (5 requirements) and IT page/component helpers.
+   Zero !important rules.
    ========================================================================== */
 
 :root {
@@ -11,20 +10,10 @@
 }
 
 /* --------------------------------------------------------------------------
-   1. Shell Adjustments (5 Earlier Requirements — scoped overrides on main/elements)
+   1. Shell Adjustments (5 IT Requirements — scoped over main.css)
    -------------------------------------------------------------------------- */
 
-/* Top strip 5 institute social links */
-.top-social-group {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-left: 6px;
-  padding-left: 10px;
-  border-left: 1px solid rgba(255, 255, 255, 0.15);
-}
-
-/* Req #1: Header Department Pill (+1px) & College Name (-1px) over main.css */
+/* Req #1: Header Department Pill (+1px) & College Name (-1px) */
 .college-name {
   font-size: calc(1.28rem - 1px);
 }
@@ -75,12 +64,6 @@
 }
 
 /* Req #3: Bold (700) single-row desktop menu at 1280px, 1366px, and 1536px */
-.nav-link-inner {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-}
-
 @media (min-width: 1200px) {
   .site-navigation .nav-list {
     flex-wrap: nowrap;
@@ -95,6 +78,12 @@
   .site-navigation .nav-link-btn {
     padding: 0 6px;
     letter-spacing: 0.01em;
+  }
+}
+
+@media (max-width: 1199.98px) {
+  .site-navigation .nav-link-btn {
+    font-weight: 700;
   }
 }
 
@@ -115,58 +104,68 @@
   box-shadow: var(--shadow-sidebar);
 }
 
-/* Footer IT logo and responsive map aspect wrapper */
-.footer-brand-logo-link {
-  display: inline-block;
-  margin-bottom: 14px;
-}
-
-.footer-logo-img {
-  height: 58px;
-  width: auto;
-  display: block;
-  object-fit: contain;
-}
-
+/* Footer Campus Map fills column at 170px inside responsive ratio wrapper */
 .footer-map-container.ratio {
-  height: auto;
-  max-width: 240px;
+  height: 170px;
+  width: 100%;
+  max-width: 100%;
 }
 
-/* Spotlight single-row marquee prevent multi-line item wrapping */
-.spotlight-marquee {
-  width: max-content;
-  white-space: nowrap;
-}
-
-.spotlight-marquee .ticker-item {
-  flex-shrink: 0;
-  white-space: nowrap;
-}
-
-/* Reset negative bleed from element #08 when paired with .content-card-body */
-.content-card .content-card-header {
-  margin: 0;
-  padding: 14px 22px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-
-@media (max-width: 640px) {
-  .main-content-stream .content-card {
-    padding: 0;
-  }
-  .content-card .content-card-header {
-    margin: 0;
-    padding: 12px 16px;
-  }
+/* Content-card body helper avoids double padding when content-card already supplies 24px 28px */
+.content-card-body {
+  padding: 0;
 }
 
 /* --------------------------------------------------------------------------
-   2. IT Home & Notices Components
+   2. Image Alignment & Standardized Aspect-Ratio Helpers (Phase 4)
+   -------------------------------------------------------------------------- */
+.faculty-avatar-box {
+  width: 148px;
+  height: 148px;
+}
+
+.faculty-avatar-img {
+  object-fit: cover;
+  object-position: center 8%;
+}
+
+.profile-photo-wrap .profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+}
+
+.pccoe-recruiter-logo-card {
+  height: auto;
+  padding: 12px;
+}
+
+.pccoe-recruiter-logo-card img.logo-contain-pad {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: contain;
+}
+
+.ratio-portrait {
+  --bs-aspect-ratio: 100%;
+}
+
+.ratio-book-cover {
+  --bs-aspect-ratio: 133.333%;
+}
+
+.ratio-poster {
+  --bs-aspect-ratio: 75%;
+}
+
+.pccoe-poster-stage {
+  background: #ffffff;
+}
+
+/* --------------------------------------------------------------------------
+   3. IT Home & Notices Components
    -------------------------------------------------------------------------- */
 .hero-slider .slider-arrow-btn.next {
   right: 18px;
@@ -206,10 +205,6 @@
   white-space: nowrap;
 }
 
-.content-card-body {
-  padding: 20px 22px;
-}
-
 .pillar-mini-card {
   background: var(--pccoe-navy-wash);
   border: 1px solid var(--pccoe-navy-subtle);
@@ -230,7 +225,7 @@
   margin-bottom: 8px;
 }
 
-/* Notices Sidebar Feed (#mca-new/02 compatible) */
+/* Notices Sidebar Feed */
 .notice-feed {
   display: flex;
   flex-direction: column;
@@ -353,7 +348,7 @@
 
 .event-poster-btn img {
   width: 100%;
-  max-height: 280px;
+  height: 100%;
   object-fit: cover;
   display: block;
 }
@@ -374,7 +369,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   3. Faculty Directory Accordion & Table View Styles
+   4. Faculty Directory Accordion & Table View Styles
    -------------------------------------------------------------------------- */
 .faculty-accordion-container {
   display: flex;
@@ -574,29 +569,8 @@
   font-size: 0.75rem;
 }
 
-/* --------------------------------------------------------------------------
-   4. Shared Gallery / Recruiter / Portrait Card Helpers (Zero Inline Styles)
-   -------------------------------------------------------------------------- */
 .hod-portrait-card {
   border-top: 3px solid var(--pccoe-gold-primary);
-}
-
-.team-avatar-box {
-  height: 240px;
-  overflow: hidden;
-  background: #f8fafc;
-}
-
-.team-avatar-box img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-}
-
-.pccoe-recruiter-logo-card img.logo-contain-pad {
-  max-height: 76px;
-  object-fit: contain;
 }
 
 .w-50px {
@@ -607,19 +581,13 @@
   max-width: 250px;
 }
 
-/* Page transition helper */
 .page-transitioning {
   opacity: 0.65;
   transition: opacity 0.18s ease;
 }
 
-.mobile-backdrop {
-  z-index: 1040;
-}
-
-/* High contrast additions for IT classes */
-html.contrast-high :is(.pillar-mini-card, .faculty-profile-left, .faculty-detail-table th, .badge-scopus, .badge-scholar, .event-poster-btn),
-body.contrast-high :is(.pillar-mini-card, .faculty-profile-left, .faculty-detail-table th, .badge-scopus, .badge-scholar, .event-poster-btn) {
+html.contrast-high :is(.pillar-mini-card, .faculty-profile-left, .faculty-detail-table th, .badge-scopus, .badge-scholar, .event-poster-btn, .pccoe-poster-stage),
+body.contrast-high :is(.pillar-mini-card, .faculty-profile-left, .faculty-detail-table th, .badge-scopus, .badge-scholar, .event-poster-btn, .pccoe-poster-stage) {
   background: #0f0f0f;
   color: #f9fafb;
   border-color: #525252;

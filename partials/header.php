@@ -7,24 +7,19 @@ $sidebarSection = $sidebarSection ?? '';
 ?>
 <a class="visually-hidden-focusable skip-to-content" href="#main-content">Skip to main content</a>
 
-<!-- #01. TOP UTILITY STRIP -->
+<!-- #01. TOP UTILITY STRIP (Matches AIML & ENTC Shell) -->
 <header class="top-strip" aria-label="Top Contact and Admission Strip">
   <div class="container">
     <div class="top-strip-inner">
       <div class="top-contact-info">
         <div class="top-contact-item">
           <i class="fa-solid fa-phone-volume" aria-hidden="true"></i>
-          <a href="tel:<?= pccoe_e(INSTITUTE_PHONE_TEL) ?>" title="Call PCCOE Admissions"><?= pccoe_e(INSTITUTE_PHONE) ?></a>
+          <a href="tel:<?= pccoe_e(INSTITUTE_PHONE_TEL) ?>" title="Call Admissions Office"><?= pccoe_e(INSTITUTE_PHONE) ?></a>
         </div>
         <span class="strip-divider" aria-hidden="true">|</span>
         <div class="top-contact-item">
           <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-          <a href="mailto:<?= pccoe_e(INSTITUTE_EMAIL) ?>" title="Email PCCOE Office"><?= pccoe_e(INSTITUTE_EMAIL) ?></a>
-        </div>
-        <div class="top-social-group">
-          <?php foreach ($SOCIAL_LINKS as $soc): ?>
-            <a href="<?= pccoe_e($soc['href']) ?>" target="_blank" rel="noopener noreferrer" class="top-social-link" title="<?= pccoe_e($soc['label']) ?>" aria-label="<?= pccoe_e($soc['label']) ?>"><i class="<?= pccoe_e($soc['icon']) ?>" aria-hidden="true"></i></a>
-          <?php endforeach; ?>
+          <a href="mailto:<?= pccoe_e(INSTITUTE_EMAIL) ?>" title="Email PCCOE Admissions"><?= pccoe_e(INSTITUTE_EMAIL) ?></a>
         </div>
       </div>
 
@@ -55,35 +50,38 @@ $sidebarSection = $sidebarSection ?? '';
   <div class="container">
     <div class="brand-header-grid">
       <div class="brand-logo-left">
-        <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" title="PCCOE Pune Official Website">
-          <img src="assets/images/common/logo/pccoe-logo.webp" alt="PCCOE Logo" class="main-logo-img img-fluid">
+        <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" class="logo-link" title="PCCOE Pune">
+          <img src="assets/images/common/logo/pccoe-logo.webp" alt="PCCOE Logo" class="main-logo-img" width="300" height="300">
         </a>
       </div>
 
       <div class="brand-text-center">
         <div class="trust-title"><?= pccoe_e(TRUST_NAME) ?></div>
-        <div class="college-name"><?= pccoe_e(COLLEGE_NAME) ?></div>
-        <div class="dept-title-text">
-          <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
+        <?php if ($currentPage === 'index.php'): ?>
+          <h1 class="college-name"><?= pccoe_e(COLLEGE_NAME) ?></h1>
+        <?php else: ?>
+          <div class="college-name"><?= pccoe_e(COLLEGE_NAME) ?></div>
+        <?php endif; ?>
+        <h2 class="dept-title-text">
           <span>DEPARTMENT OF <span class="dept-highlight-name"><?= pccoe_e(DEPT_NAME) ?></span></span>
-        </div>
+        </h2>
 
         <div class="accreditation-ribbon">
-          <span class="accreditation-item"><i class="fa-solid fa-award" aria-hidden="true"></i><span><strong>NBA</strong> Accredited</span></span>
+          <span class="accreditation-item"><strong>NBA</strong> Accredited</span>
           <span class="accreditation-sep" aria-hidden="true">&bull;</span>
-          <span class="accreditation-item"><i class="fa-solid fa-star" aria-hidden="true"></i><span><strong>NAAC</strong> Accredited with <strong>'A'</strong> Grade</span></span>
+          <span class="accreditation-item"><strong>NAAC</strong> Accredited with <strong>'A'</strong> Grade</span>
           <span class="accreditation-sep" aria-hidden="true">&bull;</span>
-          <span class="accreditation-item"><i class="fa-solid fa-building-columns" aria-hidden="true"></i><span>An <strong>Autonomous</strong> Institute</span></span>
+          <span class="accreditation-item">An <strong>Autonomous</strong> Institute</span>
           <span class="accreditation-sep" aria-hidden="true">&bull;</span>
-          <span class="accreditation-item"><i class="fa-solid fa-check-double" aria-hidden="true"></i><span><strong>AICTE</strong> Approved</span></span>
+          <span class="accreditation-item"><strong>AICTE</strong> Approved</span>
           <span class="accreditation-sep" aria-hidden="true">&bull;</span>
-          <span class="accreditation-item"><i class="fa-solid fa-university" aria-hidden="true"></i><span>Permanently Affiliated to <strong>SPPU</strong>, Pune</span></span>
+          <span class="accreditation-item">Permanently Affiliated to <strong>SPPU</strong>, Pune</span>
         </div>
       </div>
 
       <div class="brand-logo-right">
-        <a href="http://pcet.org.in/" target="_blank" rel="noopener noreferrer" title="PCET Trust Portal">
-          <img src="assets/images/common/logo/pcet-trust-logo.webp" alt="PCET Trust Logo" class="trust-logo-img img-fluid">
+        <a href="http://pcet.org.in/" class="logo-link" target="_blank" rel="noopener noreferrer" title="PCET Trust Portal">
+          <img src="assets/images/common/logo/pcet-trust-logo.webp" alt="PCET Trust Logo" class="trust-logo-img" width="300" height="300">
         </a>
       </div>
     </div>
@@ -91,11 +89,11 @@ $sidebarSection = $sidebarSection ?? '';
 </section>
 
 <!-- #03. STICKY DEPARTMENT NAVIGATION BAR -->
-<nav class="site-navigation" aria-label="Main Department Navigation">
+<nav class="site-navigation" aria-label="Main Navigation">
   <div class="container nav-container">
-    <div class="mobile-quick-menu" aria-label="Quick Navigation">
+    <div class="mobile-quick-menu" aria-label="Quick Mobile Navigation">
       <a href="index.php" class="mobile-quick-link">Home</a>
-      <a href="about.php" class="mobile-quick-link">About</a>
+      <a href="about.php" class="mobile-quick-link">About Us</a>
       <a href="faculty-profile.php" class="mobile-quick-link">Faculty</a>
       <a href="btechsyllabus.php" class="mobile-quick-link">Syllabus</a>
       <a href="placements.php" class="mobile-quick-link">Placements</a>
@@ -105,7 +103,7 @@ $sidebarSection = $sidebarSection ?? '';
     <div class="nav-links-wrapper" id="mobileNavDrawer">
       <div class="mobile-drawer-header">
         <span class="mobile-drawer-title">
-          <i class="fa-solid fa-network-wired" aria-hidden="true"></i> Information Technology
+          Information Technology
         </span>
         <button type="button" class="mobile-drawer-close" aria-label="Close Navigation Menu">
           <i class="fa-solid fa-xmark" aria-hidden="true"></i>
@@ -123,13 +121,13 @@ $sidebarSection = $sidebarSection ?? '';
               <?php $isDirectActive = pccoe_link_is_active($group['href'], $currentPage, $activePage); ?>
               <a href="<?= pccoe_e($group['href']) ?>" class="nav-link-btn<?= $isDirectActive ? ' active' : '' ?>"<?= $isDirectActive ? ' aria-current="page"' : '' ?>>
                 <?php if ($group['key'] === 'home'): ?>
-                  <span class="nav-link-inner"><i class="<?= pccoe_e($group['icon']) ?>" aria-hidden="true"></i> <?= pccoe_e($group['label']) ?></span>
+                  <i class="<?= pccoe_e($group['icon']) ?>" aria-hidden="true"></i> <?= pccoe_e($group['label']) ?>
                 <?php else: ?>
                   <?= pccoe_e($group['label']) ?>
                 <?php endif; ?>
               </a>
             <?php else: ?>
-              <a href="<?= pccoe_e($group['href']) ?>" class="nav-link-btn" role="button" aria-haspopup="true" aria-expanded="false">
+              <a href="<?= pccoe_e($group['href']) ?>" class="nav-link-btn">
                 <?= pccoe_e($group['label']) ?> <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
               </a>
               <ul class="nav-dropdown">
@@ -155,7 +153,7 @@ $sidebarSection = $sidebarSection ?? '';
     </div>
 
     <div class="nav-actions">
-      <button type="button" class="mobile-menu-toggle" aria-label="Open Navigation Menu" aria-controls="mobileNavDrawer" aria-expanded="false">
+      <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open Navigation Menu" aria-expanded="false">
         <i class="fa-solid fa-bars" aria-hidden="true"></i>
       </button>
     </div>
