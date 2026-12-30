@@ -94,7 +94,7 @@ include __DIR__ . '/partials/page-banner.php';
           <div class="content-card-body">
             <div class="row row-cols-1 row-cols-md-3 g-3">
               <div class="col">
-                <div class="metric-card accent-blue h-100">
+                <div class="metric-card accent-cyan h-100">
                   <div class="metric-label mb-2">Great Placements</div>
                   <p class="small text-secondary mb-1">Highest Package: 36 LPA</p>
                   <p class="small text-secondary mb-0">Average package: 7.5 LPA</p>
@@ -107,7 +107,7 @@ include __DIR__ . '/partials/page-banner.php';
                 </div>
               </div>
               <div class="col">
-                <div class="metric-card accent-green h-100">
+                <div class="metric-card accent-sky h-100">
                   <div class="metric-label mb-2">Offers for One Student</div>
                   <p class="small text-secondary mb-0">1 to 5 Comapnies</p>
                 </div>

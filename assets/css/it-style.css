@@ -590,6 +590,10 @@
   transition: opacity 0.18s ease;
 }
 
+.mobile-backdrop {
+  z-index: 1040;
+}
+
 /* High contrast additions for IT classes */
 html.contrast-high :is(.pillar-mini-card, .faculty-profile-left, .faculty-detail-table th, .badge-scopus, .badge-scholar, .event-poster-btn),
 body.contrast-high :is(.pillar-mini-card, .faculty-profile-left, .faculty-detail-table th, .badge-scopus, .badge-scholar, .event-poster-btn) {

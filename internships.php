@@ -44,7 +44,7 @@ include __DIR__ . '/partials/page-banner.php';
 
             <div class="row row-cols-1 row-cols-md-3 g-3">
               <div class="col">
-                <div class="metric-card accent-blue h-100">
+                <div class="metric-card accent-cyan h-100">
                   <div class="metric-label mb-2">Suyash Nehete</div>
                   <p class="small text-secondary mb-1">Company: Tenfins Consulting Boulder, Colorado, USA</p>
                   <p class="small fw-semibold text-navy-dark mb-0">Stipend: 1,10,000</p>
@@ -58,7 +58,7 @@ include __DIR__ . '/partials/page-banner.php';
                 </div>
               </div>
               <div class="col">
-                <div class="metric-card accent-green h-100">
+                <div class="metric-card accent-sky h-100">
                   <div class="metric-label mb-2">Rahul Badgujar</div>
                   <p class="small text-secondary mb-1">Company: Data Insights DWC LLC</p>
                   <p class="small fw-semibold text-navy-dark mb-0">Stipend: 65,000</p>

@@ -55,7 +55,7 @@ $sidebarSection = $sidebarSection ?? '';
   <div class="container">
     <div class="brand-header-grid">
       <div class="brand-logo-left">
-        <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" class="logo-link" title="PCCOE Pune Official Website">
+        <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" title="PCCOE Pune Official Website">
           <img src="assets/images/common/logo/pccoe-logo.webp" alt="PCCOE Logo" class="main-logo-img img-fluid">
         </a>
       </div>
@@ -82,7 +82,7 @@ $sidebarSection = $sidebarSection ?? '';
       </div>
 
       <div class="brand-logo-right">
-        <a href="http://pcet.org.in/" target="_blank" rel="noopener noreferrer" class="logo-link" title="PCET Trust Portal">
+        <a href="http://pcet.org.in/" target="_blank" rel="noopener noreferrer" title="PCET Trust Portal">
           <img src="assets/images/common/logo/pcet-trust-logo.webp" alt="PCET Trust Logo" class="trust-logo-img img-fluid">
         </a>
       </div>

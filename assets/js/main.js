@@ -234,7 +234,6 @@ function initMobileNav() {
   if (!backdrop) {
     backdrop = document.createElement('div');
     backdrop.className = 'mobile-backdrop position-fixed top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-none';
-    backdrop.style.zIndex = '1040';
     document.body.appendChild(backdrop);
   }
 

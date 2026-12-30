@@ -1,7 +1,6 @@
 <?php
 $pageTitle = 'PCCOE | Information Technology';
 $pageDescription = 'Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune. Course started in the year 2001.';
-$bodyClass = 'page-index';
 $sidebarSection = 'home';
 $showHomeSidebarExtras = true;
 
@@ -58,7 +57,7 @@ include __DIR__ . '/partials/spotlight.php';
 
   <!-- #14. Key Metrics Counter Section (Existing IT Figures) -->
   <section class="container metrics-section my-4" aria-label="Department Statistics">
-    <div class="row row-cols-2 row-cols-lg-4 g-3 metrics-grid">
+    <div class="row row-cols-2 row-cols-lg-4 g-3">
       <div class="col">
         <div class="metric-card accent-red h-100">
           <div class="metric-icon-box"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></div>
