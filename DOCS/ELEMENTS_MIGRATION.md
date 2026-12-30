@@ -35,13 +35,13 @@
 | 21 | `books-published.php` | Batch 5 | Faculty Authored Books & Book Chapters | `#01, #02, #03, #05, #06, #07, #08, #10, #16, #17, #29, #34` | Done |
 | 22 | `workshops-conferences.php` | Batch 5 | Faculty Workshops & Conferences Summary | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #29` | Done |
 | 23 | `entrepreneurship-activities.php` | Batch 5 | Innovation & Entrepreneurship Startups & Carousel | `#01, #02, #03, #05, #06, #07, #08, #10, #16, #17, #28, #29, #34` | Done |
-| 24 | `consultancy-work.php` | Batch 5 | Industry Consultancy Projects | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #29` | Pending |
-| 25 | `center-of-excellence.php` | Batch 5 | Center of Excellence Hub (Blockchain, DevOps, IoT) | `#01, #02, #03, #05, #06, #07, #08, #13, #17, #22, #29, #31` | Pending |
-| 26 | `dcoe.php` | Batch 5 | DevOps Center of Excellence (DCOE) | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #24, #29, #34` | Pending |
-| 27 | `iot.php` | Batch 5 | IoT Lab, Projects & Competition Results | `#01, #02, #03, #05, #06, #07, #08, #16, #17, #22, #29, #34` | Pending |
-| 28 | `infrastructure.php` | Batch 5 | Departmental Laboratories, Classrooms & Hardware | `#01, #02, #03, #05, #06, #07, #08, #10, #16, #17, #22, #29, #34` | Pending |
-| 29 | `research_facilities.php` | Batch 5 | R&D Facility & Embedded Video Showcase | `#01, #02, #03, #05, #06, #07, #08, #17, #20, #29, #31` | Pending |
-| 30 | `library.php` | Batch 5 | Department Library Rules & E-Resources | `#01, #02, #03, #05, #06, #07, #08, #17, #22, #24, #29, #35` | Pending |
+| 24 | `consultancy-work.php` | Batch 5 | Industry Consultancy Projects | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #29` | Done |
+| 25 | `center-of-excellence.php` | Batch 5 | Center of Excellence Hub (Blockchain, DevOps, IoT) | `#01, #02, #03, #05, #06, #07, #08, #13, #17, #22, #29, #31` | Done |
+| 26 | `dcoe.php` | Batch 5 | DevOps Center of Excellence (DCOE) | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #24, #29, #34` | Done |
+| 27 | `iot.php` | Batch 5 | IoT Lab, Projects & Competition Results | `#01, #02, #03, #05, #06, #07, #08, #16, #17, #22, #29, #34` | Done |
+| 28 | `infrastructure.php` | Batch 5 | Departmental Laboratories, Classrooms & Hardware | `#01, #02, #03, #05, #06, #07, #08, #10, #16, #17, #22, #29, #34` | Done |
+| 29 | `research_facilities.php` | Batch 5 | R&D Facility & Embedded Video Showcase | `#01, #02, #03, #05, #06, #07, #08, #17, #20, #29, #31` | Done |
+| 30 | `library.php` | Batch 5 | Department Library Rules & E-Resources | `#01, #02, #03, #05, #06, #07, #08, #17, #22, #24, #29, #35` | Done |
 | 31 | `professional-chapters.php` | Batch 6 | Professional Body Student Chapters (IEEE, MLSC, GDGC) | `#01, #02, #03, #05, #06, #07, #08, #13, #17, #22, #29, #31` | Pending |
 | 32 | `student-dev-welfare.php` | Batch 6 | SDW Cells, Team, Initiatives & Best Outgoing Awards | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #11, #16, #17, #22, #29, #34` | Pending |
 | 33 | `stud_satisfaction.php` | Batch 6 | Student Satisfaction Index (Table + Chart.js Canvas) | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #29` | Pending |
