@@ -118,7 +118,6 @@ include __DIR__ . '/partials/spotlight.php';
             <h2 class="block-header-title m-0">
               <i class="fa-solid fa-building-columns" aria-hidden="true"></i> Information Technology — About Us
             </h2>
-            <span class="block-badge">Since 2001</span>
           </div>
           <div class="block-body">
             <p class="about-dept-intro">
@@ -174,7 +173,6 @@ include __DIR__ . '/partials/spotlight.php';
             <h2 class="block-header-title m-0">
               <i class="fa-solid fa-shapes" aria-hidden="true"></i> IT Department at Glance
             </h2>
-            <span class="block-badge">Overview</span>
           </div>
           <div class="block-body">
             <div class="row row-cols-1 row-cols-md-3 g-3">
@@ -182,7 +180,6 @@ include __DIR__ . '/partials/spotlight.php';
                 <article class="glance-card h-100">
                   <div class="glance-media-box">
                     <img src="assets/images/common/logo/it-dept-logo.png" alt="IT DEPARTMENT" class="glance-img contain-mode" width="225" height="145" loading="lazy" decoding="async">
-                    <span class="glance-badge-tag">Department</span>
                   </div>
                   <div class="glance-content">
                     <h3 class="glance-title">IT DEPARTMENT</h3>
@@ -196,7 +193,6 @@ include __DIR__ . '/partials/spotlight.php';
                 <article class="glance-card h-100">
                   <div class="glance-media-box hod-glance-box">
                     <img src="assets/images/common/home/hod-desk.jpg" alt="FROM HOD'S DESK" class="glance-img hod-portrait-mode" width="225" height="145" loading="lazy" decoding="async">
-                    <span class="glance-badge-tag">HOD Desk</span>
                   </div>
                   <div class="glance-content">
                     <h3 class="glance-title">FROM HOD'S DESK</h3>
@@ -210,7 +206,6 @@ include __DIR__ . '/partials/spotlight.php';
                 <article class="glance-card h-100">
                   <div class="glance-media-box glance-icon-stage d-flex align-items-center justify-content-center">
                     <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
-                    <span class="glance-badge-tag">Vision &amp; Mission</span>
                   </div>
                   <div class="glance-content">
                     <h3 class="glance-title">VISION AND MISSION</h3>
@@ -229,7 +224,6 @@ include __DIR__ . '/partials/spotlight.php';
             <h2 class="block-header-title m-0">
               <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Honour &amp; Minor Courses
             </h2>
-            <span class="block-badge">Specializations</span>
           </div>
           <div class="block-body">
             <div class="row row-cols-2 row-cols-md-4 g-3">
@@ -267,7 +261,6 @@ include __DIR__ . '/partials/spotlight.php';
             <h2 class="block-header-title m-0">
               <i class="fa-solid fa-comments" aria-hidden="true"></i> Student Testimonials
             </h2>
-            <span class="block-badge">50+ Book Publications &amp; Alumni Voices</span>
           </div>
           <div class="block-body testimonials-wrapper">
             <div class="testimonial-track-container">
@@ -351,7 +344,6 @@ include __DIR__ . '/partials/spotlight.php';
             <h2 class="block-header-title m-0">
               <i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Events &amp; Important Links
             </h2>
-            <span class="block-badge">Campus Culture</span>
           </div>
           <div class="block-body">
             <div class="row g-4">

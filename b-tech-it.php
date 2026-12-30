@@ -88,7 +88,6 @@ include __DIR__ . '/partials/page-banner.php';
             <h2 class="content-card-title">
               <i class="fa-solid fa-building-columns" aria-hidden="true"></i> Department Overview
             </h2>
-            <span class="content-card-badge">DTE CODE: 6175</span>
           </div>
           <div class="content-card-body">
             <h3 class="h6 fw-bold text-navy-dark mb-3">Year of Establishment</h3>

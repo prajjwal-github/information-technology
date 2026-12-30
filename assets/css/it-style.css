@@ -216,18 +216,6 @@
   color: var(--pccoe-navy);
 }
 
-.block-badge,
-.content-card-badge {
-  background: var(--pccoe-gold-soft);
-  color: var(--pccoe-gold-dark);
-  border: 1px solid var(--pccoe-gold-wash);
-  font-size: 0.72rem;
-  font-weight: 800;
-  padding: 3px 10px;
-  border-radius: var(--radius-full);
-  white-space: nowrap;
-}
-
 .pillar-mini-card {
   background: var(--pccoe-navy-wash);
   border: 1px solid var(--pccoe-navy-subtle);

@@ -24,53 +24,12 @@ include __DIR__ . '/partials/page-banner.php';
       <!-- ===== PAGE CONTENT START ===== -->
       <main class="col-lg-9 col-md-8 main-content-stream" id="main-content">
 
-        <!-- #14 Impact Summary Metric Cards (computed from IT_FACULTY_DATA) -->
-        <div class="row row-cols-2 row-cols-md-4 g-3">
-          <div class="col">
-            <div class="metric-card h-100">
-              <div class="metric-icon-box"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></div>
-              <div>
-                <div class="metric-number-wrap"><span class="metric-number" id="statAllCount">25</span></div>
-                <div class="metric-label">Total Faculty</div>
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="metric-card accent-gold h-100">
-              <div class="metric-icon-box"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
-              <div>
-                <div class="metric-number-wrap"><span class="metric-number" id="statPhdCount">10</span></div>
-                <div class="metric-label">Ph.D. Faculty</div>
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="metric-card accent-sky h-100">
-              <div class="metric-icon-box"><i class="fa-solid fa-user-tie" aria-hidden="true"></i></div>
-              <div>
-                <div class="metric-number-wrap"><span class="metric-number" id="statLeadCount">5</span></div>
-                <div class="metric-label">Leadership &amp; Deans</div>
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="metric-card accent-cyan h-100">
-              <div class="metric-icon-box"><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i></div>
-              <div>
-                <div class="metric-number-wrap"><span class="metric-number" id="statAssistCount">20</span></div>
-                <div class="metric-label">Assistant Professors</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
         <!-- #08 Faculty Directory Main Card -->
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title">
               <i class="fa-solid fa-users" aria-hidden="true"></i> Faculty &amp; Staff At IT Department
             </h2>
-            <span class="pccoe-pill-tag">Showing <span id="visibleCount">25</span> of <span id="totalCount">25</span></span>
           </div>
           <div class="content-card-body">
 
@@ -91,19 +50,19 @@ include __DIR__ . '/partials/page-banner.php';
                   <span class="filter-group-label">Designation:</span>
                   <div class="filter-pill-wrap" id="categoryFilterWrap" role="group" aria-label="Filter faculty by designation">
                     <button type="button" class="filter-pill active" data-category="all">
-                      All <span class="pill-count" id="pillAllCount">25</span>
+                      All
                     </button>
                     <button type="button" class="filter-pill" data-category="leadership">
-                      Professors &amp; Deans <span class="pill-count" id="pillLeadCount">5</span>
+                      Professors &amp; Deans
                     </button>
                     <button type="button" class="filter-pill" data-category="associate">
-                      Associate Professors <span class="pill-count" id="pillAssocCount">2</span>
+                      Associate Professors
                     </button>
                     <button type="button" class="filter-pill" data-category="assistant">
-                      Assistant Professors <span class="pill-count" id="pillAssistCount">20</span>
+                      Assistant Professors
                     </button>
                     <button type="button" class="filter-pill" data-category="adjunct">
-                      Visiting / Industry <span class="pill-count" id="pillAdjunctCount">1</span>
+                      Visiting / Industry
                     </button>
                   </div>
                 </div>
@@ -189,7 +148,6 @@ $extraFooterScripts = <<<'HTML'
     const searchInput = document.getElementById('myinput');
     const clearSearchBtn = document.getElementById('clearFacultySearch');
     const categoryPills = document.querySelectorAll('#categoryFilterWrap .filter-pill');
-    const visibleCountEl = document.getElementById('visibleCount');
     const resetFiltersBtn = document.getElementById('resetFiltersBtn');
     const expandAllBtn = document.getElementById('expandAllBtn');
     const collapseAllBtn = document.getElementById('collapseAllBtn');
@@ -215,26 +173,6 @@ $extraFooterScripts = <<<'HTML'
       }
       return item.category === cat;
     }
-
-    const counts = {
-      all: data.length,
-      phd: data.filter(f => /ph\.?\s*d/i.test(f.qualification || '') && !/pur\.?|pursuing/i.test(f.qualification || '')).length,
-      leadership: data.filter(f => matchesCategoryFilter(f, 'leadership')).length,
-      associate: data.filter(f => matchesCategoryFilter(f, 'associate')).length,
-      assistant: data.filter(f => matchesCategoryFilter(f, 'assistant')).length,
-      adjunct: data.filter(f => matchesCategoryFilter(f, 'adjunct')).length
-    };
-    const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
-    setTxt('totalCount', counts.all);
-    setTxt('statAllCount', counts.all);
-    setTxt('statPhdCount', counts.phd);
-    setTxt('statLeadCount', counts.leadership);
-    setTxt('statAssistCount', counts.assistant);
-    setTxt('pillAllCount', counts.all);
-    setTxt('pillLeadCount', counts.leadership);
-    setTxt('pillAssocCount', counts.associate);
-    setTxt('pillAssistCount', counts.assistant);
-    setTxt('pillAdjunctCount', counts.adjunct);
 
     function esc(str) {
       return String(str || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -385,7 +323,6 @@ $extraFooterScripts = <<<'HTML'
         const hay = `${item.title} ${item.name} ${item.designation} ${item.aoi} ${item.qualification} ${item.email}`.toLowerCase();
         return matchesCategory && (!searchText || hay.includes(searchText));
       });
-      if (visibleCountEl) visibleCountEl.textContent = filtered.length;
       if (filtered.length === 0) {
         emptyAlert.classList.remove('d-none');
         accordionContainer.classList.add('d-none');

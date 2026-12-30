@@ -28,7 +28,6 @@ include __DIR__ . '/partials/page-banner.php';
             <h2 class="content-card-title">
               <i class="fa-solid fa-flask" aria-hidden="true"></i> Research Coordinator Desk
             </h2>
-            <span class="content-card-badge">R&amp;D Coordinator</span>
           </div>
           <div class="content-card-body">
             <!-- #18 Coordinator Split Profile Layout -->

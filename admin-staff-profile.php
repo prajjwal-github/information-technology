@@ -29,7 +29,6 @@ include __DIR__ . '/partials/page-banner.php';
             <h2 class="content-card-title">
               <i class="fa-solid fa-users-gear" aria-hidden="true"></i> Admin Profile
             </h2>
-            <span class="pccoe-pill-tag" id="staffCountLabel">Showing <span class="text-primary fw-bold">9</span> of 9 Staff Members</span>
           </div>
           <div class="content-card-body">
 
@@ -131,9 +130,7 @@ $extraFooterScripts = <<<'HTML'
         window.PCCOE_UI.bindSearchFilter({
           inputSelector: '#adminStaffSearch',
           itemSelector: '#adminStaffTable tbody tr',
-          emptySelector: '#adminStaffEmpty',
-          countSelector: '#staffCountLabel',
-          totalLabel: 'Staff Members'
+          emptySelector: '#adminStaffEmpty'
         });
       }
     });

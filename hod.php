@@ -28,7 +28,6 @@ include __DIR__ . '/partials/page-banner.php';
             <h2 class="content-card-title">
               <i class="fa-solid fa-user-tie" aria-hidden="true"></i> MESSAGE FROM HONORABLE HOD
             </h2>
-            <span class="content-card-badge">Head of Department</span>
           </div>
           <div class="content-card-body">
             <!-- #18 HOD Split Profile Layout -->

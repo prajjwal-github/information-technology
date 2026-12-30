@@ -26,7 +26,6 @@ include __DIR__ . '/partials/page-banner.php';
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-bell" aria-hidden="true"></i> NOTICES</h2>
-            <span class="content-card-badge">Announcements</span>
           </div>
           <div class="content-card-body p-0">
             <div class="notice-feed">

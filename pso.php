@@ -30,7 +30,6 @@ include __DIR__ . '/partials/page-banner.php';
             <h2 class="content-card-title">
               <i class="fa-solid fa-bullseye" aria-hidden="true"></i> Programme Educational Objectives (PEOs)
             </h2>
-            <span class="content-card-badge">4 PEOs</span>
           </div>
           <div class="content-card-body">
             <div class="pccoe-outcome-card">
@@ -60,7 +59,6 @@ include __DIR__ . '/partials/page-banner.php';
             <h2 class="content-card-title">
               <i class="fa-solid fa-list-check" aria-hidden="true"></i> Program Outcomes (POs)
             </h2>
-            <span class="content-card-badge">12 POs</span>
           </div>
           <div class="content-card-body">
             <p class="fw-bold text-navy mb-3">Engineering Graduates will be able to:</p>
@@ -123,7 +121,6 @@ include __DIR__ . '/partials/page-banner.php';
             <h2 class="content-card-title">
               <i class="fa-solid fa-award" aria-hidden="true"></i> Program Specific Outcomes (PSOs)
             </h2>
-            <span class="content-card-badge">2 PSOs</span>
           </div>
           <div class="content-card-body">
             <p class="fw-bold text-navy mb-3">Engineering Graduates will be able to:</p>

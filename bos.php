@@ -30,7 +30,6 @@ include __DIR__ . '/partials/page-banner.php';
             <h2 class="content-card-title">
               <i class="fa-solid fa-users-rectangle" aria-hidden="true"></i> Board Of Studies
             </h2>
-            <span class="content-card-badge">29 Members</span>
           </div>
           <div class="content-card-body">
             <div class="table-responsive pccoe-table-wrap">
@@ -86,7 +85,6 @@ include __DIR__ . '/partials/page-banner.php';
             <h2 class="content-card-title">
               <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Board of Studies
             </h2>
-            <span class="content-card-badge">Minutes of Meeting (12 PDFs)</span>
           </div>
           <div class="content-card-body">
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">

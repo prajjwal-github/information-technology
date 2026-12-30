@@ -35,7 +35,6 @@ $calendars = [
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Academic Calendar</h2>
-            <span class="content-card-badge">6 PDFs</span>
           </div>
           <div class="content-card-body">
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">

@@ -27,7 +27,6 @@ include __DIR__ . '/partials/page-banner.php';
         <article class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> ABOUT DEPARTMENT</h2>
-            <span class="content-card-badge">Since 2001</span>
           </div>
           <div class="content-card-body">
             <p class="lead-paragraph lh-relaxed">
@@ -42,7 +41,6 @@ include __DIR__ . '/partials/page-banner.php';
         <article class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-list-check" aria-hidden="true"></i> OVERVIEW OF THE DEPARTMENT</h2>
-            <span class="content-card-badge">DTE Code: 6175</span>
           </div>
           <div class="content-card-body">
             <h3 class="h6 fw-bold text-navy-dark mb-3">

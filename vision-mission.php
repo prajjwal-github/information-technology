@@ -30,7 +30,6 @@ include __DIR__ . '/partials/page-banner.php';
             <h2 class="content-card-title">
               <i class="fa-solid fa-eye" aria-hidden="true"></i> Vision
             </h2>
-            <span class="content-card-badge">Department Vision</span>
           </div>
           <div class="content-card-body">
             <div class="pccoe-outcome-card">
@@ -52,7 +51,6 @@ include __DIR__ . '/partials/page-banner.php';
             <h2 class="content-card-title">
               <i class="fa-solid fa-bullseye" aria-hidden="true"></i> Mission
             </h2>
-            <span class="content-card-badge">4 Core Statements</span>
           </div>
           <div class="content-card-body">
             <div class="pccoe-outcome-card">

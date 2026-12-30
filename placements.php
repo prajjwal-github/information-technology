@@ -54,7 +54,6 @@ include __DIR__ . '/partials/page-banner.php';
             <h2 class="content-card-title">
               <i class="fa-solid fa-building" aria-hidden="true"></i> INDUSTRIAL INSTITUTE INTERACTION
             </h2>
-            <span class="content-card-badge">Major Recruiters</span>
           </div>
           <div class="content-card-body">
             <h3 class="h5 fw-bold text-navy-dark text-center mb-3">Major Recruiters</h3>
