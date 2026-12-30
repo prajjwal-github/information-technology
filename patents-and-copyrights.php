@@ -1,979 +1,378 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="view-transition" content="same-origin">
-  <title>Intellectual Property Rights | PCCOE Information Technology</title>
-  <meta name="description" content="Intellectual Property Rights - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#035a91">
-  <link rel="icon" type="image/png" href="assets/images/common/logo/favicon-32x32.png">
+<?php
+$pageTitle = 'Intellectual Property Rights | PCCOE Information Technology';
+$pageDescription = 'Intellectual Property Rights - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$bannerTitle = 'Intellectual Property Rights';
+$breadcrumbs = ['Research', 'Intellectual Property Rights'];
+$sidebarSection = 'research';
 
-  <!-- Fonts and icons -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-
-  <!-- Bootstrap 5 -->
-  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
-
-  <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
-
-  <!-- Shared Site Header & Navigation -->
-  <div data-pccoe-header></div>
-
-  <!-- Page Header Banner -->
-  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
-    <div class="container">
-      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
-        <a href="index.php"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span>Research</span>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span class="current-page">Intellectual Property Rights</span>
-      </nav>
-      <h1 class="page-title">Intellectual Property Rights</h1>
-      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
-    </div>
-  </section>
+include __DIR__ . '/partials/head.php';
+include __DIR__ . '/partials/header.php';
+include __DIR__ . '/partials/spotlight.php';
+include __DIR__ . '/partials/page-banner.php';
+?>
 
   <!-- Main Content with Sidebar -->
-  <main class="container py-4" id="main-content">
+  <div class="container py-4">
     <div class="row g-4">
 
-      <aside class="col-lg-3 col-md-4" aria-label="Research Navigation">
-        <div>
-          <div data-pccoe-sidebar="research"></div>
-          <div data-pccoe-video></div>
-        </div>
+      <aside class="col-lg-3 col-md-4 sidebar-wrapper" aria-label="Research Navigation">
+        <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
       <!-- ===== PAGE CONTENT START ===== -->
-      <div class="col-lg-9 col-md-8">
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
-<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>patents </b></h2>
-<div class="card-body">
-<div class="row g-3">
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patent-granted.jpg">
-</div>
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/2025/patents-and-copyrights/patent-displays-13.jpg">
-</div>
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/2025/patents-and-copyrights/patent-displays-14.jpg">
-</div>
-</div>
-<div class="row g-3">
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patent-displays-01.jpg">
-</div>
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patent-displays-02.jpg">
-</div>
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patent-displays-03.jpg">
-</div>
-</div>
-<div class="row g-3">
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patent-displays-04.jpg">
-</div>
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patent-displays-05.jpg">
-</div>
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patent-displays-06.jpg">
-</div>
-</div>
-<div class="row g-3">
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patent-displays-07.jpg">
-</div>
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patent-displays-08.jpg">
-</div>
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patent-displays-09.jpg">
-</div>
-</div>
-<div class="row g-3">
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patent-displays-10.jpg">
-</div>
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patent-displays-11.jpg">
-</div>
-<div class="col-md-4">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patent-displays-12.jpg">
-</div>
-</div>
-<div class="row g-3">
-<div class="col-md-12">
-<div class="accordion" id="accordionExample">
-<div class="accordion-item">
-<h2 class="accordion-header" id="headingOne">
-<button aria-controls="collapseSeven77" aria-expanded="true" class="accordion-button" data-bs-target="#collapseSeven77" data-bs-toggle="collapse" type="button">
-										   Academic Year 2024-25
-										</button>
-</h2>
-<div aria-labelledby="headingOne1" class="accordion-collapse collapse show" data-bs-parent="#accordionExample" id="collapseSeven77">
-<div class="accordion-body">
-<a class="btn btn-it-doc" href="assets/pdf/patent7.pdf" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-file-pdf"></i> View document</a></div>
-</div>
-</div>
-<div class="accordion-item">
-<h2 class="accordion-header" id="headingOne">
-<button aria-controls="collapseSix66" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseSix66" data-bs-toggle="collapse" type="button">
-										   Academic Year 2023-24
-										</button>
-</h2>
-<div aria-labelledby="headingOne1" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseSix66">
-<div class="accordion-body">
-<a class="btn btn-it-doc" href="assets/pdf/patent6.pdf" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-file-pdf"></i> View document</a></div>
-</div>
-</div>
-<div class="accordion-item">
-<h2 class="accordion-header" id="headingOne">
-<button aria-controls="collapseFive55" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseFive55" data-bs-toggle="collapse" type="button">
-										    Academic Year 2022-23
-										</button>
-</h2>
-<div aria-labelledby="headingOne1" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseFive55">
-<div class="accordion-body">
-<a class="btn btn-it-doc" href="assets/pdf/patent5.pdf" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-file-pdf"></i> View document</a></div>
-</div>
-</div>
-<div class="accordion-item">
-<h2 class="accordion-header" id="headingOne">
-<button aria-controls="collapseFour44" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseFour44" data-bs-toggle="collapse" type="button">
-										     Academic Year 2021-22
-										</button>
-</h2>
-<div aria-labelledby="headingOne1" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseFour44">
-<div class="accordion-body">
-<a class="btn btn-it-doc" href="assets/pdf/patent4.pdf" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-file-pdf"></i> View document</a></div>
-</div>
-</div>
-<div class="accordion-item">
-<h2 class="accordion-header" id="headingOne">
-<button aria-controls="collapseThree33" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseThree33" data-bs-toggle="collapse" type="button">
-										     Academic Year 2020-21
-										</button>
-</h2>
-<div aria-labelledby="headingOne1" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseThree33">
-<div class="accordion-body">
-<a class="btn btn-it-doc" href="assets/pdf/patent3.pdf" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-file-pdf"></i> View document</a></div>
-</div>
-</div>
-<div class="accordion-item">
-<h2 class="accordion-header" id="headingOne">
-<button aria-controls="collapseTwo22" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseTwo22" data-bs-toggle="collapse" type="button">
-										     Academic Year 2019-20
-										</button>
-</h2>
-<div aria-labelledby="headingOne1" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseTwo22">
-<div class="accordion-body">
-<a class="btn btn-it-doc" href="assets/pdf/patent2.pdf" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-file-pdf"></i> View document</a></div>
-</div>
-</div>
-<div class="accordion-item">
-<h2 class="accordion-header" id="headingOne">
-<button aria-controls="collapseOne11" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseOne11" data-bs-toggle="collapse" type="button">
-										    Academic Year 2018-19
-										</button>
-</h2>
-<div aria-labelledby="headingOne1" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseOne11">
-<div class="accordion-body">
-<a class="btn btn-it-doc" href="assets/pdf/patent1.pdf" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-file-pdf"></i> View document</a></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
-<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>copyright </b></h2>
-<div class="card-body">
-<div class="row g-3">
-<div class="col-md-12">
-<div class="accordion" id="accordionExample">
-<div class="accordion-item">
-<h2 class="accordion-header" id="headingOne">
-<button aria-controls="collapseOne1" aria-expanded="true" class="accordion-button" data-bs-target="#collapseOne1" data-bs-toggle="collapse" type="button">
-                          2021-22
-                        </button>
-</h2>
-<div aria-labelledby="headingOne1" class="accordion-collapse collapse show" data-bs-parent="#accordionExample" id="collapseOne1">
-<div class="accordion-body">
-<div class="table-responsive">
-<table class="table align-middle mb-0 bg-white table-hover table-bordered table-striped">
-<thead class="bg-light">
-<tr>
-<th>Sr. No.</th>
-<th>Name of the Faculty or students</th>
-<th>Patent Title</th>
-<th>Diary Number </th>
-<th>Status</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">1</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs. A. C. Ladekar, Digvijay Adsul, Shivam Desale, Kartik
-                                      Gandole </p>
-</td>
-<td>
-                                    Application on disaster management.
-                                  </td>
-<td>12978/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">2</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Dr. S. D. Patil , Shraddha Gorde, Abhijeet Chandak ,Kunal
-                                      Deore, Ranjeet Hinge</p>
-</td>
-<td>
-                                    Maintaining Salon Appointments via online platform
-                                  </td>
-<td>12361/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">3</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Dr. S. D. Patil., Kishor Shivsharan., Swapnil Bharata,
-                                      .Jony Agarwal, .Vinod Biradar</p>
-</td>
-<td>
-                                    AllClean LMS - An Online Platform for Laundry Management System
-                                  </td>
-<td>13236/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">4</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs. T. S. Patankar, Akshata Saptasagar, Snehal Vikhe,
-                                      Mahesh Yewale</p>
-</td>
-<td>
-                                    Competitive Examination Updates: CEU
-                                  </td>
-<td>12351/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">5</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Ms. J. H. Dewan, Pranav Mali, Falgun Kolhe, Venkatesh Jaju
-                                    </p>
-</td>
-<td>
-                                    Fire detection using vision based technique. To detect developing fire by detecting
-                                    flame color and area in image capture.
-                                  </td>
-<td>12480/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">6</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Dr. S. D. Patil, Nigade Akshay Suresh, Shelke Madhur,
-                                      Mashale Shweta, Gavhane Swapnil</p>
-</td>
-<td>
-                                    Cattle farming automation using RFID
-                                  </td>
-<td>12344/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">7</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Dr. Roshani Raut, Khushi Desarda, Saylee Gulve, Snehal Hase
-                                    </p>
-</td>
-<td>
-                                    Object recognition for visually impaired person
-                                  </td>
-<td>12377/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">8</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs.S. V. Jadhav, Mukul Sanjay Chaudhari, Varun Prasannan,
-                                      Samruddhi Nanaware</p>
-</td>
-<td>
-                                    Game controlling using Webcam
-                                  </td>
-<td>12489/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">9</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs. S. V. Shinde, Yash Jagtap, Ganesh Bhise, Yash Jadhav
-                                    </p>
-</td>
-<td>
-                                    Online sports management website
-                                  </td>
-<td>12486/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">10</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs.T. S. Patankar, Advait Alurkar, Rohan Dhodare,
-                                      Prathamesh Amate</p>
-</td>
-<td>
-                                    Summarizing text with the use of Natural Language Processing
-                                  </td>
-<td>12357/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">11</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Dr. S. D. Patil, Riddhi Dhage, Suyash Nehete, Sarvesh Hon,
-                                      Mayur Bhoir</p>
-</td>
-<td>
-                                    PlasmaDo: Donate Blood Plasma
-                                  </td>
-<td>12963/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">12</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Dr. R. N. Phursule, Tejas Patil, Ajim Shikalgar, Nitish
-                                      Supe</p>
-</td>
-<td>
-                                    Image Processing and Machine Learning for Malaria Detection
-                                  </td>
-<td>12342/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">13</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs.R. G. Pise, Yash Patil, Rushikesh Talole, Saurabh
-                                      Vanjari</p>
-</td>
-<td>
-                                    Voice Email Assistant For Visually Impaired People
-                                  </td>
-<td>12345/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">14</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs.S. S. Waghere, Sharvari Deshmukh, Pradnya Deshmukh,
-                                      Pooja Katpale</p>
-</td>
-<td>
-                                    Incredible India
-                                  </td>
-<td>13454/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">15</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Dr. J. V. Katti, Ruchika Bhamre, Sanjana Gandhi, Tejal
-                                      Gandhi</p>
-</td>
-<td>
-                                    Fake Drug Detection to Combat Counterfeit Drugs
-                                  </td>
-<td>12363/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">16</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Dr. J. V. Katti, Jaspreet Singh Pannu, Chinmay Mukhedker,
-                                      Mihir Nagalkar </p>
-</td>
-<td>
-                                    Stock Price Future Prediction
-                                  </td>
-<td>12353/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">17</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs.S. S. Kadam, Aditi Mahesh Nasikkar, Sakshi Pawar,
-                                      Pranjal Patil </p>
-</td>
-<td>
-                                    Face Mask Detection System using Viola Jones Algorithm and SSDMNV2 model
-                                  </td>
-<td>12350/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">18</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Dr. R. N. Phursule, Abha Bodas, Mrudula Kulkarni, Prem
-                                      Jadhav </p>
-</td>
-<td>
-                                    HealthBot - A Medical Chatbot
-                                  </td>
-<td>12242/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">19</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs. M. A. Thorat, Lavitra Misal, Ashutosh Manorkar,
-                                      Kaustubh Narkhede</p>
-</td>
-<td>
-                                    Human Posture Monitoring Using OpenCV and TensorFlow in Python
-                                  </td>
-<td>12138/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">20</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mr.R. S. Vadali, Harshal Kotalwar, Shreenidhi Karjegi,
-                                      Karan Kavatage</p>
-</td>
-<td>
-                                    Antivirus Software which detects Infected PDF
-                                  </td>
-<td>12551/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">21</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs. S. S. Kadam, Gautami Kakade, Parth Gite, Abishek Koul
-                                    </p>
-</td>
-<td>
-                                    Vehicle speed detection using haar cascade classifier and open cv
-                                  </td>
-<td>12348/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">22</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs.J. H. Dewan, Avdhoot Ubale, Atharv Tathe, Abhijeet
-                                      Patil</p>
-</td>
-<td>
-                                    Help Me Listen
-                                  </td><td>13966/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">23</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Dr. R. N. Phursule, Rutuja More, Sejal Pawar, Aakanksha
-                                      Unhale</p>
-</td>
-<td>
-                                    Android application for artificially ripened mango fruit
-                                  </td><td>12326/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">24</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs.B. R Jane, Om Shinde, Ujjwalaa nimbolkar, Shivam Gupta
-                                    </p>
-</td>
-<td>
-                                    Speech to text converter (STROM)
-                                  </td><td>13846/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">25</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs.M. A. Thorat, Kunal Sirpor, Pranav Virmalwar, Shantanu
-                                      Zadbuke</p>
-</td>
-<td>
-                                    Stock Prediction Web App
-                                  </td><td>12238/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">26</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Dr. J. V. Katti, Rushikesh Kamble, Samarth Godase,
-                                      Pratiksha Bhokate, Shakyadeep Khobragade</p>
-</td>
-<td>
-                                    Vaccine Management System
-                                  </td><td>12343/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">27</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs. S. S. Waghere, Rahul Badgujar, Atharva Misal, Abdul
-                                      Mughani</p>
-</td>
-<td>
-                                    Eventure
-                                  </td><td>12476/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-</div>
-<div class="accordion-item">
-<h2 class="accordion-header" id="headingTwo2">
-<button aria-controls="collapseTwo2" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseTwo2" data-bs-toggle="collapse" type="button">
-                          2020-21
-                        </button>
-</h2>
-<div aria-labelledby="headingTwo2" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseTwo2">
-<div class="accordion-body">
-<div class="table-responsive">
-<table class="table align-middle mb-0 bg-white table-hover table-bordered table-striped">
-<thead class="bg-light">
-<tr>
-<th>Sr. No.</th>
-<th>Name of the Faculty or students</th>
-<th>Patent Title</th>
-<th>Diary Number </th>
-<th>Status</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">1</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Dr. J. V. Katti, Dr. S. D. Patil  </p>
-</td>
-<td>
-                                   Lab Manual for SE IT on "Object Oriented Programming"
-                                  </td>
-<td>4440/2020-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">2</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Dr. J. V. Katti</p>
-</td>
-<td>
-                                  Development of XOR System Solver
-                                  </td>
-<td>1456/2020-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">3</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs. S. S. Waghere</p>
-</td>
-<td>
-                                  Poems(Non_technical)
-                                  </td>
-<td>4119/2020-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">4</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Ms. B. R. Sonare, Mr. S. R. Jadhav</p>
-</td>
-<td>
-                                    Easy way of understanding Recursive program working</td>
-<td>202021031648</td>
-<td class="text-success">
-<strong> 4130/2020-CO/L</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">5</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Ms. B. R. Sonare, Mr. S. R. Jadhav</p>
-</td>
-<td>
-                                   Laboratory Manual for computer Laboratory -X BEIT Course 2015 </td>
-<td>4122/2020-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">6</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs. A. C. Ladekar</p>
-</td>
-<td>
-                                  Enhancement of Static Video Content Summarization </td>
-<td>20188/2019-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">7</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Mrs. S. S. Kadam</p>
-</td>
-<td>
-                                  Electrical Vehicles:Boon to Society</td>
-<td>6981/2020-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">8</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Ms. J. H. Dewan</p>
-</td>
-<td>
-                                 Instance Based Image Retrieval with Global and Local Image Content Features</td>
-<td>5747/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-<tr>
-<td>
-<div class="d-flex align-items-center">
-<div class="ms-3">
-<p class="fw-bold mb-1">9</p>
-</div>
-</div>
-</td>
-<td>
-<p class="fw-normal mb-1">Ms. A. R. Jadhav , Dr. Roshani Raut , Dr. S. D. Patil</p>
-</td>
-<td>
-                               Design and Analysis of Algorithm Lab Manual</td>
-<td>9010/2021-CO/L</td>
-<td class="text-success">
-<strong> Registered</strong>
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-</div>
-<div class="text-center">
-<img alt="Intellectual Property Rights" class="img-fluid" loading="lazy" src="assets/images/undated/patents-and-copyrights/patents.png">
-</div>
-</div>
-</div>
-</div>
-</div>
+      <main class="col-lg-9 col-md-8 main-content-stream" id="main-content">
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title"><i class="fa-solid fa-certificate" aria-hidden="true"></i> patents</h2>
+          </div>
+          <div class="content-card-body d-flex flex-column gap-4">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-granted.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patent-granted.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2025/patents-and-copyrights/patent-displays-13.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/2025/patents-and-copyrights/patent-displays-13.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2025/patents-and-copyrights/patent-displays-14.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/2025/patents-and-copyrights/patent-displays-14.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-01.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patent-displays-01.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-02.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patent-displays-02.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-03.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patent-displays-03.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-04.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patent-displays-04.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-05.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patent-displays-05.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-06.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patent-displays-06.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-07.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patent-displays-07.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-08.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patent-displays-08.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-09.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patent-displays-09.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-10.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patent-displays-10.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-11.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patent-displays-11.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-12.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patent-displays-12.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</div>
+            <div class="section-toggle-toolbar" data-acc-toolbar="#patentsAccordion">
+  <div class="section-toggle-info">
+    <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+    <span>Academic Year Patent Records</span>
+  </div>
+  <div class="section-toggle-actions">
+    <button type="button" class="section-toggle-btn" data-acc-action="expand"><i class="fa-solid fa-angles-down" aria-hidden="true"></i> Expand All</button>
+    <button type="button" class="section-toggle-btn" data-acc-action="collapse"><i class="fa-solid fa-angles-up" aria-hidden="true"></i> Collapse All</button>
+  </div>
+</div>
+<div class="accordion pccoe-accordion" id="patentsAccordion">
+  <div class="accordion-item">
+    <h3 class="accordion-header" id="patentsAccordionHeading1">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#patentsAccordionCollapse1" aria-expanded="true" aria-controls="patentsAccordionCollapse1">
+        Academic Year 2024-25
+      </button>
+    </h3>
+    <div id="patentsAccordionCollapse1" class="accordion-collapse collapse show" aria-labelledby="patentsAccordionHeading1" data-bs-parent="#patentsAccordion">
+      <div class="accordion-body">
+        <a class="pdf-card" href="assets/pdf/patent7.pdf" target="_blank" rel="noopener noreferrer">
+  <div class="pdf-card-left">
+    <span class="pdf-icon"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></span>
+    <span class="pdf-title">View document</span>
+  </div>
+  <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-download"></i></span>
+</a>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h3 class="accordion-header" id="patentsAccordionHeading2">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patentsAccordionCollapse2" aria-expanded="false" aria-controls="patentsAccordionCollapse2">
+        Academic Year 2023-24
+      </button>
+    </h3>
+    <div id="patentsAccordionCollapse2" class="accordion-collapse collapse" aria-labelledby="patentsAccordionHeading2" data-bs-parent="#patentsAccordion">
+      <div class="accordion-body">
+        <a class="pdf-card" href="assets/pdf/patent6.pdf" target="_blank" rel="noopener noreferrer">
+  <div class="pdf-card-left">
+    <span class="pdf-icon"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></span>
+    <span class="pdf-title">View document</span>
+  </div>
+  <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-download"></i></span>
+</a>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h3 class="accordion-header" id="patentsAccordionHeading3">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patentsAccordionCollapse3" aria-expanded="false" aria-controls="patentsAccordionCollapse3">
+        Academic Year 2022-23
+      </button>
+    </h3>
+    <div id="patentsAccordionCollapse3" class="accordion-collapse collapse" aria-labelledby="patentsAccordionHeading3" data-bs-parent="#patentsAccordion">
+      <div class="accordion-body">
+        <a class="pdf-card" href="assets/pdf/patent5.pdf" target="_blank" rel="noopener noreferrer">
+  <div class="pdf-card-left">
+    <span class="pdf-icon"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></span>
+    <span class="pdf-title">View document</span>
+  </div>
+  <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-download"></i></span>
+</a>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h3 class="accordion-header" id="patentsAccordionHeading4">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patentsAccordionCollapse4" aria-expanded="false" aria-controls="patentsAccordionCollapse4">
+        Academic Year 2021-22
+      </button>
+    </h3>
+    <div id="patentsAccordionCollapse4" class="accordion-collapse collapse" aria-labelledby="patentsAccordionHeading4" data-bs-parent="#patentsAccordion">
+      <div class="accordion-body">
+        <a class="pdf-card" href="assets/pdf/patent4.pdf" target="_blank" rel="noopener noreferrer">
+  <div class="pdf-card-left">
+    <span class="pdf-icon"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></span>
+    <span class="pdf-title">View document</span>
+  </div>
+  <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-download"></i></span>
+</a>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h3 class="accordion-header" id="patentsAccordionHeading5">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patentsAccordionCollapse5" aria-expanded="false" aria-controls="patentsAccordionCollapse5">
+        Academic Year 2020-21
+      </button>
+    </h3>
+    <div id="patentsAccordionCollapse5" class="accordion-collapse collapse" aria-labelledby="patentsAccordionHeading5" data-bs-parent="#patentsAccordion">
+      <div class="accordion-body">
+        <a class="pdf-card" href="assets/pdf/patent3.pdf" target="_blank" rel="noopener noreferrer">
+  <div class="pdf-card-left">
+    <span class="pdf-icon"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></span>
+    <span class="pdf-title">View document</span>
+  </div>
+  <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-download"></i></span>
+</a>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h3 class="accordion-header" id="patentsAccordionHeading6">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patentsAccordionCollapse6" aria-expanded="false" aria-controls="patentsAccordionCollapse6">
+        Academic Year 2019-20
+      </button>
+    </h3>
+    <div id="patentsAccordionCollapse6" class="accordion-collapse collapse" aria-labelledby="patentsAccordionHeading6" data-bs-parent="#patentsAccordion">
+      <div class="accordion-body">
+        <a class="pdf-card" href="assets/pdf/patent2.pdf" target="_blank" rel="noopener noreferrer">
+  <div class="pdf-card-left">
+    <span class="pdf-icon"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></span>
+    <span class="pdf-title">View document</span>
+  </div>
+  <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-download"></i></span>
+</a>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h3 class="accordion-header" id="patentsAccordionHeading7">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patentsAccordionCollapse7" aria-expanded="false" aria-controls="patentsAccordionCollapse7">
+        Academic Year 2018-19
+      </button>
+    </h3>
+    <div id="patentsAccordionCollapse7" class="accordion-collapse collapse" aria-labelledby="patentsAccordionHeading7" data-bs-parent="#patentsAccordion">
+      <div class="accordion-body">
+        <a class="pdf-card" href="assets/pdf/patent1.pdf" target="_blank" rel="noopener noreferrer">
+  <div class="pdf-card-left">
+    <span class="pdf-icon"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></span>
+    <span class="pdf-title">View document</span>
+  </div>
+  <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-download"></i></span>
+</a>
+      </div>
+    </div>
+  </div>
+</div>
+          </div>
+        </section>
+
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title"><i class="fa-solid fa-copyright" aria-hidden="true"></i> copyright</h2>
+          </div>
+          <div class="content-card-body d-flex flex-column gap-4">
+            <div class="section-toggle-toolbar" data-acc-toolbar="#copyrightAccordion">
+  <div class="section-toggle-info">
+    <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+    <span>Registered Copyright Records</span>
+  </div>
+  <div class="section-toggle-actions">
+    <button type="button" class="section-toggle-btn" data-acc-action="expand"><i class="fa-solid fa-angles-down" aria-hidden="true"></i> Expand All</button>
+    <button type="button" class="section-toggle-btn" data-acc-action="collapse"><i class="fa-solid fa-angles-up" aria-hidden="true"></i> Collapse All</button>
+  </div>
+</div>
+<div class="accordion pccoe-accordion" id="copyrightAccordion">
+  <div class="accordion-item">
+    <h3 class="accordion-header" id="copyrightAccordionHeading1">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#copyrightAccordionCollapse1" aria-expanded="true" aria-controls="copyrightAccordionCollapse1">
+        2021-22
+      </button>
+    </h3>
+    <div id="copyrightAccordionCollapse1" class="accordion-collapse collapse show" aria-labelledby="copyrightAccordionHeading1" data-bs-parent="#copyrightAccordion">
+      <div class="accordion-body">
+        <div class="table-responsive pccoe-table-wrap">
+  <table class="table table-bordered align-middle pccoe-table mb-0">
+    <thead>
+      <tr><th scope="col">Sr. No.</th><th scope="col">Name of the Faculty or students</th><th scope="col">Patent Title</th><th scope="col">Diary Number</th><th scope="col">Status</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>Mrs. A. C. Ladekar, Digvijay Adsul, Shivam Desale, Kartik
+                                      Gandole</td><td>Application on disaster management.</td><td>12978/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>2</td><td>Dr. S. D. Patil , Shraddha Gorde, Abhijeet Chandak ,Kunal
+                                      Deore, Ranjeet Hinge</td><td>Maintaining Salon Appointments via online platform</td><td>12361/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>3</td><td>Dr. S. D. Patil., Kishor Shivsharan., Swapnil Bharata,
+                                      .Jony Agarwal, .Vinod Biradar</td><td>AllClean LMS - An Online Platform for Laundry Management System</td><td>13236/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>4</td><td>Mrs. T. S. Patankar, Akshata Saptasagar, Snehal Vikhe,
+                                      Mahesh Yewale</td><td>Competitive Examination Updates: CEU</td><td>12351/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>5</td><td>Ms. J. H. Dewan, Pranav Mali, Falgun Kolhe, Venkatesh Jaju</td><td>Fire detection using vision based technique. To detect developing fire by detecting
+                                    flame color and area in image capture.</td><td>12480/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>6</td><td>Dr. S. D. Patil, Nigade Akshay Suresh, Shelke Madhur,
+                                      Mashale Shweta, Gavhane Swapnil</td><td>Cattle farming automation using RFID</td><td>12344/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>7</td><td>Dr. Roshani Raut, Khushi Desarda, Saylee Gulve, Snehal Hase</td><td>Object recognition for visually impaired person</td><td>12377/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>8</td><td>Mrs.S. V. Jadhav, Mukul Sanjay Chaudhari, Varun Prasannan,
+                                      Samruddhi Nanaware</td><td>Game controlling using Webcam</td><td>12489/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>9</td><td>Mrs. S. V. Shinde, Yash Jagtap, Ganesh Bhise, Yash Jadhav</td><td>Online sports management website</td><td>12486/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>10</td><td>Mrs.T. S. Patankar, Advait Alurkar, Rohan Dhodare,
+                                      Prathamesh Amate</td><td>Summarizing text with the use of Natural Language Processing</td><td>12357/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>11</td><td>Dr. S. D. Patil, Riddhi Dhage, Suyash Nehete, Sarvesh Hon,
+                                      Mayur Bhoir</td><td>PlasmaDo: Donate Blood Plasma</td><td>12963/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>12</td><td>Dr. R. N. Phursule, Tejas Patil, Ajim Shikalgar, Nitish
+                                      Supe</td><td>Image Processing and Machine Learning for Malaria Detection</td><td>12342/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>13</td><td>Mrs.R. G. Pise, Yash Patil, Rushikesh Talole, Saurabh
+                                      Vanjari</td><td>Voice Email Assistant For Visually Impaired People</td><td>12345/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>14</td><td>Mrs.S. S. Waghere, Sharvari Deshmukh, Pradnya Deshmukh,
+                                      Pooja Katpale</td><td>Incredible India</td><td>13454/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>15</td><td>Dr. J. V. Katti, Ruchika Bhamre, Sanjana Gandhi, Tejal
+                                      Gandhi</td><td>Fake Drug Detection to Combat Counterfeit Drugs</td><td>12363/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>16</td><td>Dr. J. V. Katti, Jaspreet Singh Pannu, Chinmay Mukhedker,
+                                      Mihir Nagalkar</td><td>Stock Price Future Prediction</td><td>12353/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>17</td><td>Mrs.S. S. Kadam, Aditi Mahesh Nasikkar, Sakshi Pawar,
+                                      Pranjal Patil</td><td>Face Mask Detection System using Viola Jones Algorithm and SSDMNV2 model</td><td>12350/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>18</td><td>Dr. R. N. Phursule, Abha Bodas, Mrudula Kulkarni, Prem
+                                      Jadhav</td><td>HealthBot - A Medical Chatbot</td><td>12242/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>19</td><td>Mrs. M. A. Thorat, Lavitra Misal, Ashutosh Manorkar,
+                                      Kaustubh Narkhede</td><td>Human Posture Monitoring Using OpenCV and TensorFlow in Python</td><td>12138/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>20</td><td>Mr.R. S. Vadali, Harshal Kotalwar, Shreenidhi Karjegi,
+                                      Karan Kavatage</td><td>Antivirus Software which detects Infected PDF</td><td>12551/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>21</td><td>Mrs. S. S. Kadam, Gautami Kakade, Parth Gite, Abishek Koul</td><td>Vehicle speed detection using haar cascade classifier and open cv</td><td>12348/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>22</td><td>Mrs.J. H. Dewan, Avdhoot Ubale, Atharv Tathe, Abhijeet
+                                      Patil</td><td>Help Me Listen</td><td>13966/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>23</td><td>Dr. R. N. Phursule, Rutuja More, Sejal Pawar, Aakanksha
+                                      Unhale</td><td>Android application for artificially ripened mango fruit</td><td>12326/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>24</td><td>Mrs.B. R Jane, Om Shinde, Ujjwalaa nimbolkar, Shivam Gupta</td><td>Speech to text converter (STROM)</td><td>13846/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>25</td><td>Mrs.M. A. Thorat, Kunal Sirpor, Pranav Virmalwar, Shantanu
+                                      Zadbuke</td><td>Stock Prediction Web App</td><td>12238/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>26</td><td>Dr. J. V. Katti, Rushikesh Kamble, Samarth Godase,
+                                      Pratiksha Bhokate, Shakyadeep Khobragade</td><td>Vaccine Management System</td><td>12343/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>27</td><td>Mrs. S. S. Waghere, Rahul Badgujar, Atharva Misal, Abdul
+                                      Mughani</td><td>Eventure</td><td>12476/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+    </tbody>
+  </table>
 </div>
       </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h3 class="accordion-header" id="copyrightAccordionHeading2">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#copyrightAccordionCollapse2" aria-expanded="false" aria-controls="copyrightAccordionCollapse2">
+        2020-21
+      </button>
+    </h3>
+    <div id="copyrightAccordionCollapse2" class="accordion-collapse collapse" aria-labelledby="copyrightAccordionHeading2" data-bs-parent="#copyrightAccordion">
+      <div class="accordion-body">
+        <div class="table-responsive pccoe-table-wrap">
+  <table class="table table-bordered align-middle pccoe-table mb-0">
+    <thead>
+      <tr><th scope="col">Sr. No.</th><th scope="col">Name of the Faculty or students</th><th scope="col">Patent Title</th><th scope="col">Diary Number</th><th scope="col">Status</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>Dr. J. V. Katti, Dr. S. D. Patil</td><td>Lab Manual for SE IT on "Object Oriented Programming"</td><td>4440/2020-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>2</td><td>Dr. J. V. Katti</td><td>Development of XOR System Solver</td><td>1456/2020-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>3</td><td>Mrs. S. S. Waghere</td><td>Poems(Non_technical)</td><td>4119/2020-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>4</td><td>Ms. B. R. Sonare, Mr. S. R. Jadhav</td><td>Easy way of understanding Recursive program working</td><td>202021031648</td><td class="text-success fw-semibold"><strong> 4130/2020-CO/L</strong></td></tr>
+      <tr><td>5</td><td>Ms. B. R. Sonare, Mr. S. R. Jadhav</td><td>Laboratory Manual for computer Laboratory -X BEIT Course 2015</td><td>4122/2020-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>6</td><td>Mrs. A. C. Ladekar</td><td>Enhancement of Static Video Content Summarization</td><td>20188/2019-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>7</td><td>Mrs. S. S. Kadam</td><td>Electrical Vehicles:Boon to Society</td><td>6981/2020-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>8</td><td>Ms. J. H. Dewan</td><td>Instance Based Image Retrieval with Global and Local Image Content Features</td><td>5747/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+      <tr><td>9</td><td>Ms. A. R. Jadhav , Dr. Roshani Raut , Dr. S. D. Patil</td><td>Design and Analysis of Algorithm Lab Manual</td><td>9010/2021-CO/L</td><td class="text-success fw-semibold"><strong> Registered</strong></td></tr>
+    </tbody>
+  </table>
+</div>
+      </div>
+    </div>
+  </div>
+</div>
+            <div class="row row-cols-1 g-3">
+  <div class="col">
+    <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patents.png" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
+      <img src="assets/images/undated/patents-and-copyrights/patents.png" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</div>
+          </div>
+        </section>
+      </main>
       <!-- ===== PAGE CONTENT END ===== -->
 
     </div>
-  </main>
+  </div>
 
-  <!-- Shared Master Footer & Back to Top -->
-  <div data-pccoe-footer></div>
-
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/site-components.js"></script>
-  <script src="assets/js/main.js"></script>
-</body>
-</html>
+<?php include __DIR__ . '/partials/footer.php'; ?>

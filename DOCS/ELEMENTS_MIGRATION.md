@@ -27,14 +27,14 @@
 | 13 | `archives_syllabi.php` | Batch 4 | Previous Years Syllabi Archive | `#01, #02, #03, #05, #06, #07, #08, #12, #17, #25, #29` | Done |
 | 14 | `timetables.php` | Batch 4 | Academic Timetables (PDF Archive) | `#01, #02, #03, #05, #06, #07, #08, #12, #17, #25, #29` | Done |
 | 15 | `acalender.php` | Batch 4 | Academic Calendar (PDF Downloads) | `#01, #02, #03, #05, #06, #07, #08, #12, #17, #25, #29` | Done |
-| 16 | `research-coordinator-desk.php` | Batch 5 | Research Coordinator Profile & Message | `#01, #02, #03, #05, #06, #07, #08, #17, #18, #29` | Pending |
-| 17 | `research-area-sigs.php` | Batch 5 | Special Interest Groups (SIGs) & Coordinator | `#01, #02, #03, #05, #06, #07, #08, #17, #18, #22, #29` | Pending |
-| 18 | `patents-and-copyrights.php` | Batch 5 | IPR, Patents & Copyrights (Stats, Gallery & Tables) | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #12, #14, #16, #17, #29, #34` | Pending |
-| 19 | `publication.php` | Batch 5 | Research Publications (Metrics, Charts & Accordions) | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #12, #16, #17, #29, #30, #34` | Pending |
-| 20 | `research-grants-publications.php` | Batch 5 | Funded Research Grants | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #29` | Pending |
-| 21 | `books-published.php` | Batch 5 | Faculty Authored Books & Book Chapters | `#01, #02, #03, #05, #06, #07, #08, #10, #16, #17, #29, #34` (+ `mca-new` `#01` book card) | Pending |
-| 22 | `workshops-conferences.php` | Batch 5 | Faculty Workshops & Conferences Summary | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #29` | Pending |
-| 23 | `entrepreneurship-activities.php` | Batch 5 | Innovation & Entrepreneurship Startups & Carousel | `#01, #02, #03, #05, #06, #07, #08, #10, #16, #17, #28, #29, #34` | Pending |
+| 16 | `research-coordinator-desk.php` | Batch 5 | Research Coordinator Profile & Message | `#01, #02, #03, #05, #06, #07, #08, #17, #18, #29` | Done |
+| 17 | `research-area-sigs.php` | Batch 5 | Special Interest Groups (SIGs) & Coordinator | `#01, #02, #03, #05, #06, #07, #08, #17, #18, #22, #29` | Done |
+| 18 | `patents-and-copyrights.php` | Batch 5 | IPR, Patents & Copyrights (Stats, Gallery & Tables) | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #12, #14, #16, #17, #29, #34` | Done |
+| 19 | `publication.php` | Batch 5 | Research Publications (Metrics, Charts & Accordions) | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #12, #16, #17, #29, #30, #34` | Done |
+| 20 | `research-grants-publications.php` | Batch 5 | Funded Research Grants | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #29` | Done |
+| 21 | `books-published.php` | Batch 5 | Faculty Authored Books & Book Chapters | `#01, #02, #03, #05, #06, #07, #08, #10, #16, #17, #29, #34` | Done |
+| 22 | `workshops-conferences.php` | Batch 5 | Faculty Workshops & Conferences Summary | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #29` | Done |
+| 23 | `entrepreneurship-activities.php` | Batch 5 | Innovation & Entrepreneurship Startups & Carousel | `#01, #02, #03, #05, #06, #07, #08, #10, #16, #17, #28, #29, #34` | Done |
 | 24 | `consultancy-work.php` | Batch 5 | Industry Consultancy Projects | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #29` | Pending |
 | 25 | `center-of-excellence.php` | Batch 5 | Center of Excellence Hub (Blockchain, DevOps, IoT) | `#01, #02, #03, #05, #06, #07, #08, #13, #17, #22, #29, #31` | Pending |
 | 26 | `dcoe.php` | Batch 5 | DevOps Center of Excellence (DCOE) | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #24, #29, #34` | Pending |
