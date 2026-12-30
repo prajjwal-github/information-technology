@@ -44,7 +44,7 @@ include __DIR__ . '/partials/page-banner.php';
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><th scope="row" class="text-center">1</th><td>Head of the Department</td><td class="fw-semibold text-navy-dark">Dr. Jayashree V. Katti</td><td>Ex-officio</td><td><span class="badge bg-gold-soft border">Chairman</span></td></tr>
+                  <tr><th scope="row" class="text-center">1</th><td>Head of the Department</td><td class="fw-semibold text-navy-dark">Dr. Jayashree V. Katti</td><td>Ex-officio</td><td>Chairman</td></tr>
                   <tr><th scope="row" class="text-center">2</th><td>Faculty Member</td><td class="fw-semibold text-navy-dark">Dr. Roshani Y. Raut</td><td>Ex-officio</td><td>Member</td></tr>
                   <tr><th scope="row" class="text-center">3</th><td>Faculty Member</td><td class="fw-semibold text-navy-dark">Dr. Rajesh N. Phursule</td><td>Ex-officio</td><td>Member</td></tr>
                   <tr><th scope="row" class="text-center">4</th><td>Faculty Member</td><td class="fw-semibold text-navy-dark">Dr. Harsha Bhute</td><td>Ex-officio</td><td>Member</td></tr>

@@ -57,48 +57,6 @@ include __DIR__ . '/partials/spotlight.php';
     </div>
   </section>
 
-  <!-- #14. Key Metrics Counter Section (Existing IT Figures) -->
-  <section class="container metrics-section my-4" aria-label="Department Statistics">
-    <div class="row row-cols-2 row-cols-lg-4 g-3">
-      <div class="col">
-        <div class="metric-card accent-red h-100">
-          <div class="metric-icon-box"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></div>
-          <div>
-            <div class="metric-number" data-target="2001" data-start="1990">2001</div>
-            <div class="metric-label">Year Established</div>
-          </div>
-        </div>
-      </div>
-      <div class="col">
-        <div class="metric-card h-100">
-          <div class="metric-icon-box"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
-          <div>
-            <div class="metric-number" data-target="300" data-suffix="+">300+</div>
-            <div class="metric-label">Patents</div>
-          </div>
-        </div>
-      </div>
-      <div class="col">
-        <div class="metric-card accent-gold h-100">
-          <div class="metric-icon-box"><i class="fa-solid fa-copyright" aria-hidden="true"></i></div>
-          <div>
-            <div class="metric-number" data-target="200" data-suffix="+">200+</div>
-            <div class="metric-label">Copyrights</div>
-          </div>
-        </div>
-      </div>
-      <div class="col">
-        <div class="metric-card accent-cyan h-100">
-          <div class="metric-icon-box"><i class="fa-solid fa-file-lines" aria-hidden="true"></i></div>
-          <div>
-            <div class="metric-number" data-target="500" data-suffix="+">500+</div>
-            <div class="metric-label">Paper Publications</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Main Homepage 2-Column Layout -->
   <div class="container main-layout-grid py-3">
     <div class="row g-4">
@@ -218,38 +176,41 @@ include __DIR__ . '/partials/spotlight.php';
           </div>
         </section>
 
-        <!-- 3. HONOUR & MINOR COURSES -->
-        <section class="content-block-card" id="honours-minors">
+        <!-- 3. IMPORTANT LINKS -->
+        <section class="content-block-card" id="important-links">
           <div class="block-header">
             <h2 class="block-header-title m-0">
-              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Honour &amp; Minor Courses
+              <i class="fa-solid fa-link" aria-hidden="true"></i> Important Links
             </h2>
           </div>
           <div class="block-body">
-            <div class="row row-cols-2 row-cols-md-4 g-3">
+            <div class="row row-cols-1 row-cols-md-3 g-3">
               <div class="col">
-                <div class="pillar-mini-card text-center h-100">
-                  <i class="fa-solid fa-chart-pie" aria-hidden="true"></i>
-                  <h3 class="h6 fw-bold text-navy mb-0">Data Science</h3>
-                </div>
+                <a href="http://www.unipune.ac.in/" target="_blank" rel="noopener noreferrer" class="pdf-card h-100">
+                  <div class="pdf-card-left">
+                    <span class="pdf-icon pdf-icon-navy"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span>
+                    <div class="pdf-info"><span class="pdf-title">Savitribai Phule Pune University</span></div>
+                  </div>
+                  <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </a>
               </div>
               <div class="col">
-                <div class="pillar-mini-card text-center h-100">
-                  <i class="fa-solid fa-brain" aria-hidden="true"></i>
-                  <h3 class="h6 fw-bold text-navy mb-0">AI &amp; ML</h3>
-                </div>
+                <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" class="pdf-card h-100">
+                  <div class="pdf-card-left">
+                    <span class="pdf-icon pdf-icon-navy"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+                    <div class="pdf-info"><span class="pdf-title">Pimpri Chinchwad College Of Engineering</span></div>
+                  </div>
+                  <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </a>
               </div>
               <div class="col">
-                <div class="pillar-mini-card text-center h-100">
-                  <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-                  <h3 class="h6 fw-bold text-navy mb-0">Cyber Security</h3>
-                </div>
-              </div>
-              <div class="col">
-                <div class="pillar-mini-card text-center h-100">
-                  <i class="fa-solid fa-link" aria-hidden="true"></i>
-                  <h3 class="h6 fw-bold text-navy mb-0">blockchain</h3>
-                </div>
+                <a href="https://www.aicte-india.org/" target="_blank" rel="noopener noreferrer" class="pdf-card h-100">
+                  <div class="pdf-card-left">
+                    <span class="pdf-icon pdf-icon-navy"><i class="fa-solid fa-landmark" aria-hidden="true"></i></span>
+                    <div class="pdf-info"><span class="pdf-title">All India Council for Technical Education</span></div>
+                  </div>
+                  <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </a>
               </div>
             </div>
           </div>
@@ -338,48 +299,57 @@ include __DIR__ . '/partials/spotlight.php';
           </div>
         </section>
 
-        <!-- 5. SWARATARANG 2K24 & IMPORTANT LINKS -->
+        <!-- 5. HONOUR & MINOR COURSES -->
+        <section class="content-block-card" id="honours-minors">
+          <div class="block-header">
+            <h2 class="block-header-title m-0">
+              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Honour &amp; Minor Courses
+            </h2>
+          </div>
+          <div class="block-body">
+            <div class="row row-cols-2 row-cols-md-4 g-3">
+              <div class="col">
+                <div class="pillar-mini-card text-center h-100">
+                  <i class="fa-solid fa-chart-pie" aria-hidden="true"></i>
+                  <h3 class="h6 fw-bold text-navy mb-0">Data Science</h3>
+                </div>
+              </div>
+              <div class="col">
+                <div class="pillar-mini-card text-center h-100">
+                  <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                  <h3 class="h6 fw-bold text-navy mb-0">AI &amp; ML</h3>
+                </div>
+              </div>
+              <div class="col">
+                <div class="pillar-mini-card text-center h-100">
+                  <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                  <h3 class="h6 fw-bold text-navy mb-0">Cyber Security</h3>
+                </div>
+              </div>
+              <div class="col">
+                <div class="pillar-mini-card text-center h-100">
+                  <i class="fa-solid fa-link" aria-hidden="true"></i>
+                  <h3 class="h6 fw-bold text-navy mb-0">blockchain</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. SWARATARANG 2K24 -->
         <section class="content-block-card" id="video-section">
           <div class="block-header">
             <h2 class="block-header-title m-0">
-              <i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Events &amp; Important Links
+              <i class="fa-solid fa-music" aria-hidden="true"></i> Swaratarang 2k24
             </h2>
           </div>
           <div class="block-body">
             <div class="row g-4">
               <div class="col-md-6">
-                <h3 class="h6 fw-bold text-navy-dark mb-3"><i class="fa-solid fa-music text-primary me-2" aria-hidden="true"></i> Swaratarang 2k24</h3>
                 <button type="button" class="event-poster-btn" data-lightbox-src="assets/images/2024/home/events/swaratarang-2k24.webp" data-lightbox-caption="Swaratarang 2k24" aria-label="Open Swaratarang 2k24 poster">
                   <img src="assets/images/2024/home/events/swaratarang-2k24.webp" alt="Swaratarang 2k24" class="img-fluid" loading="lazy" decoding="async">
                   <span class="event-poster-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </button>
-              </div>
-
-              <div class="col-md-6">
-                <h3 class="h6 fw-bold text-navy-dark mb-3"><i class="fa-solid fa-link text-primary me-2" aria-hidden="true"></i> Important Links</h3>
-                <div class="d-grid gap-3">
-                  <a href="http://www.unipune.ac.in/" target="_blank" rel="noopener noreferrer" class="pdf-card">
-                    <div class="pdf-card-left">
-                      <span class="pdf-icon pdf-icon-navy"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span>
-                      <div class="pdf-info"><span class="pdf-title">Savitribai Phule Pune University</span></div>
-                    </div>
-                    <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-                  </a>
-                  <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" class="pdf-card">
-                    <div class="pdf-card-left">
-                      <span class="pdf-icon pdf-icon-navy"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
-                      <div class="pdf-info"><span class="pdf-title">Pimpri Chinchwad College Of Engineering</span></div>
-                    </div>
-                    <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-                  </a>
-                  <a href="https://www.aicte-india.org/" target="_blank" rel="noopener noreferrer" class="pdf-card">
-                    <div class="pdf-card-left">
-                      <span class="pdf-icon pdf-icon-navy"><i class="fa-solid fa-landmark" aria-hidden="true"></i></span>
-                      <div class="pdf-info"><span class="pdf-title">All India Council for Technical Education</span></div>
-                    </div>
-                    <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-                  </a>
-                </div>
               </div>
             </div>
           </div>

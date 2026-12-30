@@ -180,18 +180,5 @@ $showHomeSidebarExtras = $showHomeSidebarExtras ?? false;
       </div>
     </div>
   </div>
-
-  <!-- Need Helpdesk CTA -->
-  <div class="card shadow-sm border-0 mb-4 overflow-hidden sidebar-card">
-    <h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
-      <i class="fa-solid fa-envelope-open-text text-warning" aria-hidden="true"></i> <b>Contact Us</b>
-    </h6>
-    <div class="card-body p-3">
-      <p class="small text-muted mb-2">Department of Information Technology, PCCOE Pune.</p>
-      <a href="contact.php" class="btn btn-primary btn-sm w-100">
-        <i class="fa-solid fa-paper-plane me-1" aria-hidden="true"></i> Reach IT Office
-      </a>
-    </div>
-  </div>
 <?php endif; ?>
 </div>
