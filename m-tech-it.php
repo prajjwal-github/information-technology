@@ -392,7 +392,9 @@ include __DIR__ . '/partials/page-banner.php';
                   foreach ($mtechRecruiters as [$rName, $rImg]): ?>
                     <div class="col">
                       <div class="pccoe-recruiter-logo-card" title="<?= pccoe_e($rName) ?>">
-                        <img src="<?= pccoe_e($rImg) ?>" alt="<?= pccoe_e($rName) ?>" loading="lazy" decoding="async">
+                        <div class="ratio ratio-16x9 bg-white">
+                          <img src="<?= pccoe_e($rImg) ?>" alt="<?= pccoe_e($rName) ?>" class="w-100 h-100 object-fit-contain p-1" loading="lazy" decoding="async">
+                        </div>
                       </div>
                     </div>
                   <?php endforeach; ?>

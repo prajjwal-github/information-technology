@@ -44,14 +44,12 @@ include __DIR__ . '/partials/page-banner.php';
               ];
               foreach ($ieeeTeam as $member): ?>
               <div class="col">
-                <article class="card h-100 border shadow-sm overflow-hidden">
-                  <div class="team-avatar-box">
-                    <img alt="IEEE Core Team" loading="lazy" decoding="async" src="<?= pccoe_e($member[0]) ?>">
+                <article class="faculty-card profile-card h-100 text-center">
+                  <div class="profile-photo-wrap">
+                    <img class="profile-photo" alt="<?= pccoe_e($member[1]) ?>" loading="lazy" decoding="async" src="<?= pccoe_e($member[0]) ?>">
                   </div>
-                  <div class="card-body">
-                    <h3 class="h6 fw-bold text-navy-dark mb-1"><?= pccoe_e($member[1]) ?></h3>
-                    <p class="small text-secondary mb-0"><?= pccoe_e($member[2]) ?></p>
-                  </div>
+                  <h3 class="faculty-card-name"><?= pccoe_e($member[1]) ?></h3>
+                  <p class="faculty-card-desig mb-0"><?= pccoe_e($member[2]) ?></p>
                 </article>
               </div>
               <?php endforeach; ?>

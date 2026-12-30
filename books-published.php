@@ -32,7 +32,9 @@ include __DIR__ . '/partials/page-banner.php';
   <div class="col">
     <article class="card h-100 border shadow-sm overflow-hidden">
       <div class="aiml-gallery-card border-0 shadow-none rounded-0" data-lightbox-src="assets/images/2026/books-published/book-jayashree-katti-boca-raton.jpg" data-lightbox-caption="Dr. Jayashree V. Katti - Boca Raton" tabindex="0" role="button" aria-label="View Dr. Jayashree V. Katti - Boca Raton">
-        <img src="assets/images/2026/books-published/book-jayashree-katti-boca-raton.jpg" alt="Dr. Jayashree V. Katti - Boca Raton" loading="lazy" decoding="async">
+        <div class="ratio ratio-book-cover bg-light">
+          <img src="assets/images/2026/books-published/book-jayashree-katti-boca-raton.jpg" alt="Dr. Jayashree V. Katti - Boca Raton" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+        </div>
       </div>
       <div class="card-body d-flex flex-column">
         <h3 class="h6 fw-bold text-navy-dark mb-2">Dr. Jayashree V. Katti</h3>
@@ -46,7 +48,9 @@ include __DIR__ . '/partials/page-banner.php';
   <div class="col">
     <article class="card h-100 border shadow-sm overflow-hidden">
       <div class="aiml-gallery-card border-0 shadow-none rounded-0" data-lightbox-src="assets/images/2022/books-published/book-green-internet-of-things-machine-learning.jpg" data-lightbox-caption="Green Internet of Things and Machine Learning" tabindex="0" role="button" aria-label="View Green Internet of Things and Machine Learning">
-        <img src="assets/images/2022/books-published/book-green-internet-of-things-machine-learning.jpg" alt="Green Internet of Things and Machine Learning" loading="lazy" decoding="async">
+        <div class="ratio ratio-book-cover bg-light">
+          <img src="assets/images/2022/books-published/book-green-internet-of-things-machine-learning.jpg" alt="Green Internet of Things and Machine Learning" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+        </div>
       </div>
       <div class="card-body d-flex flex-column">
         <h3 class="h6 fw-bold text-navy-dark mb-2">Dr. Roshani Y Raut</h3>
@@ -60,7 +64,9 @@ include __DIR__ . '/partials/page-banner.php';
   <div class="col">
     <article class="card h-100 border shadow-sm overflow-hidden">
       <div class="aiml-gallery-card border-0 shadow-none rounded-0" data-lightbox-src="assets/images/2022/books-published/book-intelligent-systems-rehabilitation-engineering.jpg" data-lightbox-caption="Intelligent Systems for Rehabilitation Engineering" tabindex="0" role="button" aria-label="View Intelligent Systems for Rehabilitation Engineering">
-        <img src="assets/images/2022/books-published/book-intelligent-systems-rehabilitation-engineering.jpg" alt="Intelligent Systems for Rehabilitation Engineering" loading="lazy" decoding="async">
+        <div class="ratio ratio-book-cover bg-light">
+          <img src="assets/images/2022/books-published/book-intelligent-systems-rehabilitation-engineering.jpg" alt="Intelligent Systems for Rehabilitation Engineering" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+        </div>
       </div>
       <div class="card-body d-flex flex-column">
         <h3 class="h6 fw-bold text-navy-dark mb-2">Dr. Roshani Y Raut</h3>
@@ -74,7 +80,9 @@ include __DIR__ . '/partials/page-banner.php';
   <div class="col">
     <article class="card h-100 border shadow-sm overflow-hidden">
       <div class="aiml-gallery-card border-0 shadow-none rounded-0" data-lightbox-src="assets/images/undated/books-published/book-deep-learning-iot-igi-global.webp" data-lightbox-caption="The Impact of Deep Learning on IoT and multi-industry applications" tabindex="0" role="button" aria-label="View The Impact of Deep Learning on IoT and multi-industry applications">
-        <img src="assets/images/undated/books-published/book-deep-learning-iot-igi-global.webp" alt="The Impact of Deep Learning on IoT and multi-industry applications" loading="lazy" decoding="async">
+        <div class="ratio ratio-book-cover bg-light">
+          <img src="assets/images/undated/books-published/book-deep-learning-iot-igi-global.webp" alt="The Impact of Deep Learning on IoT and multi-industry applications" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+        </div>
       </div>
       <div class="card-body d-flex flex-column">
         <h3 class="h6 fw-bold text-navy-dark mb-2">Dr. Roshani Y Raut</h3>
@@ -88,7 +96,9 @@ include __DIR__ . '/partials/page-banner.php';
   <div class="col">
     <article class="card h-100 border shadow-sm overflow-hidden">
       <div class="aiml-gallery-card border-0 shadow-none rounded-0" data-lightbox-src="assets/images/undated/books-published/book-computer-architecture-and-organization.jpg" data-lightbox-caption="Computer Architecture and Organization" tabindex="0" role="button" aria-label="View Computer Architecture and Organization">
-        <img src="assets/images/undated/books-published/book-computer-architecture-and-organization.jpg" alt="Computer Architecture and Organization" loading="lazy" decoding="async">
+        <div class="ratio ratio-book-cover bg-light">
+          <img src="assets/images/undated/books-published/book-computer-architecture-and-organization.jpg" alt="Computer Architecture and Organization" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+        </div>
       </div>
       <div class="card-body d-flex flex-column">
         <h3 class="h6 fw-bold text-navy-dark mb-2">Mrs. Anuja R Jadhav, Dr. Roshani Y Raut, Dr. Sonali D Patil</h3>
@@ -102,7 +112,9 @@ include __DIR__ . '/partials/page-banner.php';
   <div class="col">
     <article class="card h-100 border shadow-sm overflow-hidden">
       <div class="aiml-gallery-card border-0 shadow-none rounded-0" data-lightbox-src="assets/images/undated/books-published/book-discrete-mathematics-se.jpg" data-lightbox-caption="Discrete Mathematics SE" tabindex="0" role="button" aria-label="View Discrete Mathematics SE">
-        <img src="assets/images/undated/books-published/book-discrete-mathematics-se.jpg" alt="Discrete Mathematics SE" loading="lazy" decoding="async">
+        <div class="ratio ratio-book-cover bg-light">
+          <img src="assets/images/undated/books-published/book-discrete-mathematics-se.jpg" alt="Discrete Mathematics SE" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+        </div>
       </div>
       <div class="card-body d-flex flex-column">
         <h3 class="h6 fw-bold text-navy-dark mb-2">Dr. R. N. Phursule</h3>

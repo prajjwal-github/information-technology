@@ -34,14 +34,12 @@ include __DIR__ . '/partials/page-banner.php';
           <div class="content-card-body">
             <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
               <div class="col">
-                <article class="card h-100 border shadow-sm overflow-hidden text-center">
-                  <div class="team-avatar-box">
-                    <img alt="CodeChef Core Team" loading="lazy" decoding="async" src="assets/images/undated/codechef-core-team/harsh-gulhane.png">
+                <article class="faculty-card profile-card h-100 text-center">
+                  <div class="profile-photo-wrap">
+                    <img class="profile-photo" alt="Harsh Gulhane" loading="lazy" decoding="async" src="assets/images/undated/codechef-core-team/harsh-gulhane.png">
                   </div>
-                  <div class="card-body">
-                    <h3 class="h6 fw-bold text-navy-dark mb-1">Harsh Gulhane</h3>
-                    <p class="small text-secondary mb-0">(President)</p>
-                  </div>
+                  <h3 class="faculty-card-name">Harsh Gulhane</h3>
+                  <p class="faculty-card-desig mb-0">(President)</p>
                 </article>
               </div>
             </div>

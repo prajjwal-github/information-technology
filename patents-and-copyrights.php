@@ -31,77 +31,107 @@ include __DIR__ . '/partials/page-banner.php';
             <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-granted.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patent-granted.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/patents-and-copyrights/patent-granted.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2025/patents-and-copyrights/patent-displays-13.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/2025/patents-and-copyrights/patent-displays-13.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/2025/patents-and-copyrights/patent-displays-13.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2025/patents-and-copyrights/patent-displays-14.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/2025/patents-and-copyrights/patent-displays-14.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/2025/patents-and-copyrights/patent-displays-14.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-01.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patent-displays-01.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/patents-and-copyrights/patent-displays-01.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-02.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patent-displays-02.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/patents-and-copyrights/patent-displays-02.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-03.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patent-displays-03.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/patents-and-copyrights/patent-displays-03.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-04.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patent-displays-04.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/patents-and-copyrights/patent-displays-04.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-05.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patent-displays-05.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/patents-and-copyrights/patent-displays-05.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-06.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patent-displays-06.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/patents-and-copyrights/patent-displays-06.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-07.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patent-displays-07.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/patents-and-copyrights/patent-displays-07.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-08.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patent-displays-08.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/patents-and-copyrights/patent-displays-08.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-09.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patent-displays-09.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/patents-and-copyrights/patent-displays-09.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-10.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patent-displays-10.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/patents-and-copyrights/patent-displays-10.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-11.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patent-displays-11.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/patents-and-copyrights/patent-displays-11.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patent-displays-12.jpg" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patent-displays-12.jpg" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/patents-and-copyrights/patent-displays-12.jpg" alt="Intellectual Property Rights" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
 </div>
@@ -365,7 +395,9 @@ include __DIR__ . '/partials/page-banner.php';
             <div class="row row-cols-1 g-3">
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/patents-and-copyrights/patents.png" data-lightbox-caption="Intellectual Property Rights" tabindex="0" role="button" aria-label="View Intellectual Property Rights">
-      <img src="assets/images/undated/patents-and-copyrights/patents.png" alt="Intellectual Property Rights" loading="lazy" decoding="async">
+      <div class="p-3 bg-white text-center">
+        <img src="assets/images/undated/patents-and-copyrights/patents.png" alt="Intellectual Property Rights" class="img-fluid rounded mx-auto" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
 </div>

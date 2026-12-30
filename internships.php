@@ -31,15 +31,19 @@ include __DIR__ . '/partials/page-banner.php';
             </h2>
           </div>
           <div class="content-card-body d-flex flex-column gap-4">
-            <div class="row row-cols-1 g-3">
+            <div class="row row-cols-1 row-cols-md-2 g-3">
               <div class="col">
-                <figure class="aiml-gallery-card mb-0" data-lightbox-src="assets/images/undated/internships/atharva-deshmukh-international-internship.webp" data-lightbox-caption="International Internship" tabindex="0" role="button" aria-label="View International Internship 1">
-                  <img alt="International Internship" loading="lazy" decoding="async" src="assets/images/undated/internships/atharva-deshmukh-international-internship.webp">
+                <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/internships/atharva-deshmukh-international-internship.webp" data-lightbox-caption="International Internship" tabindex="0" role="button" aria-label="View International Internship 1">
+                  <div class="ratio ratio-4x3 bg-white">
+                    <img alt="International Internship" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/undated/internships/atharva-deshmukh-international-internship.webp">
+                  </div>
                 </figure>
               </div>
               <div class="col">
-                <figure class="aiml-gallery-card mb-0" data-lightbox-src="assets/images/undated/internships/suyash-nehete-international-internship.webp" data-lightbox-caption="International Internship" tabindex="0" role="button" aria-label="View International Internship 2">
-                  <img alt="International Internship" loading="lazy" decoding="async" src="assets/images/undated/internships/suyash-nehete-international-internship.webp">
+                <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/internships/suyash-nehete-international-internship.webp" data-lightbox-caption="International Internship" tabindex="0" role="button" aria-label="View International Internship 2">
+                  <div class="ratio ratio-4x3 bg-white">
+                    <img alt="International Internship" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/undated/internships/suyash-nehete-international-internship.webp">
+                  </div>
                 </figure>
               </div>
             </div>
@@ -47,23 +51,32 @@ include __DIR__ . '/partials/page-banner.php';
             <div class="row row-cols-1 row-cols-md-3 g-3">
               <div class="col">
                 <div class="metric-card accent-cyan h-100">
-                  <div class="metric-label mb-2">Suyash Nehete</div>
-                  <p class="small text-secondary mb-1">Company: Tenfins Consulting Boulder, Colorado, USA</p>
-                  <p class="small fw-semibold text-navy-dark mb-0">Stipend: 1,10,000</p>
+                  <div class="metric-icon-box"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i></div>
+                  <div>
+                    <div class="metric-label mb-1">Suyash Nehete</div>
+                    <p class="small text-secondary mb-1">Company: Tenfins Consulting Boulder, Colorado, USA</p>
+                    <p class="small fw-semibold text-navy-dark mb-0">Stipend: 1,10,000</p>
+                  </div>
                 </div>
               </div>
               <div class="col">
                 <div class="metric-card accent-gold h-100">
-                  <div class="metric-label mb-2">Rutuja More</div>
-                  <p class="small text-secondary mb-1">Company: Morgan Stanley</p>
-                  <p class="small fw-semibold text-navy-dark mb-0">Stipend: 87,000</p>
+                  <div class="metric-icon-box"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i></div>
+                  <div>
+                    <div class="metric-label mb-1">Rutuja More</div>
+                    <p class="small text-secondary mb-1">Company: Morgan Stanley</p>
+                    <p class="small fw-semibold text-navy-dark mb-0">Stipend: 87,000</p>
+                  </div>
                 </div>
               </div>
               <div class="col">
                 <div class="metric-card accent-sky h-100">
-                  <div class="metric-label mb-2">Rahul Badgujar</div>
-                  <p class="small text-secondary mb-1">Company: Data Insights DWC LLC</p>
-                  <p class="small fw-semibold text-navy-dark mb-0">Stipend: 65,000</p>
+                  <div class="metric-icon-box"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i></div>
+                  <div>
+                    <div class="metric-label mb-1">Rahul Badgujar</div>
+                    <p class="small text-secondary mb-1">Company: Data Insights DWC LLC</p>
+                    <p class="small fw-semibold text-navy-dark mb-0">Stipend: 65,000</p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -149,7 +162,9 @@ include __DIR__ . '/partials/page-banner.php';
               foreach ($internRecruiters as $rec): ?>
               <div class="col">
                 <div class="pccoe-recruiter-logo-card" title="<?= pccoe_e($rec[1]) ?>">
-                  <img alt="<?= pccoe_e($rec[1]) ?>" class="logo-contain-pad" loading="lazy" decoding="async" src="<?= pccoe_e($rec[0]) ?>">
+                  <div class="ratio ratio-16x9 bg-white">
+                    <img alt="<?= pccoe_e($rec[1]) ?>" class="w-100 h-100 object-fit-contain p-1" loading="lazy" decoding="async" src="<?= pccoe_e($rec[0]) ?>">
+                  </div>
                 </div>
               </div>
               <?php endforeach; ?>

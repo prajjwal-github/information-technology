@@ -285,7 +285,7 @@ $extraFooterScripts = <<<'HTML'
                 ${personalWebBtn}
               </div>
               <div class="table-responsive">
-                <table class="faculty-detail-table">
+                <table class="table table-bordered align-middle pccoe-table faculty-detail-table mb-0">
                   <tbody>
                     <tr><th scope="row">Name</th><td><strong>${esc(f.name)}</strong></td></tr>
                     ${f.designation ? `<tr><th scope="row">Designation</th><td><strong>${esc(f.designation)}</strong></td></tr>` : ''}

@@ -73,14 +73,12 @@ include __DIR__ . '/partials/page-banner.php';
                       ];
                       foreach ($itsaTeam as $member): ?>
                       <div class="col">
-                        <article class="card h-100 border shadow-sm overflow-hidden">
-                          <div class="team-avatar-box">
-                            <img alt="ITSA Events" loading="lazy" decoding="async" src="<?= pccoe_e($member[0]) ?>">
+                        <article class="faculty-card profile-card h-100 text-center">
+                          <div class="profile-photo-wrap">
+                            <img class="profile-photo" alt="<?= pccoe_e($member[1]) ?>" loading="lazy" decoding="async" src="<?= pccoe_e($member[0]) ?>">
                           </div>
-                          <div class="card-body">
-                            <h4 class="h6 fw-bold text-navy-dark mb-1"><?= pccoe_e($member[1]) ?></h4>
-                            <p class="small text-secondary mb-0"><?= pccoe_e($member[2]) ?></p>
-                          </div>
+                          <h4 class="faculty-card-name"><?= pccoe_e($member[1]) ?></h4>
+                          <p class="faculty-card-desig mb-0"><?= pccoe_e($member[2]) ?></p>
                         </article>
                       </div>
                       <?php endforeach; ?>
@@ -103,8 +101,10 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="col">
                 <a class="text-decoration-none d-block h-100" href="https://itsa-pccoe.pages.dev/" rel="noopener noreferrer" target="_blank">
                   <article class="card h-100 border shadow-sm overflow-hidden">
-                    <div class="p-3 bg-light d-flex align-items-center justify-content-center flex-grow-1">
-                      <img alt="ITSA Events" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/undated/itsa-event/itsa-induction.png">
+                    <div class="p-3 bg-light">
+                      <div class="ratio ratio-16x9 bg-white">
+                        <img alt="ITSA Website" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/undated/itsa-event/itsa-induction.png">
+                      </div>
                     </div>
                     <div class="card-body bg-white border-top py-2">
                       <h3 class="h6 fw-bold text-navy-dark mb-0">ITSA Website</h3>
@@ -115,8 +115,10 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="col">
                 <a class="text-decoration-none d-block h-100" href="assets/pdf/praxis-report-2025.pdf" rel="noopener noreferrer" target="_blank">
                   <article class="card h-100 border shadow-sm overflow-hidden">
-                    <div class="p-3 bg-light d-flex align-items-center justify-content-center flex-grow-1">
-                      <img alt="ITSA Events" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/2025/itsa-event/paxis-2025-logo.png">
+                    <div class="p-3 bg-light">
+                      <div class="ratio ratio-16x9 bg-white">
+                        <img alt="Paxis 2025" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/2025/itsa-event/paxis-2025-logo.png">
+                      </div>
                     </div>
                     <div class="card-body bg-white border-top py-2">
                       <h3 class="h6 fw-bold text-navy-dark mb-0">Paxis 2025</h3>
@@ -127,8 +129,10 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="col">
                 <a class="text-decoration-none d-block h-100" href="assets/pdf/marathi-bhasha-divas-report.pdf" rel="noopener noreferrer" target="_blank">
                   <article class="card h-100 border shadow-sm overflow-hidden">
-                    <div class="p-3 bg-light d-flex align-items-center justify-content-center flex-grow-1">
-                      <img alt="अक्षरधारा" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/undated/itsa-event/akshardhara-marathi-bhasha-divas.png">
+                    <div class="p-3 bg-light">
+                      <div class="ratio ratio-16x9 bg-white">
+                        <img alt="अक्षरधारा" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/undated/itsa-event/akshardhara-marathi-bhasha-divas.png">
+                      </div>
                     </div>
                     <div class="card-body bg-white border-top py-2">
                       <h3 class="h6 fw-bold text-navy-dark mb-0">अक्षरधारा</h3>
@@ -139,8 +143,10 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="col">
                 <a class="text-decoration-none d-block h-100" href="assets/pdf/itsa-induction-2025.pdf" rel="noopener noreferrer" target="_blank">
                   <article class="card h-100 border shadow-sm overflow-hidden">
-                    <div class="p-3 bg-light d-flex align-items-center justify-content-center flex-grow-1">
-                      <img alt="ITSA Events" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/2025/itsa-event/tech-plus-2025.jpg">
+                    <div class="p-3 bg-light">
+                      <div class="ratio ratio-16x9 bg-white">
+                        <img alt="ITSA Induction" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/2025/itsa-event/tech-plus-2025.jpg">
+                      </div>
                     </div>
                     <div class="card-body bg-white border-top py-2">
                       <h3 class="h6 fw-bold text-navy-dark mb-0">ITSA Induction</h3>
@@ -169,8 +175,8 @@ include __DIR__ . '/partials/page-banner.php';
                 foreach ($itsaGallery as $src): ?>
                 <div class="col">
                   <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="<?= pccoe_e($src) ?>" data-lightbox-caption="ITSA Events" tabindex="0" role="button" aria-label="View ITSA Event photo">
-                    <div class="aiml-gallery-thumb">
-                      <img alt="ITSA Events" loading="lazy" decoding="async" src="<?= pccoe_e($src) ?>">
+                    <div class="ratio ratio-4x3">
+                      <img alt="ITSA Events" class="w-100 h-100 object-fit-cover" loading="lazy" decoding="async" src="<?= pccoe_e($src) ?>">
                       <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                     </div>
                   </figure>

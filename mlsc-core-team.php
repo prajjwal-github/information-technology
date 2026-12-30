@@ -34,14 +34,12 @@ include __DIR__ . '/partials/page-banner.php';
           <div class="content-card-body">
             <div class="row justify-content-center mb-4">
               <div class="col-sm-6 col-md-4">
-                <article class="card h-100 border shadow-sm overflow-hidden text-center">
-                  <div class="team-avatar-box">
-                    <img alt="MLSC Core Team" loading="lazy" decoding="async" src="assets/images/common/mlsc-core-team/faculty-tanuja-patankar.jpg">
+                <article class="faculty-card profile-card h-100 text-center">
+                  <div class="profile-photo-wrap">
+                    <img class="profile-photo" alt="Mrs. Tanuja Patankar" loading="lazy" decoding="async" src="assets/images/common/mlsc-core-team/faculty-tanuja-patankar.jpg">
                   </div>
-                  <div class="card-body">
-                    <h3 class="h6 fw-bold text-navy-dark mb-1">Mrs. Tanuja Patankar</h3>
-                    <p class="small text-secondary mb-0">(SDW Co-ordinator)</p>
-                  </div>
+                  <h3 class="faculty-card-name">Mrs. Tanuja Patankar</h3>
+                  <p class="faculty-card-desig mb-0">(SDW Co-ordinator)</p>
                 </article>
               </div>
             </div>
@@ -68,14 +66,12 @@ include __DIR__ . '/partials/page-banner.php';
               ];
               foreach ($mlscTeam as $member): ?>
               <div class="col">
-                <article class="card h-100 border shadow-sm overflow-hidden">
-                  <div class="team-avatar-box">
-                    <img alt="MLSC Core Team" loading="lazy" decoding="async" src="<?= pccoe_e($member[0]) ?>">
+                <article class="faculty-card profile-card h-100 text-center">
+                  <div class="profile-photo-wrap">
+                    <img class="profile-photo" alt="<?= pccoe_e($member[1]) ?>" loading="lazy" decoding="async" src="<?= pccoe_e($member[0]) ?>">
                   </div>
-                  <div class="card-body">
-                    <h3 class="h6 fw-bold text-navy-dark mb-1"><?= pccoe_e($member[1]) ?></h3>
-                    <p class="small text-secondary mb-0"><?= pccoe_e($member[2]) ?></p>
-                  </div>
+                  <h3 class="faculty-card-name"><?= pccoe_e($member[1]) ?></h3>
+                  <p class="faculty-card-desig mb-0"><?= pccoe_e($member[2]) ?></p>
                 </article>
               </div>
               <?php endforeach; ?>

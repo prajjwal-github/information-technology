@@ -111,6 +111,15 @@
   max-width: 100%;
 }
 
+/* Content-card header flex alignment for right-side badges */
+.content-card > .content-card-header:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
 /* Content-card body helper avoids double padding when content-card already supplies 24px 28px */
 .content-card-body {
   padding: 0;
@@ -162,6 +171,19 @@
 
 .pccoe-poster-stage {
   background: #ffffff;
+}
+
+.glance-media-box,
+.glance-media-box.hod-glance-box {
+  height: 165px;
+  min-height: 165px;
+  padding: 8px;
+}
+
+.glance-media-box .glance-img {
+  width: 100%;
+  height: 145px;
+  object-fit: contain;
 }
 
 /* --------------------------------------------------------------------------

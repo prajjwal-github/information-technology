@@ -181,7 +181,7 @@ include __DIR__ . '/partials/spotlight.php';
               <div class="col">
                 <article class="glance-card h-100">
                   <div class="glance-media-box">
-                    <img src="assets/images/common/logo/it-dept-logo.png" alt="IT DEPARTMENT" class="glance-img contain-mode" loading="lazy" decoding="async">
+                    <img src="assets/images/common/logo/it-dept-logo.png" alt="IT DEPARTMENT" class="glance-img contain-mode" width="225" height="145" loading="lazy" decoding="async">
                     <span class="glance-badge-tag">Department</span>
                   </div>
                   <div class="glance-content">
@@ -195,7 +195,7 @@ include __DIR__ . '/partials/spotlight.php';
               <div class="col">
                 <article class="glance-card h-100">
                   <div class="glance-media-box hod-glance-box">
-                    <img src="assets/images/common/home/hod-desk.jpg" alt="FROM HOD'S DESK" class="glance-img hod-portrait-mode" loading="lazy" decoding="async">
+                    <img src="assets/images/common/home/hod-desk.jpg" alt="FROM HOD'S DESK" class="glance-img hod-portrait-mode" width="225" height="145" loading="lazy" decoding="async">
                     <span class="glance-badge-tag">HOD Desk</span>
                   </div>
                   <div class="glance-content">

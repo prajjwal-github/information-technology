@@ -189,7 +189,7 @@ include __DIR__ . '/partials/page-banner.php';
 
               <div class="col-lg-5">
                 <!-- #26 Contact Channels List -->
-                <div class="pccoe-contact-list">
+                <div class="pccoe-contact-list h-100 justify-content-center">
                   <div class="pccoe-contact-item">
                     <span class="pccoe-contact-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></span>
                     <div>
@@ -208,7 +208,7 @@ include __DIR__ . '/partials/page-banner.php';
                     <span class="pccoe-contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></span>
                     <div>
                       <h4 class="h6 fw-bold text-navy-dark mb-1">Email</h4>
-                      <p class="small mb-0"><a href="mailto:<?= e($contactEmail) ?>" class="fw-semibold text-decoration-none"><?= e($contactEmail) ?></a></p>
+                      <p class="small mb-0"><a href="mailto:<?= e($contactEmail) ?>" class="fw-semibold text-decoration-none text-break"><?= e($contactEmail) ?></a></p>
                     </div>
                   </div>
                 </div>

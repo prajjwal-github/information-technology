@@ -33,8 +33,10 @@ include __DIR__ . '/partials/page-banner.php';
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 text-center">
               <div class="col">
                 <article class="card h-100 border shadow-sm overflow-hidden">
-                  <a class="p-4 bg-light d-flex align-items-center justify-content-center flex-grow-1" href="https://www.ieee.org" rel="noopener noreferrer" target="_blank">
-                    <img alt="IEEE Professional Body Student Chapter" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/common/professional-chapters/ieee-logo.jpg">
+                  <a class="p-3 bg-light d-block" href="https://www.ieee.org" rel="noopener noreferrer" target="_blank">
+                    <div class="ratio ratio-16x9 bg-white">
+                      <img alt="IEEE Professional Body Student Chapter" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/professional-chapters/ieee-logo.jpg">
+                    </div>
                   </a>
                   <div class="card-footer bg-white border-top py-2">
                     <a class="btn btn-primary btn-sm fw-semibold" href="https://www.ieee.org" rel="noopener noreferrer" target="_blank">Click Here</a>
@@ -43,8 +45,10 @@ include __DIR__ . '/partials/page-banner.php';
               </div>
               <div class="col">
                 <article class="card h-100 border shadow-sm overflow-hidden">
-                  <a class="p-4 bg-light d-flex align-items-center justify-content-center flex-grow-1" href="https://gdgcpccoe.vercel.app/" rel="noopener noreferrer" target="_blank">
-                    <img alt="GDGC Professional Body Student Chapter" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/common/professional-chapters/gdgc-logo.jpg">
+                  <a class="p-3 bg-light d-block" href="https://gdgcpccoe.vercel.app/" rel="noopener noreferrer" target="_blank">
+                    <div class="ratio ratio-16x9 bg-white">
+                      <img alt="GDGC Professional Body Student Chapter" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/professional-chapters/gdgc-logo.jpg">
+                    </div>
                   </a>
                   <div class="card-footer bg-white border-top py-2">
                     <a class="btn btn-primary btn-sm fw-semibold" href="https://gdgcpccoe.vercel.app/" rel="noopener noreferrer" target="_blank">Click Here</a>
@@ -53,8 +57,10 @@ include __DIR__ . '/partials/page-banner.php';
               </div>
               <div class="col">
                 <article class="card h-100 border shadow-sm overflow-hidden">
-                  <a class="p-4 bg-light d-flex align-items-center justify-content-center flex-grow-1" href="https://mlscpccoe.pages.dev/" rel="noopener noreferrer" target="_blank">
-                    <img alt="MLSC Professional Body Student Chapter" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/common/professional-chapters/mlsc-logo.jpg">
+                  <a class="p-3 bg-light d-block" href="https://mlscpccoe.pages.dev/" rel="noopener noreferrer" target="_blank">
+                    <div class="ratio ratio-16x9 bg-white">
+                      <img alt="MLSC Professional Body Student Chapter" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/professional-chapters/mlsc-logo.jpg">
+                    </div>
                   </a>
                   <div class="card-footer bg-white border-top py-2">
                     <a class="btn btn-primary btn-sm fw-semibold" href="https://mlscpccoe.pages.dev/" rel="noopener noreferrer" target="_blank">Click Here</a>

@@ -31,27 +31,37 @@ include __DIR__ . '/partials/page-banner.php';
             <div class="row row-cols-1 row-cols-md-2 g-3">
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2025/publication/g-scholar-2025.webp" data-lightbox-caption="Publication" tabindex="0" role="button" aria-label="View Publication">
-      <img src="assets/images/2025/publication/g-scholar-2025.webp" alt="Publication" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/2025/publication/g-scholar-2025.webp" alt="Publication" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2025/publication/wos-2025.webp" data-lightbox-caption="Publication" tabindex="0" role="button" aria-label="View Publication">
-      <img src="assets/images/2025/publication/wos-2025.webp" alt="Publication" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/2025/publication/wos-2025.webp" alt="Publication" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2025/publication/no-of-publication-per-year-2025.webp" data-lightbox-caption="Publication" tabindex="0" role="button" aria-label="View Publication">
-      <img src="assets/images/2025/publication/no-of-publication-per-year-2025.webp" alt="Publication" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/2025/publication/no-of-publication-per-year-2025.webp" alt="Publication" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2025/publication/scopus-2025.webp" data-lightbox-caption="Publication" tabindex="0" role="button" aria-label="View Publication">
-      <img src="assets/images/2025/publication/scopus-2025.webp" alt="Publication" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/2025/publication/scopus-2025.webp" alt="Publication" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2025/publication/index-2025.webp" data-lightbox-caption="Publication" tabindex="0" role="button" aria-label="View Publication">
-      <img src="assets/images/2025/publication/index-2025.webp" alt="Publication" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/2025/publication/index-2025.webp" alt="Publication" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
 </div>
@@ -78,32 +88,44 @@ include __DIR__ . '/partials/page-banner.php';
             <div class="row row-cols-1 row-cols-md-2 g-3">
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/publication/reseach-publication.jpg" data-lightbox-caption="Publication" tabindex="0" role="button" aria-label="View Publication">
-      <img src="assets/images/undated/publication/reseach-publication.jpg" alt="Publication" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/publication/reseach-publication.jpg" alt="Publication" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/publication/total-number-of-patents.jpg" data-lightbox-caption="Publication" tabindex="0" role="button" aria-label="View Publication">
-      <img src="assets/images/undated/publication/total-number-of-patents.jpg" alt="Publication" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/publication/total-number-of-patents.jpg" alt="Publication" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/publication/total-publication.jpg" data-lightbox-caption="Publication" tabindex="0" role="button" aria-label="View Publication">
-      <img src="assets/images/undated/publication/total-publication.jpg" alt="Publication" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/publication/total-publication.jpg" alt="Publication" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/publication/summary-of-journal-paper-publication.jpg" data-lightbox-caption="Publication" tabindex="0" role="button" aria-label="View Publication">
-      <img src="assets/images/undated/publication/summary-of-journal-paper-publication.jpg" alt="Publication" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/publication/summary-of-journal-paper-publication.jpg" alt="Publication" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/publication/quality-publication.jpg" data-lightbox-caption="Publication" tabindex="0" role="button" aria-label="View Publication">
-      <img src="assets/images/undated/publication/quality-publication.jpg" alt="Publication" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/publication/quality-publication.jpg" alt="Publication" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/publication/conference-paper-publication.webp" data-lightbox-caption="Publication" tabindex="0" role="button" aria-label="View Publication">
-      <img src="assets/images/undated/publication/conference-paper-publication.webp" alt="Publication" loading="lazy" decoding="async">
+      <div class="ratio ratio-4x3 bg-white">
+        <img src="assets/images/undated/publication/conference-paper-publication.webp" alt="Publication" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
 </div>
@@ -295,7 +317,9 @@ include __DIR__ . '/partials/page-banner.php';
             <div class="row row-cols-1 g-3">
   <div class="col">
     <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/undated/publication/publication.png" data-lightbox-caption="Publication" tabindex="0" role="button" aria-label="View Publication">
-      <img src="assets/images/undated/publication/publication.png" alt="Publication" loading="lazy" decoding="async">
+      <div class="p-3 bg-white text-center">
+        <img src="assets/images/undated/publication/publication.png" alt="Publication" class="img-fluid rounded mx-auto" loading="lazy" decoding="async">
+      </div>
     </figure>
   </div>
 </div>

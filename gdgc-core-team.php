@@ -34,14 +34,12 @@ include __DIR__ . '/partials/page-banner.php';
           <div class="content-card-body">
             <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
               <div class="col">
-                <article class="card h-100 border shadow-sm overflow-hidden text-center">
-                  <div class="team-avatar-box">
-                    <img alt="GDGC Core Team" loading="lazy" decoding="async" src="assets/images/undated/gdgc-core-team/kartik-totlani.png">
+                <article class="faculty-card profile-card h-100 text-center">
+                  <div class="profile-photo-wrap">
+                    <img class="profile-photo" alt="Kartik Totlani" loading="lazy" decoding="async" src="assets/images/undated/gdgc-core-team/kartik-totlani.png">
                   </div>
-                  <div class="card-body">
-                    <h3 class="h6 fw-bold text-navy-dark mb-1">Kartik Totlani</h3>
-                    <p class="small text-secondary mb-0">(GDGC Lead)</p>
-                  </div>
+                  <h3 class="faculty-card-name">Kartik Totlani</h3>
+                  <p class="faculty-card-desig mb-0">(GDGC Lead)</p>
                 </article>
               </div>
             </div>

@@ -34,8 +34,10 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="col">
                 <a class="text-decoration-none d-block h-100" href="itsa-event.php">
                   <article class="card h-100 border shadow-sm overflow-hidden">
-                    <div class="p-4 bg-light d-flex align-items-center justify-content-center flex-grow-1">
-                      <img alt="ITSA Logo" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/common/itsa/itsa-logo.png">
+                    <div class="p-3 bg-light">
+                      <div class="ratio ratio-16x9 bg-white">
+                        <img alt="ITSA Logo" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/itsa/itsa-logo.png">
+                      </div>
                     </div>
                     <div class="card-body bg-white border-top py-3">
                       <h3 class="h6 fw-bold text-navy-dark mb-0">ITSA Events</h3>
@@ -46,8 +48,10 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="col">
                 <a class="text-decoration-none d-block h-100" href="ieee-core-team.php">
                   <article class="card h-100 border shadow-sm overflow-hidden">
-                    <div class="p-4 bg-light d-flex align-items-center justify-content-center flex-grow-1">
-                      <img alt="IEEE Logo" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/common/itsa/ieee-logo.jpg">
+                    <div class="p-3 bg-light">
+                      <div class="ratio ratio-16x9 bg-white">
+                        <img alt="IEEE Logo" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/itsa/ieee-logo.jpg">
+                      </div>
                     </div>
                     <div class="card-body bg-white border-top py-3">
                       <h3 class="h6 fw-bold text-navy-dark mb-0">IEEE Core Team</h3>
@@ -58,8 +62,10 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="col">
                 <a class="text-decoration-none d-block h-100" href="codechef-core-team.php">
                   <article class="card h-100 border shadow-sm overflow-hidden">
-                    <div class="p-4 bg-light d-flex align-items-center justify-content-center flex-grow-1">
-                      <img alt="CodeChef Logo" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/common/itsa/codechef.png">
+                    <div class="p-3 bg-light">
+                      <div class="ratio ratio-16x9 bg-white">
+                        <img alt="CodeChef Logo" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/itsa/codechef.png">
+                      </div>
                     </div>
                     <div class="card-body bg-white border-top py-3">
                       <h3 class="h6 fw-bold text-navy-dark mb-0">CodeChef Core Team</h3>
@@ -70,8 +76,10 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="col">
                 <a class="text-decoration-none d-block h-100" href="gdgc-core-team.php">
                   <article class="card h-100 border shadow-sm overflow-hidden">
-                    <div class="p-4 bg-light d-flex align-items-center justify-content-center flex-grow-1">
-                      <img alt="GDGC Logo" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/common/itsa/gdgc-logo.jpg">
+                    <div class="p-3 bg-light">
+                      <div class="ratio ratio-16x9 bg-white">
+                        <img alt="GDGC Logo" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/itsa/gdgc-logo.jpg">
+                      </div>
                     </div>
                     <div class="card-body bg-white border-top py-3">
                       <h3 class="h6 fw-bold text-navy-dark mb-0">GDGC Core Team</h3>
@@ -82,8 +90,10 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="col">
                 <a class="text-decoration-none d-block h-100" href="mlsc-core-team.php">
                   <article class="card h-100 border shadow-sm overflow-hidden">
-                    <div class="p-4 bg-light d-flex align-items-center justify-content-center flex-grow-1">
-                      <img alt="MLSC Logo" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/common/itsa/mlsc-logo.jpg">
+                    <div class="p-3 bg-light">
+                      <div class="ratio ratio-16x9 bg-white">
+                        <img alt="MLSC Logo" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/itsa/mlsc-logo.jpg">
+                      </div>
                     </div>
                     <div class="card-body bg-white border-top py-3">
                       <h3 class="h6 fw-bold text-navy-dark mb-0">MLSC Core Team</h3>

@@ -79,7 +79,9 @@ include __DIR__ . '/partials/page-banner.php';
               foreach ($recruiters as $rec): ?>
               <div class="col">
                 <div class="pccoe-recruiter-logo-card" title="<?= pccoe_e($rec[1]) ?>">
-                  <img alt="<?= pccoe_e($rec[1]) ?>" class="logo-contain-pad" loading="lazy" decoding="async" src="<?= pccoe_e($rec[0]) ?>">
+                  <div class="ratio ratio-16x9 bg-white">
+                    <img alt="<?= pccoe_e($rec[1]) ?>" class="w-100 h-100 object-fit-contain p-1" loading="lazy" decoding="async" src="<?= pccoe_e($rec[0]) ?>">
+                  </div>
                 </div>
               </div>
               <?php endforeach; ?>
@@ -97,21 +99,29 @@ include __DIR__ . '/partials/page-banner.php';
             <div class="row row-cols-1 row-cols-md-3 g-3">
               <div class="col">
                 <div class="metric-card accent-cyan h-100">
-                  <div class="metric-label mb-2">Great Placements</div>
-                  <p class="small text-secondary mb-1">Highest Package: 36 LPA</p>
-                  <p class="small text-secondary mb-0">Average package: 7.5 LPA</p>
+                  <div class="metric-icon-box"><i class="fa-solid fa-trophy" aria-hidden="true"></i></div>
+                  <div>
+                    <div class="metric-label mb-1">Great Placements</div>
+                    <p class="small text-secondary mb-0">Highest Package: 36 LPA<br>Average package: 7.5 LPA</p>
+                  </div>
                 </div>
               </div>
               <div class="col">
                 <div class="metric-card accent-gold h-100">
-                  <div class="metric-label mb-2">Companies</div>
-                  <div class="metric-number">45+</div>
+                  <div class="metric-icon-box"><i class="fa-solid fa-building" aria-hidden="true"></i></div>
+                  <div>
+                    <div class="metric-label mb-1">Companies</div>
+                    <div class="metric-number">45+</div>
+                  </div>
                 </div>
               </div>
               <div class="col">
                 <div class="metric-card accent-sky h-100">
-                  <div class="metric-label mb-2">Offers for One Student</div>
-                  <p class="small text-secondary mb-0">1 to 5 Comapnies</p>
+                  <div class="metric-icon-box"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></div>
+                  <div>
+                    <div class="metric-label mb-1">Offers for One Student</div>
+                    <p class="small text-secondary mb-0">1 to 5 Comapnies</p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -129,7 +139,9 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="row g-0 align-items-center">
                 <div class="col-md-4">
                   <figure class="aiml-gallery-card border-0 shadow-none rounded-0 h-100 mb-0" data-lightbox-src="assets/images/undated/placements/suraj-jha-vedang-dadpe.jpg" data-lightbox-caption="Vedang Dadpe and Suraj Jha - Uber 53 LPA" tabindex="0" role="button" aria-label="View Vedang Dadpe and Suraj Jha offer">
-                    <img alt="Vedang Dadpe and Suraj Jha - Uber 53 LPA" loading="lazy" decoding="async" src="assets/images/undated/placements/suraj-jha-vedang-dadpe.jpg">
+                    <div class="ratio ratio-4x3">
+                      <img alt="Vedang Dadpe and Suraj Jha - Uber 53 LPA" class="w-100 h-100 object-fit-cover" loading="lazy" decoding="async" src="assets/images/undated/placements/suraj-jha-vedang-dadpe.jpg">
+                    </div>
                   </figure>
                 </div>
                 <div class="col-md-4">
@@ -159,7 +171,9 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="row g-0 align-items-center">
                 <div class="col-md-4">
                   <figure class="aiml-gallery-card border-0 shadow-none rounded-0 h-100 mb-0" data-lightbox-src="assets/images/2021/placements/student-rahul-badgujar.jpg" data-lightbox-caption="Rahul Badgujar - Data Insights DWC LLC 36 LPA" tabindex="0" role="button" aria-label="View Rahul Badgujar offer">
-                    <img alt="Rahul Badgujar - Data Insights DWC LLC 36 LPA" loading="lazy" decoding="async" src="assets/images/2021/placements/student-rahul-badgujar.jpg">
+                    <div class="ratio ratio-4x3">
+                      <img alt="Rahul Badgujar - Data Insights DWC LLC 36 LPA" class="w-100 h-100 object-fit-cover" loading="lazy" decoding="async" src="assets/images/2021/placements/student-rahul-badgujar.jpg">
+                    </div>
                   </figure>
                 </div>
                 <div class="col-md-8">
@@ -185,7 +199,13 @@ include __DIR__ . '/partials/page-banner.php';
           </div>
           <div class="content-card-body">
             <figure class="aiml-gallery-card mb-0" data-lightbox-src="assets/images/2024-25/placements/it-placement-graph-2024-25.jpg" data-lightbox-caption="Placements - Academic Year 2024-25" tabindex="0" role="button" aria-label="View Placement Graph 2024-25">
-              <img alt="Placements - Academic Year 2024-25" loading="lazy" decoding="async" src="assets/images/2024-25/placements/it-placement-graph-2024-25.jpg">
+              <div class="p-3 bg-white text-center">
+                <img alt="Placements - Academic Year 2024-25" class="img-fluid rounded mx-auto" loading="lazy" decoding="async" src="assets/images/2024-25/placements/it-placement-graph-2024-25.jpg">
+              </div>
+              <div class="aiml-gallery-caption d-flex justify-content-between align-items-center">
+                <span>Placements - Academic Year 2024-25</span>
+                <span class="small text-primary"><i class="fa-solid fa-magnifying-glass-plus me-1" aria-hidden="true"></i> Click to enlarge</span>
+              </div>
             </figure>
           </div>
         </section>
@@ -233,7 +253,13 @@ include __DIR__ . '/partials/page-banner.php';
           </div>
           <div class="content-card-body">
             <figure class="aiml-gallery-card mb-0" data-lightbox-src="assets/images/2021-22/placements/mtech-placed.jpg" data-lightbox-caption="Placements - MTech Academic Year 2021-22" tabindex="0" role="button" aria-label="View MTech Placements">
-              <img alt="Placements - MTech Academic Year 2021-22" loading="lazy" decoding="async" src="assets/images/2021-22/placements/mtech-placed.jpg">
+              <div class="p-3 bg-white text-center">
+                <img alt="Placements - MTech Academic Year 2021-22" class="img-fluid rounded mx-auto" loading="lazy" decoding="async" src="assets/images/2021-22/placements/mtech-placed.jpg">
+              </div>
+              <div class="aiml-gallery-caption d-flex justify-content-between align-items-center">
+                <span>Placements - MTech Academic Year 2021-22</span>
+                <span class="small text-primary"><i class="fa-solid fa-magnifying-glass-plus me-1" aria-hidden="true"></i> Click to enlarge</span>
+              </div>
             </figure>
           </div>
         </section>

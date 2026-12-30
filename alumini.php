@@ -55,8 +55,8 @@ include __DIR__ . '/partials/page-banner.php';
               <?php for ($i = 1; $i <= 3; $i++): $src = "assets/images/undated/alumini/distinguished-alumni-felicitation-0{$i}.jpg"; ?>
               <div class="col">
                 <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="<?= pccoe_e($src) ?>" data-lightbox-caption="Distinguished Alumni Felicitation" tabindex="0" role="button" aria-label="View Distinguished Alumni Felicitation <?= $i ?>">
-                  <div class="aiml-gallery-thumb">
-                    <img alt="Distinguished Alumni Felicitation" loading="lazy" decoding="async" src="<?= pccoe_e($src) ?>">
+                  <div class="ratio ratio-4x3">
+                    <img alt="Distinguished Alumni Felicitation" class="w-100 h-100 object-fit-cover" loading="lazy" decoding="async" src="<?= pccoe_e($src) ?>">
                     <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                   </div>
                 </figure>
@@ -113,14 +113,12 @@ include __DIR__ . '/partials/page-banner.php';
               ];
               foreach ($alumniList as $alum): ?>
               <div class="col">
-                <article class="card h-100 border shadow-sm overflow-hidden">
-                  <div class="team-avatar-box">
-                    <img alt="<?= pccoe_e($alum[1]) ?>" loading="lazy" decoding="async" src="<?= pccoe_e($alum[0]) ?>">
+                <article class="faculty-card profile-card h-100 text-center">
+                  <div class="profile-photo-wrap">
+                    <img class="profile-photo" alt="<?= pccoe_e($alum[1]) ?>" loading="lazy" decoding="async" src="<?= pccoe_e($alum[0]) ?>">
                   </div>
-                  <div class="card-body">
-                    <h3 class="h6 fw-bold text-navy-dark mb-1"><?= pccoe_e($alum[1]) ?></h3>
-                    <p class="small text-secondary mb-0"><?= pccoe_e($alum[2]) ?></p>
-                  </div>
+                  <h3 class="faculty-card-name"><?= pccoe_e($alum[1]) ?></h3>
+                  <p class="faculty-card-desig mb-0"><?= pccoe_e($alum[2]) ?></p>
                 </article>
               </div>
               <?php endforeach; ?>

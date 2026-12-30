@@ -34,7 +34,9 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="col">
                 <article class="card h-100 border shadow-sm overflow-hidden text-center">
                   <div class="p-3 bg-light">
-                    <img alt="Blockchain Center of Excellence (BCOE)" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/common/center-of-excellence/blockchain.png">
+                    <div class="ratio ratio-16x9 bg-white">
+                      <img alt="Blockchain Center of Excellence (BCOE)" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/center-of-excellence/blockchain.png">
+                    </div>
                   </div>
                   <div class="card-body d-flex align-items-center justify-content-center">
                     <h3 class="h6 fw-bold text-navy-dark mb-0">Blockchain Center of Excellence (BCOE)</h3>
@@ -45,7 +47,9 @@ include __DIR__ . '/partials/page-banner.php';
                 <a class="text-decoration-none d-block h-100" href="dcoe.php">
                   <article class="card h-100 border shadow-sm overflow-hidden text-center">
                     <div class="p-3 bg-light">
-                      <img alt="DevOps Center of Excellence (DCOE)" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/common/center-of-excellence/devops.png">
+                      <div class="ratio ratio-16x9 bg-white">
+                        <img alt="DevOps Center of Excellence (DCOE)" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/center-of-excellence/devops.png">
+                      </div>
                     </div>
                     <div class="card-body d-flex align-items-center justify-content-center">
                       <h3 class="h6 fw-bold text-navy-dark mb-0">DevOps Center of Excellence (DCOE)</h3>
@@ -57,7 +61,9 @@ include __DIR__ . '/partials/page-banner.php';
                 <a class="text-decoration-none d-block h-100" href="iot.php">
                   <article class="card h-100 border shadow-sm overflow-hidden text-center">
                     <div class="p-3 bg-light">
-                      <img alt="Internet Of Things Lab" class="img-fluid logo-contain-pad" loading="lazy" decoding="async" src="assets/images/common/center-of-excellence/iot.png">
+                      <div class="ratio ratio-16x9 bg-white">
+                        <img alt="Internet Of Things Lab" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/center-of-excellence/iot.png">
+                      </div>
                     </div>
                     <div class="card-body d-flex align-items-center justify-content-center">
                       <h3 class="h6 fw-bold text-navy-dark mb-0">Internet Of Things Lab</h3>

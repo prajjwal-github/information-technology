@@ -36,7 +36,9 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="row g-0 align-items-center">
                 <div class="col-md-4">
                   <figure class="aiml-gallery-card border-0 shadow-none rounded-0 h-100 mb-0" data-lightbox-src="assets/images/2026/stud-achievements/pitch-competition-2026.jpg" data-lightbox-caption="Pitch Competition 2026" tabindex="0" role="button" aria-label="View Pitch Competition 2026">
-                    <img alt="Pitch Competition 2026" loading="lazy" decoding="async" src="assets/images/2026/stud-achievements/pitch-competition-2026.jpg">
+                    <div class="ratio ratio-4x3">
+                      <img alt="Pitch Competition 2026" class="w-100 h-100 object-fit-cover" loading="lazy" decoding="async" src="assets/images/2026/stud-achievements/pitch-competition-2026.jpg">
+                    </div>
                   </figure>
                 </div>
                 <div class="col-md-8">
@@ -165,7 +167,9 @@ include __DIR__ . '/partials/page-banner.php';
               <div class="row g-0 align-items-center">
                 <div class="col-md-4">
                   <figure class="aiml-gallery-card border-0 shadow-none rounded-0 h-100 mb-0" data-lightbox-src="assets/images/2022/stud-achievements/nupur-kulkarni-ppc-award.jpg" data-lightbox-caption="Nupur Kulkarni (BEIT)" tabindex="0" role="button" aria-label="View Nupur Kulkarni award photo">
-                    <img alt="Student Achievement" loading="lazy" decoding="async" src="assets/images/2022/stud-achievements/nupur-kulkarni-ppc-award.jpg">
+                    <div class="ratio ratio-4x3">
+                      <img alt="Student Achievement" class="w-100 h-100 object-fit-cover" loading="lazy" decoding="async" src="assets/images/2022/stud-achievements/nupur-kulkarni-ppc-award.jpg">
+                    </div>
                   </figure>
                 </div>
                 <div class="col-md-8">

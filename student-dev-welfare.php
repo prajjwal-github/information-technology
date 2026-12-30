@@ -42,71 +42,59 @@ include __DIR__ . '/partials/page-banner.php';
                   <div class="accordion-body">
                     <div class="row justify-content-center mb-4">
                       <div class="col-sm-6 col-md-4">
-                        <article class="card h-100 border shadow-sm overflow-hidden text-center">
-                          <div class="team-avatar-box">
-                            <img alt="Mrs. Tanuja Patankar" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/faculty-tanuja-patankar.webp">
+                        <article class="faculty-card profile-card h-100 text-center">
+                          <div class="profile-photo-wrap">
+                            <img class="profile-photo" alt="Mrs. Tanuja Patankar" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/faculty-tanuja-patankar.webp">
                           </div>
-                          <div class="card-body">
-                            <h4 class="h6 fw-bold text-navy-dark mb-1">Mrs. Tanuja Patankar</h4>
-                            <p class="small text-secondary mb-0">SDW Co-ordinator</p>
-                          </div>
+                          <h4 class="faculty-card-name">Mrs. Tanuja Patankar</h4>
+                          <p class="faculty-card-desig mb-0">SDW Co-ordinator</p>
                         </article>
                       </div>
                     </div>
                     <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3 justify-content-center">
                       <div class="col">
-                        <article class="card h-100 border shadow-sm overflow-hidden text-center">
-                          <div class="team-avatar-box">
-                            <img alt="Mrs. Shradha Tawade" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/faculty-shradha-tawade.webp">
+                        <article class="faculty-card profile-card h-100 text-center">
+                          <div class="profile-photo-wrap">
+                            <img class="profile-photo" alt="Mrs. Shradha Tawade" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/faculty-shradha-tawade.webp">
                           </div>
-                          <div class="card-body">
-                            <h4 class="h6 fw-bold text-navy-dark mb-1">Mrs. Shradha Tawade</h4>
-                            <p class="small text-secondary mb-0">ITSA Coordinator</p>
-                          </div>
+                          <h4 class="faculty-card-name">Mrs. Shradha Tawade</h4>
+                          <p class="faculty-card-desig mb-0">ITSA Coordinator</p>
                         </article>
                       </div>
                       <div class="col">
-                        <article class="card h-100 border shadow-sm overflow-hidden text-center">
-                          <div class="team-avatar-box">
-                            <img alt="Mrs. Radha Deoghare" loading="lazy" decoding="async" src="assets/images/common/faculty-profile/faculty-radha-deoghare.webp">
+                        <article class="faculty-card profile-card h-100 text-center">
+                          <div class="profile-photo-wrap">
+                            <img class="profile-photo" alt="Mrs. Radha Deoghare" loading="lazy" decoding="async" src="assets/images/common/faculty-profile/faculty-radha-deoghare.webp">
                           </div>
-                          <div class="card-body">
-                            <h4 class="h6 fw-bold text-navy-dark mb-1">Mrs. Radha Deoghare</h4>
-                            <p class="small text-secondary mb-0">Higher Study Cell</p>
-                          </div>
+                          <h4 class="faculty-card-name">Mrs. Radha Deoghare</h4>
+                          <p class="faculty-card-desig mb-0">Higher Study Cell</p>
                         </article>
                       </div>
                       <div class="col">
-                        <article class="card h-100 border shadow-sm overflow-hidden text-center">
-                          <div class="team-avatar-box">
-                            <img alt="Mrs. Shweta Devdas" loading="lazy" decoding="async" src="assets/images/common/faculty-profile/faculty-shweta-devdas.jpg">
+                        <article class="faculty-card profile-card h-100 text-center">
+                          <div class="profile-photo-wrap">
+                            <img class="profile-photo" alt="Mrs. Shweta Devdas" loading="lazy" decoding="async" src="assets/images/common/faculty-profile/faculty-shweta-devdas.jpg">
                           </div>
-                          <div class="card-body">
-                            <h4 class="h6 fw-bold text-navy-dark mb-1">Mrs. Shweta Devdas</h4>
-                            <p class="small text-secondary mb-0">Art Circle Cell</p>
-                          </div>
+                          <h4 class="faculty-card-name">Mrs. Shweta Devdas</h4>
+                          <p class="faculty-card-desig mb-0">Art Circle Cell</p>
                         </article>
                       </div>
                       <div class="col">
-                        <article class="card h-100 border shadow-sm overflow-hidden text-center">
-                          <div class="team-avatar-box">
-                            <img alt="Mr. Rohit Tate" loading="lazy" decoding="async" src="assets/images/common/faculty-profile/faculty-rohit-tate.jpg">
+                        <article class="faculty-card profile-card h-100 text-center">
+                          <div class="profile-photo-wrap">
+                            <img class="profile-photo" alt="Mr. Rohit Tate" loading="lazy" decoding="async" src="assets/images/common/faculty-profile/faculty-rohit-tate.jpg">
                           </div>
-                          <div class="card-body">
-                            <h4 class="h6 fw-bold text-navy-dark mb-1">Mr. Rohit Tate</h4>
-                            <p class="small text-secondary mb-0">NSS/ISR/</p>
-                          </div>
+                          <h4 class="faculty-card-name">Mr. Rohit Tate</h4>
+                          <p class="faculty-card-desig mb-0">NSS/ISR/</p>
                         </article>
                       </div>
                       <div class="col">
-                        <article class="card h-100 border shadow-sm overflow-hidden text-center">
-                          <div class="team-avatar-box">
-                            <img alt="Mr. Deepak Wankhedekar" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/staff-deepak-wankhedekar.jpg">
+                        <article class="faculty-card profile-card h-100 text-center">
+                          <div class="profile-photo-wrap">
+                            <img class="profile-photo" alt="Mr. Deepak Wankhedekar" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/staff-deepak-wankhedekar.jpg">
                           </div>
-                          <div class="card-body">
-                            <h4 class="h6 fw-bold text-navy-dark mb-1">Mr. Deepak Wankhedekar</h4>
-                            <p class="small text-secondary mb-0">Sports</p>
-                          </div>
+                          <h4 class="faculty-card-name">Mr. Deepak Wankhedekar</h4>
+                          <p class="faculty-card-desig mb-0">Sports</p>
                         </article>
                       </div>
                     </div>
@@ -150,55 +138,65 @@ include __DIR__ . '/partials/page-banner.php';
             <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3 text-center">
               <div class="col">
                 <article class="card h-100 border shadow-sm overflow-hidden">
-                  <a class="p-3 bg-light d-flex flex-column align-items-center justify-content-center flex-grow-1 text-decoration-none text-navy-dark" href="itsa-event.php">
-                    <img alt="ITSA Logo" class="img-fluid logo-contain-pad mb-2" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/itsa-logo.png">
-                    <span class="small fw-semibold">ITSA</span>
+                  <a class="p-3 bg-light d-block text-decoration-none text-navy-dark" href="itsa-event.php">
+                    <div class="ratio ratio-16x9 bg-white mb-2">
+                      <img alt="ITSA Logo" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/itsa-logo.png">
+                    </div>
+                    <span class="small fw-semibold d-block">ITSA</span>
                   </a>
-                  <div class="card-footer bg-white border-top py-2">
+                  <div class="card-footer bg-white border-top py-2 mt-auto">
                     <a class="btn btn-primary btn-sm fw-semibold" href="itsa-event.php">Click Here</a>
                   </div>
                 </article>
               </div>
               <div class="col">
                 <article class="card h-100 border shadow-sm overflow-hidden">
-                  <a class="p-3 bg-light d-flex flex-column align-items-center justify-content-center flex-grow-1 text-decoration-none text-navy-dark" href="itsa-event.php">
-                    <img alt="NSS Logo" class="img-fluid logo-contain-pad mb-2" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/nss-logo.png">
-                    <span class="small fw-semibold">NSS / ISR CELL</span>
+                  <a class="p-3 bg-light d-block text-decoration-none text-navy-dark" href="itsa-event.php">
+                    <div class="ratio ratio-16x9 bg-white mb-2">
+                      <img alt="NSS Logo" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/nss-logo.png">
+                    </div>
+                    <span class="small fw-semibold d-block">NSS / ISR CELL</span>
                   </a>
-                  <div class="card-footer bg-white border-top py-2">
+                  <div class="card-footer bg-white border-top py-2 mt-auto">
                     <a class="btn btn-primary btn-sm fw-semibold" href="itsa-event.php">Click Here</a>
                   </div>
                 </article>
               </div>
               <div class="col">
                 <article class="card h-100 border shadow-sm overflow-hidden">
-                  <a class="p-3 bg-light d-flex flex-column align-items-center justify-content-center flex-grow-1 text-decoration-none text-navy-dark" href="itsa-event.php">
-                    <img alt="Art Circle Logo" class="img-fluid logo-contain-pad mb-2" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/art-circle-logo.jpg">
-                    <span class="small fw-semibold">Art Circle Cell</span>
+                  <a class="p-3 bg-light d-block text-decoration-none text-navy-dark" href="itsa-event.php">
+                    <div class="ratio ratio-16x9 bg-white mb-2">
+                      <img alt="Art Circle Logo" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/art-circle-logo.jpg">
+                    </div>
+                    <span class="small fw-semibold d-block">Art Circle Cell</span>
                   </a>
-                  <div class="card-footer bg-white border-top py-2">
+                  <div class="card-footer bg-white border-top py-2 mt-auto">
                     <a class="btn btn-primary btn-sm fw-semibold" href="itsa-event.php">Click Here</a>
                   </div>
                 </article>
               </div>
               <div class="col">
                 <article class="card h-100 border shadow-sm overflow-hidden">
-                  <a class="p-3 bg-light d-flex flex-column align-items-center justify-content-center flex-grow-1 text-decoration-none text-navy-dark" href="higher-study-cell-events.php">
-                    <img alt="Higher Study Cell Logo" class="img-fluid logo-contain-pad mb-2" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/higher-study-cell-logo.jpg">
-                    <span class="small fw-semibold">Higher Study Cell</span>
+                  <a class="p-3 bg-light d-block text-decoration-none text-navy-dark" href="higher-study-cell-events.php">
+                    <div class="ratio ratio-16x9 bg-white mb-2">
+                      <img alt="Higher Study Cell Logo" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/higher-study-cell-logo.jpg">
+                    </div>
+                    <span class="small fw-semibold d-block">Higher Study Cell</span>
                   </a>
-                  <div class="card-footer bg-white border-top py-2">
+                  <div class="card-footer bg-white border-top py-2 mt-auto">
                     <a class="btn btn-primary btn-sm fw-semibold" href="higher-study-cell-events.php">Click Here</a>
                   </div>
                 </article>
               </div>
               <div class="col">
                 <article class="card h-100 border shadow-sm overflow-hidden">
-                  <a class="p-3 bg-light d-flex flex-column align-items-center justify-content-center flex-grow-1 text-decoration-none text-navy-dark" href="itsa-event.php">
-                    <img alt="Sports Cell Logo" class="img-fluid logo-contain-pad mb-2" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/sports-logo.jpg">
-                    <span class="small fw-semibold">Sports Cell</span>
+                  <a class="p-3 bg-light d-block text-decoration-none text-navy-dark" href="itsa-event.php">
+                    <div class="ratio ratio-16x9 bg-white mb-2">
+                      <img alt="Sports Cell Logo" class="w-100 h-100 object-fit-contain p-2" loading="lazy" decoding="async" src="assets/images/common/student-dev-welfare/sports-logo.jpg">
+                    </div>
+                    <span class="small fw-semibold d-block">Sports Cell</span>
                   </a>
-                  <div class="card-footer bg-white border-top py-2">
+                  <div class="card-footer bg-white border-top py-2 mt-auto">
                     <a class="btn btn-primary btn-sm fw-semibold" href="itsa-event.php">Click Here</a>
                   </div>
                 </article>
@@ -278,7 +276,9 @@ include __DIR__ . '/partials/page-banner.php';
                       <li>He is institute level winner for Ripu Daman Singh Award Trophy cash prize of Rs. 21,000.</li>
                     </ul>
                     <figure class="aiml-gallery-card mb-0" data-lightbox-src="assets/images/2023-24/student-dev-welfare/best-outgoing-student-suraj-jha.webp" data-lightbox-caption="The Best Outgoing Student - IT PCCOE Suraj Jha" tabindex="0" role="button" aria-label="View The Best Outgoing Student - IT PCCOE Suraj Jha">
-                      <img alt="The Best Outgoing Student - IT PCCOE Suraj Jha" loading="lazy" decoding="async" src="assets/images/2023-24/student-dev-welfare/best-outgoing-student-suraj-jha.webp">
+                      <div class="p-3 bg-white text-center">
+                        <img alt="The Best Outgoing Student - IT PCCOE Suraj Jha" class="img-fluid rounded mx-auto" loading="lazy" decoding="async" src="assets/images/2023-24/student-dev-welfare/best-outgoing-student-suraj-jha.webp">
+                      </div>
                     </figure>
                   </div>
                 </div>
@@ -296,7 +296,9 @@ include __DIR__ . '/partials/page-banner.php';
                       <li>Event was organized at CSE department IIT Bombay, IIT Bombay Professors, IIT Hyderabad Professors have guided our students on research schemes at IITs and projects going on in CSE department.</li>
                     </ul>
                     <figure class="aiml-gallery-card mb-0" data-lightbox-src="assets/images/2024/student-dev-welfare/acm-it-collage.webp" data-lightbox-caption="ACM Workshop on Research Opportunities in Computer Science at IIT Bombay" tabindex="0" role="button" aria-label="View ACM Workshop collage">
-                      <img alt="ACM Workshop on Research Opportunities in Computer Science at IIT Bombay" loading="lazy" decoding="async" src="assets/images/2024/student-dev-welfare/acm-it-collage.webp">
+                      <div class="p-3 bg-white text-center">
+                        <img alt="ACM Workshop on Research Opportunities in Computer Science at IIT Bombay" class="img-fluid rounded mx-auto" loading="lazy" decoding="async" src="assets/images/2024/student-dev-welfare/acm-it-collage.webp">
+                      </div>
                     </figure>
                   </div>
                 </div>
@@ -315,7 +317,9 @@ include __DIR__ . '/partials/page-banner.php';
                       <li>For this Project RISE student branch has received Rs. 20,000/- from HTA IEEE region 10 and IEEE Pune Section.</li>
                     </ul>
                     <figure class="aiml-gallery-card mb-0" data-lightbox-src="assets/images/undated/student-dev-welfare/project-rise-collage.webp" data-lightbox-caption="PROJECT - RISE: PCCOE IEEE branch and ITSA team" tabindex="0" role="button" aria-label="View PROJECT - RISE collage">
-                      <img alt="PROJECT - RISE: PCCOE IEEE branch and ITSA team" loading="lazy" decoding="async" src="assets/images/undated/student-dev-welfare/project-rise-collage.webp">
+                      <div class="p-3 bg-white text-center">
+                        <img alt="PROJECT - RISE: PCCOE IEEE branch and ITSA team" class="img-fluid rounded mx-auto" loading="lazy" decoding="async" src="assets/images/undated/student-dev-welfare/project-rise-collage.webp">
+                      </div>
                     </figure>
                   </div>
                 </div>
@@ -335,24 +339,24 @@ include __DIR__ . '/partials/page-banner.php';
                     <div class="row row-cols-1 row-cols-md-3 g-3">
                       <div class="col">
                         <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2024/student-dev-welfare/praxis-blue-bit-hackathon.webp" data-lightbox-caption="State level event PRAXIS" tabindex="0" role="button" aria-label="View PRAXIS Blue Bit Hackathon">
-                          <div class="aiml-gallery-thumb">
-                            <img alt="State level event PRAXIS" loading="lazy" decoding="async" src="assets/images/2024/student-dev-welfare/praxis-blue-bit-hackathon.webp">
+                          <div class="ratio ratio-4x3">
+                            <img alt="State level event PRAXIS" class="w-100 h-100 object-fit-cover" loading="lazy" decoding="async" src="assets/images/2024/student-dev-welfare/praxis-blue-bit-hackathon.webp">
                             <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                           </div>
                         </figure>
                       </div>
                       <div class="col">
                         <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2024/student-dev-welfare/praxis-01.webp" data-lightbox-caption="State level event PRAXIS" tabindex="0" role="button" aria-label="View PRAXIS photo">
-                          <div class="aiml-gallery-thumb">
-                            <img alt="State level event PRAXIS" loading="lazy" decoding="async" src="assets/images/2024/student-dev-welfare/praxis-01.webp">
+                          <div class="ratio ratio-4x3">
+                            <img alt="State level event PRAXIS" class="w-100 h-100 object-fit-cover" loading="lazy" decoding="async" src="assets/images/2024/student-dev-welfare/praxis-01.webp">
                             <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                           </div>
                         </figure>
                       </div>
                       <div class="col">
                         <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2024/student-dev-welfare/praxis-ipl-auction-02.webp" data-lightbox-caption="State level event PRAXIS" tabindex="0" role="button" aria-label="View PRAXIS IPL Auction">
-                          <div class="aiml-gallery-thumb">
-                            <img alt="State level event PRAXIS" loading="lazy" decoding="async" src="assets/images/2024/student-dev-welfare/praxis-ipl-auction-02.webp">
+                          <div class="ratio ratio-4x3">
+                            <img alt="State level event PRAXIS" class="w-100 h-100 object-fit-cover" loading="lazy" decoding="async" src="assets/images/2024/student-dev-welfare/praxis-ipl-auction-02.webp">
                             <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                           </div>
                         </figure>
