@@ -57,14 +57,14 @@
 | 43 | `higher-studies.php` | Batch 6 | Higher Studies Cell Features, Events & Student Records | `#01, #02, #03, #05, #06, #07, #08, #10, #16, #17, #24, #29, #34` | Done |
 | 44 | `higher-study-cell-events.php` | Batch 6 | Higher Study Cell Event Reports | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Done |
 | 45 | `stud-activities.php` | Batch 6 | Student Activities Archive | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Done |
-| 46 | `placements.php` | Batch 7 | Placements, III Coordinator, Graphs & Recruiters | `#01, #02, #03, #05, #06, #07, #08, #12, #16, #17, #18, #21, #29, #34` | Pending |
-| 47 | `internships.php` | Batch 7 | Student Internships, Recruiters & Placement Report PDFs | `#01, #02, #03, #05, #06, #07, #08, #10, #12, #16, #17, #21, #29, #34` | Pending |
-| 48 | `alumini.php` | Batch 7 | Alumni Association, Felicitation, Feedback Videos & Profiles | `#01, #02, #03, #05, #06, #07, #08, #16, #17, #20, #29, #30, #31, #34` | Pending |
-| 49 | `training.php` | Batch 7 | Industrial Visits & Training Programs | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Pending |
-| 50 | `mou.php` | Batch 7 | Memoranda of Understanding (MoUs) | `#01, #02, #03, #05, #06, #07, #08, #16, #17, #24, #29, #34` | Pending |
-| 51 | `activities.php` | Batch 7 | Department Activities & FDPs (Accordions + Galleries) | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Pending |
-| 52 | `workshops.php` | Batch 7 | Department Workshops (Accordions + Galleries) | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Pending |
-| 53 | `contact.php` | Batch 7 | Contact Form & Department Contact Channels | `#01, #02, #03, #05, #06, #07, #08, #17, #26, #29, #33` | Pending |
+| 46 | `placements.php` | Batch 7 | Placements, III Coordinator, Graphs & Recruiters | `#01, #02, #03, #05, #06, #07, #08, #12, #16, #17, #18, #21, #29, #34` | Done |
+| 47 | `internships.php` | Batch 7 | Student Internships, Recruiters & Placement Report PDFs | `#01, #02, #03, #05, #06, #07, #08, #10, #12, #16, #17, #21, #29, #34` | Done |
+| 48 | `alumini.php` | Batch 7 | Alumni Association, Felicitation, Feedback Videos & Profiles | `#01, #02, #03, #05, #06, #07, #08, #16, #17, #20, #29, #30, #31, #34` | Done |
+| 49 | `training.php` | Batch 7 | Industrial Visits & Training Programs | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Done |
+| 50 | `mou.php` | Batch 7 | Memoranda of Understanding (MoUs) | `#01, #02, #03, #05, #06, #07, #08, #16, #17, #24, #29, #34` | Done |
+| 51 | `activities.php` | Batch 7 | Department Activities & FDPs (Accordions + Galleries) | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Done |
+| 52 | `workshops.php` | Batch 7 | Department Workshops (Accordions + Galleries) | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Done |
+| 53 | `contact.php` | Batch 7 | Contact Form & Department Contact Channels | `#01, #02, #03, #05, #06, #07, #08, #17, #26, #29, #33` | Done |
 
 ---
 

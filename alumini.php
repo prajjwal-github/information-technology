@@ -1,206 +1,135 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="view-transition" content="same-origin">
-  <title>Alumni | PCCOE Information Technology</title>
-  <meta name="description" content="Alumni - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#035a91">
-  <link rel="icon" type="image/png" href="assets/images/common/logo/favicon-32x32.png">
+<?php
+$pageTitle = 'Alumni | PCCOE Information Technology';
+$pageDescription = 'Alumni - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$bannerTitle = 'Alumni';
+$breadcrumbs = ['Placements', 'Alumni'];
+$sidebarSection = 'placements';
 
-  <!-- Fonts and icons -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-
-  <!-- Bootstrap 5 -->
-  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
-
-  <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
-
-  <!-- Shared Site Header & Navigation -->
-  <div data-pccoe-header></div>
-
-  <!-- Page Header Banner -->
-  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
-    <div class="container">
-      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
-        <a href="index.php"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span>Placements</span>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span class="current-page">Alumni</span>
-      </nav>
-      <h1 class="page-title">Alumni</h1>
-      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
-    </div>
-  </section>
+include __DIR__ . '/partials/head.php';
+include __DIR__ . '/partials/header.php';
+include __DIR__ . '/partials/spotlight.php';
+include __DIR__ . '/partials/page-banner.php';
+?>
 
   <!-- Main Content with Sidebar -->
-  <main class="container py-4" id="main-content">
+  <div class="container py-4">
     <div class="row g-4">
 
-      <aside class="col-lg-3 col-md-4" aria-label="Placements Navigation">
-        <div>
-          <div data-pccoe-sidebar="placements"></div>
-          <div data-pccoe-video></div>
-        </div>
+      <aside class="col-lg-3 col-md-4 sidebar-wrapper" aria-label="Placements Navigation">
+        <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
       <!-- ===== PAGE CONTENT START ===== -->
-      <div class="col-lg-9 col-md-8">
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
-<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>Alumni</b></h2>
-<div class="card-body">
-<p class="card-text">
-                PCCoE Alumni Association was formed in the year 2005. We are proud of PCCoE Alumni working in various
-                reputed organizations across the globe. The PCCoE Alumni Association has been registered with registrar
-                of society’s as per society registration act 1860. The association was registered on 2nd Feb. 2005 at
-                Pune with registration number: Maharashtra/150/2005/Pune.
-                <br>
-                To facilitate interaction between alumni, faculty &amp; current students, we have started separate alumni
-                portal :
-                <br><br>
-<a class="btn btn-primary" href="https://pccoepune.almaconnect.com/contributions/sneak_peek" rel="noopener noreferrer" target="_blank" type="button">GET CONNECTED ON ALMACONNECT</a>
-</p>
-</div>
-</div>
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
-<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>Distinguised Alumni Felicitation</b></h2>
-<div class="card-body">
-<div class="row g-3">
-<div class="col-md-4">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<img alt="Distinguished Alumni Felicitation" class="img-fluid" loading="lazy" src="assets/images/undated/alumini/distinguished-alumni-felicitation-01.jpg">
-</div>
-</div>
-<div class="col-md-4">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<img alt="Distinguished Alumni Felicitation" class="img-fluid" loading="lazy" src="assets/images/undated/alumini/distinguished-alumni-felicitation-02.jpg">
-</div>
-</div>
-<div class="col-md-4">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<img alt="Distinguished Alumni Felicitation" class="img-fluid" loading="lazy" src="assets/images/undated/alumini/distinguished-alumni-felicitation-03.jpg">
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
-<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>Alumni Feedback </b></h2>
-<div class="card-body">
-<div class="row g-3">
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<a href="#!">
-<div class="mask"></div>
-</a>
-</div>
-<div class="card-body">
-<video controls="">
-<source src="assets/videos/undated/feedback1.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                      </video>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<div class="bg-image hover-overlay ripple">
-<a href="#!">
-<div class="mask"></div>
-</a>
-</div>
-<div class="card-body">
-<video controls="">
-<source src="assets/videos/undated/feedback2.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                      </video>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
-<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>Distinguised Alumni</b></h2>
-<div class="card-body">
-<div class="row g-3">
-<div class="col-md-4">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<img alt="Vaibhav Jadhav" class="card-img-top img-fluid" loading="lazy" src="assets/images/common/alumini/alumni-vaibhav-jadhav.jpg">
-<div class="card-body">
-<h5 class="card-title"> Vaibhav Jadhav</h5>
-<p class="card-text">Senior Quality Analyst in Hitachi Solutions</p>
-</div>
-</div>
-</div>
-<div class="col-md-4">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<img alt="Vinay Sinwar" class="card-img-top img-fluid" loading="lazy" src="assets/images/common/alumini/alumni-vinay-sinwar.jpg">
-<div class="card-body">
-<h5 class="card-title">  Vinay Sinwar</h5>
-<p class="card-text">SAP sybase and Microsoft SQL Server DBA, Canada</p>
-</div>
-</div>
-</div>
-<div class="col-md-4">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<img alt="Vishal Chaudhary" class="card-img-top img-fluid" loading="lazy" src="assets/images/common/alumini/alumni-vishal-chaudhary.jpg">
-<div class="card-body">
-<h5 class="card-title"> Vishal Chaudhary</h5>
-<p class="card-text"> University of Waterloo, SAP Vancouver </p>
-</div>
-</div>
-</div>
-<div class="col-md-4">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<img alt="Raju Gosavi" class="card-img-top img-fluid" loading="lazy" src="assets/images/common/alumini/alumni-raju-gosavi.jpg">
-<div class="card-body">
-<h5 class="card-title"> Raju Gosavi</h5>
-<p class="card-text"> CEO at RSL Private Ltd.</p>
-</div>
-</div>
-</div>
-<div class="col-md-4">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<img alt="Rohit Chichore" class="card-img-top img-fluid" loading="lazy" src="assets/images/common/alumini/alumni-rohit-chichore.jpg">
-<div class="card-body">
-<h5 class="card-title">Rohit Chichore</h5>
-<p class="card-text"> Research Assistant at Lalit Kala Kendra Pune</p>
-</div>
-</div>
-</div>
-<div class="col-md-4">
-<div class="card hover-shadow shadow-sm border-0 h-100 overflow-hidden">
-<img alt="Akash Khond" class="card-img-top img-fluid" loading="lazy" src="assets/images/common/alumini/alumni-akash-khond.jpg">
-<div class="card-body">
-<h5 class="card-title"> Akash Khond</h5>
-<p class="card-text">Worked at campus time pune</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-      </div>
+      <main class="col-lg-9 col-md-8 main-content-stream" id="main-content">
+
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-user-graduate" aria-hidden="true"></i> Alumni
+            </h2>
+          </div>
+          <div class="content-card-body">
+            <p class="lh-loose text-secondary mb-3">
+              PCCoE Alumni Association was formed in the year 2005. We are proud of PCCoE Alumni working in various
+              reputed organizations across the globe. The PCCoE Alumni Association has been registered with registrar
+              of society’s as per society registration act 1860. The association was registered on 2nd Feb. 2005 at
+              Pune with registration number: Maharashtra/150/2005/Pune.
+              <br>
+              To facilitate interaction between alumni, faculty &amp; current students, we have started separate alumni
+              portal :
+            </p>
+            <a class="btn btn-primary fw-semibold" href="https://pccoepune.almaconnect.com/contributions/sneak_peek" rel="noopener noreferrer" target="_blank">GET CONNECTED ON ALMACONNECT</a>
+          </div>
+        </section>
+
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-award" aria-hidden="true"></i> Distinguised Alumni Felicitation
+            </h2>
+          </div>
+          <div class="content-card-body">
+            <div class="row row-cols-1 row-cols-md-3 g-3">
+              <?php for ($i = 1; $i <= 3; $i++): $src = "assets/images/undated/alumini/distinguished-alumni-felicitation-0{$i}.jpg"; ?>
+              <div class="col">
+                <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="<?= pccoe_e($src) ?>" data-lightbox-caption="Distinguished Alumni Felicitation" tabindex="0" role="button" aria-label="View Distinguished Alumni Felicitation <?= $i ?>">
+                  <div class="aiml-gallery-thumb">
+                    <img alt="Distinguished Alumni Felicitation" loading="lazy" decoding="async" src="<?= pccoe_e($src) ?>">
+                    <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                  </div>
+                </figure>
+              </div>
+              <?php endfor; ?>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-video" aria-hidden="true"></i> Alumni Feedback
+            </h2>
+          </div>
+          <div class="content-card-body">
+            <div class="row row-cols-1 row-cols-sm-2 g-4">
+              <div class="col">
+                <div class="ratio ratio-4x3 bg-dark rounded overflow-hidden shadow-sm">
+                  <video controls preload="metadata" class="w-100 h-100 object-fit-contain">
+                    <source src="assets/videos/undated/feedback1.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
+              <div class="col">
+                <div class="ratio ratio-4x3 bg-dark rounded overflow-hidden shadow-sm">
+                  <video controls preload="metadata" class="w-100 h-100 object-fit-contain">
+                    <source src="assets/videos/undated/feedback2.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-users" aria-hidden="true"></i> Distinguised Alumni
+            </h2>
+          </div>
+          <div class="content-card-body">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+              <?php
+              $alumniList = [
+                ['assets/images/common/alumini/alumni-vaibhav-jadhav.jpg', 'Vaibhav Jadhav', 'Senior Quality Analyst in Hitachi Solutions'],
+                ['assets/images/common/alumini/alumni-vinay-sinwar.jpg', 'Vinay Sinwar', 'SAP sybase and Microsoft SQL Server DBA, Canada'],
+                ['assets/images/common/alumini/alumni-vishal-chaudhary.jpg', 'Vishal Chaudhary', 'University of Waterloo, SAP Vancouver'],
+                ['assets/images/common/alumini/alumni-raju-gosavi.jpg', 'Raju Gosavi', 'CEO at RSL Private Ltd.'],
+                ['assets/images/common/alumini/alumni-rohit-chichore.jpg', 'Rohit Chichore', 'Research Assistant at Lalit Kala Kendra Pune'],
+                ['assets/images/common/alumini/alumni-akash-khond.jpg', 'Akash Khond', 'Worked at campus time pune'],
+              ];
+              foreach ($alumniList as $alum): ?>
+              <div class="col">
+                <article class="card h-100 border shadow-sm overflow-hidden">
+                  <div class="team-avatar-box">
+                    <img alt="<?= pccoe_e($alum[1]) ?>" loading="lazy" decoding="async" src="<?= pccoe_e($alum[0]) ?>">
+                  </div>
+                  <div class="card-body">
+                    <h3 class="h6 fw-bold text-navy-dark mb-1"><?= pccoe_e($alum[1]) ?></h3>
+                    <p class="small text-secondary mb-0"><?= pccoe_e($alum[2]) ?></p>
+                  </div>
+                </article>
+              </div>
+              <?php endforeach; ?>
+            </div>
+          </div>
+        </section>
+
+      </main>
       <!-- ===== PAGE CONTENT END ===== -->
 
     </div>
-  </main>
+  </div>
 
-  <!-- Shared Master Footer & Back to Top -->
-  <div data-pccoe-footer></div>
-
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/site-components.js"></script>
-  <script src="assets/js/main.js"></script>
-</body>
-</html>
+<?php include __DIR__ . '/partials/footer.php'; ?>

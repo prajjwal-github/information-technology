@@ -1,325 +1,125 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="view-transition" content="same-origin">
-  <title>Workshops | PCCOE Information Technology</title>
-  <meta name="description" content="Workshops - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#035a91">
-  <link rel="icon" type="image/png" href="assets/images/common/logo/favicon-32x32.png">
+<?php
+$pageTitle = 'Workshops | PCCOE Information Technology';
+$pageDescription = 'Workshops - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$bannerTitle = 'Workshops';
+$breadcrumbs = ['Activities', 'Workshops'];
+$sidebarSection = 'activities';
 
-  <!-- Fonts and icons -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-
-  <!-- Bootstrap 5 -->
-  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
-
-  <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
-
-  <!-- Shared Site Header & Navigation -->
-  <div data-pccoe-header></div>
-
-  <!-- Page Header Banner -->
-  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
-    <div class="container">
-      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
-        <a href="index.php"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span>Activities</span>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span class="current-page">Workshops</span>
-      </nav>
-      <h1 class="page-title">Workshops</h1>
-      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
-    </div>
-  </section>
+include __DIR__ . '/partials/head.php';
+include __DIR__ . '/partials/header.php';
+include __DIR__ . '/partials/spotlight.php';
+include __DIR__ . '/partials/page-banner.php';
+?>
 
   <!-- Main Content with Sidebar -->
-  <main class="container py-4" id="main-content">
+  <div class="container py-4">
     <div class="row g-4">
 
-      <aside class="col-lg-3 col-md-4" aria-label="Activities Navigation">
-        <div>
-          <div data-pccoe-sidebar="activities"></div>
-          <div data-pccoe-video></div>
-        </div>
+      <aside class="col-lg-3 col-md-4 sidebar-wrapper" aria-label="Activities Navigation">
+        <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
       <!-- ===== PAGE CONTENT START ===== -->
-      <div class="col-lg-9 col-md-8">
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+      <main class="col-lg-9 col-md-8 main-content-stream" id="main-content">
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Workshops
+            </h2>
+          </div>
+          <div class="content-card-body">
+            <div class="section-toggle-toolbar" data-acc-toolbar="#workshopsAccordion">
+              <div class="section-toggle-info">
+                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                <span>Department Workshop Reports</span>
+              </div>
+              <div class="section-toggle-actions">
+                <button type="button" class="section-toggle-btn" data-acc-action="expand"><i class="fa-solid fa-angles-down" aria-hidden="true"></i> Expand All</button>
+                <button type="button" class="section-toggle-btn" data-acc-action="collapse"><i class="fa-solid fa-angles-up" aria-hidden="true"></i> Collapse All</button>
+              </div>
+            </div>
 
-                        <h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
-
-                            <b>Workshops</b>
-
-                        </h2>
-
+            <div class="accordion pccoe-accordion" id="workshopsAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header" id="wsHeading1">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#wsCollapse1" aria-expanded="true" aria-controls="wsCollapse1">
+                    PBL Orientation and Front End Workshop for Second Year B. Tech Students
+                  </button>
+                </h3>
+                <div id="wsCollapse1" class="accordion-collapse collapse show" aria-labelledby="wsHeading1" data-bs-parent="#workshopsAccordion">
+                  <div class="accordion-body d-flex flex-column gap-3">
+                    <p class="lh-loose text-secondary mb-0">
+                      The Information Technology department recently conducted a successful orientation session on <strong>Project Based Learning (PBL) and a workshop on Front-End development on May 09, 2023.</strong>
+                      The session was aimed at equipping participants with the necessary skills and knowledge to engage in project-based learning in the field of Information Technology. The workshop focused on the practical application of front-end development techniques and tools to develop user-friendly websites and applications.
+                      Overall, the PBL orientation session and Front-End development workshop were a resounding success and demonstrated the department's commitment to empowering individuals with the necessary skills and knowledge to thrive in the digital age.
+                    </p>
+                    <div class="small text-secondary d-flex flex-column gap-1">
+                      <div><strong>Date &amp; Day:</strong> 09 May 2023 / Tuesday</div>
+                      <div><strong>Timing:</strong> 12:30 PM to 3:30 PM</div>
+                      <div><strong>Name of the Speaker:</strong> Mr. Madhukrishna Nipankar and Mr. Prathamesh Patil</div>
                     </div>
-
-                    
-
-
-
-                    <div class="accordion" id="accordionExample">
-
-
-
-
-
-                        <div class="accordion-item">
-
-                            <h2 class="accordion-header" id="webHeading">
-
-                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#webWorkshop" aria-expanded="true" aria-controls="webWorkshop">
-
-                                    <b> PBL Orientation and Front End Workshop for Second Year B. Tech Students
-
-                                </b></button>
-
-                            </h2>
-
-                            <div id="webWorkshop" class="accordion-collapse collapse show" aria-labelledby="webHeading" data-bs-parent="#accordionExample">
-
-                                <div class="accordion-body">
-
-                                    <p> The Information Technology department recently conducted a successful
-
-                                        orientation session on <b>Project Based Learning (PBL)
-
-                                            and a workshop on Front-End development on May 09, 2023.</b>
-
-                                        The session was aimed at equipping participants with the necessary skills and
-
-                                        knowledge to engage in project-based learning in the field
-
-                                        of Information Technology. The workshop focused on the practical application of
-
-                                        front-end development
-
-                                        techniques and tools to develop user-friendly websites and applications.
-
-                                        Overall, the PBL orientation session and
-
-                                        Front-End development workshop were a resounding success and demonstrated the
-
-                                        department's
-
-                                        commitment to empowering individuals with the necessary skills and knowledge to
-
-                                        thrive in the digital age.
-
-                                    </p>
-
-                                    
-
-                                    <div>
-
-                                        <div class="m-2"> <b>Date & Day: </b> 09 May 2023 / Tuesday
-
-                                        </div>
-
-                                        <div class="m-2"> <b>Timing: </b> 12:30 PM to 3:30 PM</div>
-
-                                        <div class="m-2"> <b>Name of the Speaker: </b> Mr. Madhukrishna Nipankar and Mr.
-
-                                            Prathamesh Patil</div>
-
-                                    </div>
-
-
-
-
-
-
-
-                                    <div class="m-2"><i>Here are some of the Glimpses:</i></div>
-
-                                    
-
-                                    <div id="workshop-image-container" class="d-flex flex-wrap ">
-
-                                        <div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden" style="max-width:16rem;">
-
-                                            <a href="assets/images/2023/workshops/front-end-workshop-01.jpg" target="_blank">
-
-                                                <img style="background:gray;" src="assets/images/2023/workshops/front-end-workshop-01.jpg" class="card-img-top" alt="Front End Workshop"></a>
-
-                                        </div>
-
-                                        <div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden" style="max-width:16rem;">
-
-                                            <a href="assets/images/2023/workshops/front-end-workshop-02.jpg" target="_blank">
-
-                                                <img style="background:gray;" src="assets/images/2023/workshops/front-end-workshop-02.jpg" class="card-img-top" alt="Front End Workshop"></a>
-
-                                        </div>
-
-                                    </div>
-
-
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-
-
-                        <div class="accordion-item">
-
-                            <h2 class="accordion-header" id="aboutPage">
-
-                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-
-                                    <b> Three - Days Workshop on <i>“Model Building Using Deep Learning”</i> under SIG
-
-                                        AI-ML
-
-                                </b></button>
-
-                            </h2>
-
-                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="aboutPage" data-bs-parent="#accordionExample">
-
-                                <div class="accordion-body">
-
-                                    <p> Department of Information Technology organized an offline 3 days workshop on
-
-                                        <b> “Model
-
-                                            Building Using Deep Learning”</b> freely for PCCOE college students of all
-
-                                        streams.The
-
-                                        workshop aimed at imparting knowledge and training on the fundamentals of
-
-                                        interdisciplinary field of deep learning with its different aspects and
-
-                                        applications. The main objective was to make the participants familiar with
-
-                                        basics
-
-                                        python programming, deep learning fundamentals, and hands on building the deep
-
-                                        learning model using <b> ANN</b> and <b>CNN</b>. Total 30 participants
-
-                                        registered for
-
-                                        the
-
-                                        workshop
-
-                                        from different streams.
-
-                                    </p>
-
-                                    
-
-                                    <div>
-
-                                        <div class="m-2"> <b>Date & Day: </b> 23rd ,24th& 25th March 2023 /Thursday,
-
-                                            Friday
-
-                                            &
-
-                                            Saturday
-
-                                        </div>
-
-                                        <div class="m-2"> <b>Timing: </b> 11:00 AM to 1:00PM and 2:00PM to
-
-                                            4:00PM</div>
-
-                                        <div class="m-2"> <b>Name of the Speaker: </b> Mrs. Anita Shingade,Mrs.
-
-                                            Anuja Jadhav and Mrs.
-
-                                            Mukta Jamage</div>
-
-                                    </div>
-
-
-
-
-
-
-
-                                    <div class="m-2"><i>Here are some of the Glimpses:</i></div>
-
-                                    
-
-                                    <div id="workshop-image-container" class="d-flex flex-wrap ">
-
-                                        <div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden" style="max-width:16rem;">
-
-                                            <a href="assets/images/2023/workshops/workshop-deep-learning-01.jpg" target="_blank">
-
-                                                <img style="background:gray;" src="assets/images/2023/workshops/workshop-deep-learning-01.jpg" class="card-img-top" alt="Deep Learning Workshop"></a>
-
-                                        </div>
-
-                                        <div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden" style="max-width:16rem;">
-
-                                            <a href="assets/images/2023/workshops/workshop-deep-learning-02.jpg" target="_blank">
-
-                                                <img style="background:gray;" src="assets/images/2023/workshops/workshop-deep-learning-02.jpg" class="card-img-top" alt="Deep Learning Workshop"></a>
-
-                                        </div>
-
-                                        <div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden" style="max-width:16rem;">
-
-                                            <a href="assets/images/2023/workshops/workshop-deep-learning-03.jpg" target="_blank">
-
-                                                <img style="background:gray;" src="assets/images/2023/workshops/workshop-deep-learning-03.jpg" class="card-img-top" alt="Deep Learning Workshop"></a>
-
-                                        </div>
-
-                                        <div class="card m-1 shadow-sm border-0 mb-4 overflow-hidden" style="max-width:16rem;">
-
-                                            <a href="assets/images/2023/workshops/workshop-deep-learning-04.jpg" target="_blank">
-
-                                                <img style="background:gray;" src="assets/images/2023/workshops/workshop-deep-learning-04.jpg" class="card-img-top" alt="Deep Learning Workshop"></a>
-
-                                        </div>
-
-
-
-                                    </div>
-
-
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-
-
-                        <br>
-
+                    <p class="small fst-italic text-muted mb-0">Here are some of the Glimpses:</p>
+                    <div class="row row-cols-1 row-cols-sm-2 g-3">
+                      <div class="col">
+                        <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2023/workshops/front-end-workshop-01.jpg" data-lightbox-caption="Front End Workshop" tabindex="0" role="button" aria-label="View Front End Workshop photo 1">
+                          <div class="aiml-gallery-thumb">
+                            <img src="assets/images/2023/workshops/front-end-workshop-01.jpg" alt="Front End Workshop" loading="lazy" decoding="async">
+                            <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                          </div>
+                        </figure>
+                      </div>
+                      <div class="col">
+                        <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="assets/images/2023/workshops/front-end-workshop-02.jpg" data-lightbox-caption="Front End Workshop" tabindex="0" role="button" aria-label="View Front End Workshop photo 2">
+                          <div class="aiml-gallery-thumb">
+                            <img src="assets/images/2023/workshops/front-end-workshop-02.jpg" alt="Front End Workshop" loading="lazy" decoding="async">
+                            <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                          </div>
+                        </figure>
+                      </div>
                     </div>
-      </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header" id="wsHeading2">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#wsCollapse2" aria-expanded="false" aria-controls="wsCollapse2">
+                    Three - Days Workshop on <em>“Model Building Using Deep Learning”</em> under SIG AI-ML
+                  </button>
+                </h3>
+                <div id="wsCollapse2" class="accordion-collapse collapse" aria-labelledby="wsHeading2" data-bs-parent="#workshopsAccordion">
+                  <div class="accordion-body d-flex flex-column gap-3">
+                    <p class="lh-loose text-secondary mb-0">
+                      Department of Information Technology organized an offline 3 days workshop on <strong>“Model Building Using Deep Learning”</strong> freely for PCCOE college students of all streams.The workshop aimed at imparting knowledge and training on the fundamentals of interdisciplinary field of deep learning with its different aspects and applications. The main objective was to make the participants familiar with basics python programming, deep learning fundamentals, and hands on building the deep learning model using <strong>ANN</strong> and <strong>CNN</strong>. Total 30 participants registered for the workshop from different streams.
+                    </p>
+                    <div class="small text-secondary d-flex flex-column gap-1">
+                      <div><strong>Date &amp; Day:</strong> 23rd ,24th&amp; 25th March 2023 /Thursday, Friday &amp; Saturday</div>
+                      <div><strong>Timing:</strong> 11:00 AM to 1:00PM and 2:00PM to 4:00PM</div>
+                      <div><strong>Name of the Speaker:</strong> Mrs. Anita Shingade,Mrs. Anuja Jadhav and Mrs. Mukta Jamage</div>
+                    </div>
+                    <p class="small fst-italic text-muted mb-0">Here are some of the Glimpses:</p>
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3">
+                      <?php for ($i = 1; $i <= 4; $i++): $src = "assets/images/2023/workshops/workshop-deep-learning-0{$i}.jpg"; ?>
+                      <div class="col">
+                        <figure class="aiml-gallery-card h-100 mb-0" data-lightbox-src="<?= pccoe_e($src) ?>" data-lightbox-caption="Deep Learning Workshop" tabindex="0" role="button" aria-label="View Deep Learning Workshop photo <?= $i ?>">
+                          <div class="aiml-gallery-thumb">
+                            <img src="<?= pccoe_e($src) ?>" alt="Deep Learning Workshop" loading="lazy" decoding="async">
+                            <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                          </div>
+                        </figure>
+                      </div>
+                      <?php endfor; ?>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
       <!-- ===== PAGE CONTENT END ===== -->
 
     </div>
-  </main>
+  </div>
 
-  <!-- Shared Master Footer & Back to Top -->
-  <div data-pccoe-footer></div>
-
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/site-components.js"></script>
-  <script src="assets/js/main.js"></script>
-</body>
-</html>
+<?php include __DIR__ . '/partials/footer.php'; ?>
