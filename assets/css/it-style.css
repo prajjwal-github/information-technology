@@ -111,12 +111,13 @@
   max-width: 100%;
 }
 
-/* Content-card header flex alignment for right-side badges */
-.content-card > .content-card-header:first-child {
+/* Content-card & home block headers wrap cleanly on 375px mobile */
+.content-card > .content-card-header:first-child,
+.block-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px 12px;
   flex-wrap: wrap;
 }
 
