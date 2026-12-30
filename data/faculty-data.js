@@ -80,7 +80,7 @@ const IT_FACULTY_DATA = [
   },
   {
     "id": 6,
-    "title": "Dr. Rohini G. Pise (Assistant Professor & R & D coordinator)",
+    "title": "Dr. Rohini G. Pise (Assistant Professor)",
     "name": "Dr.Rohini G. Pise",
     "designation": "Assistant Professor",
     "category": "assistant",
@@ -95,7 +95,7 @@ const IT_FACULTY_DATA = [
   },
   {
     "id": 7,
-    "title": "Dr. Sandhya S. Waghere(Assistant Professor)",
+    "title": "Dr. Sandhya S. Waghere (Assistant Professor & Research Coordinator)",
     "name": "Dr. Sandhya Sandeep Waghere",
     "designation": "Assistant Professor",
     "category": "assistant",
@@ -367,7 +367,7 @@ const IT_FACULTY_DATA = [
     "id": 25,
     "title": "Dr. R. Venkateswaran",
     "name": "Dr.R.Venkateswaran",
-    "designation": "",
+    "designation": "Adjunct Faculty",
     "category": "adjunct",
     "qualification": "",
     "experience": "17+ Years",

@@ -44,7 +44,7 @@ include __DIR__ . '/partials/page-banner.php';
                 <div class="coordinator-contact-box">
                   <div class="coordinator-contact-row">
                     <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-                    <div><a href="mailto:rohini.pise@pccoepune.org">rohini.pise@pccoepune.org</a></div>
+                    <div><a href="mailto:rohini.pise@pccoepune.org" class="text-break">rohini.pise@pccoepune.org</a></div>
                   </div>
                 </div>
               </article>
@@ -197,7 +197,7 @@ include __DIR__ . '/partials/page-banner.php';
                       <span class="faculty-card-exp"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> 20 Years</span>
                       <div class="small text-secondary mb-3">Cryptography,Parallel Computing, Augmented and Virtual Reality</div>
                       <div class="faculty-actions">
-                        <a href="mailto:jayashree.katti@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>
+                        <a href="mailto:jayashree.katti@pccoepune.org" class="text-navy fw-semibold small text-break"><i class="fa-solid fa-envelope me-1" aria-hidden="true"></i>jayashree.katti@pccoepune.org</a>
                       </div>
                     </article>
                   </div>
@@ -211,7 +211,7 @@ include __DIR__ . '/partials/page-banner.php';
                       <div class="faculty-card-qual">Ph.D (Comp),M.E.(CSE), BE (CSE)</div>
                       <div class="small text-secondary mb-3">Data Mining, Machine Learning, Deep Learning</div>
                       <div class="faculty-actions">
-                        <a href="mailto:roshani.raut@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>
+                        <a href="mailto:roshani.raut@pccoepune.org" class="text-navy fw-semibold small text-break"><i class="fa-solid fa-envelope me-1" aria-hidden="true"></i>roshani.raut@pccoepune.org</a>
                       </div>
                     </article>
                   </div>
@@ -225,7 +225,7 @@ include __DIR__ . '/partials/page-banner.php';
                       <div class="faculty-card-qual">Ph.D.(Comp) M.Tech.(Comp) B.Tech.(Comp)</div>
                       <div class="small text-secondary mb-3">IOT, 3D Printing, Cyber Security, Machine Learning</div>
                       <div class="faculty-actions">
-                        <a href="mailto:rajesh.phursule@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>
+                        <a href="mailto:rajesh.phursule@pccoepune.org" class="text-navy fw-semibold small text-break"><i class="fa-solid fa-envelope me-1" aria-hidden="true"></i>rajesh.phursule@pccoepune.org</a>
                       </div>
                     </article>
                   </div>

@@ -180,8 +180,8 @@ include __DIR__ . '/partials/page-banner.php';
                     <button class="btn btn-primary fw-semibold px-4" name="send" type="submit">
                       <i class="fa-solid fa-paper-plane me-1" aria-hidden="true"></i> Send
                     </button>
-                    <a class="btn btn-outline-primary btn-sm fw-semibold" href="mailto:<?= e($contactEmail) ?>?subject=IT%20Department%20Inquiry">
-                      <i class="fa-solid fa-envelope me-1" aria-hidden="true"></i> Email Directly
+                    <a class="small fw-semibold text-decoration-none text-break" href="mailto:<?= e($contactEmail) ?>?subject=IT%20Department%20Inquiry">
+                      <i class="fa-solid fa-envelope me-1" aria-hidden="true"></i><?= e($contactEmail) ?>
                     </a>
                   </div>
                 </form>

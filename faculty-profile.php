@@ -201,7 +201,7 @@ $extraFooterScripts = <<<'HTML'
           <a href="${esc(f.googleScholar)}" target="_blank" rel="noopener noreferrer" class="badge-scholar" title="Google Scholar Profile">
             <i class="fa-brands fa-google-scholar" aria-hidden="true"></i> Google Scholar Profile
           </a>` : '';
-        const emailLink = f.email ? `<a href="mailto:${esc(f.email)}" class="text-navy fw-semibold">${esc(f.email)}</a>` : '';
+        const emailLink = f.email ? `<a href="mailto:${esc(f.email)}" class="text-navy fw-semibold text-break">${esc(f.email)}</a>` : '';
 
         item.innerHTML = `
           <button class="faculty-accordion-header" type="button" aria-expanded="false">
@@ -272,8 +272,8 @@ $extraFooterScripts = <<<'HTML'
             ${f.qualification ? `<div class="faculty-card-qual">${esc(f.qualification)}</div>` : ''}
             ${f.experience ? `<div class="faculty-card-exp"><i class="fa-solid fa-clock" aria-hidden="true"></i> ${esc(f.experience)}</div>` : ''}
             ${tags ? `<div class="faculty-card-domains">${tags}</div>` : ''}
+            ${f.email ? `<div class="w-100 text-center mb-2"><a href="mailto:${esc(f.email)}" class="text-navy fw-semibold small text-break"><i class="fa-solid fa-envelope me-1" aria-hidden="true"></i>${esc(f.email)}</a></div>` : ''}
             <div class="faculty-card-actions">
-              ${f.email ? `<a href="mailto:${esc(f.email)}" class="faculty-btn-bio"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>` : ''}
               ${f.personalWebsite ? `<a href="${esc(f.personalWebsite)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Personal Website"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>` : ''}
               ${f.googleScholar ? `<a href="${esc(f.googleScholar)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Google Scholar"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a>` : ''}
               ${f.scopus ? `<a href="${esc(f.scopus)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Scopus"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a>` : ''}
@@ -299,7 +299,7 @@ $extraFooterScripts = <<<'HTML'
               <img src="${esc(f.image)}" alt="${esc(f.name)}" class="table-faculty-avatar" loading="lazy" decoding="async">
               <div>
                 <div class="table-faculty-name">${esc(f.name)}</div>
-                ${f.email ? `<div class="table-faculty-role"><a href="mailto:${esc(f.email)}" class="text-reset">${esc(f.email)}</a></div>` : ''}
+                ${f.email ? `<div class="table-faculty-role"><a href="mailto:${esc(f.email)}" class="text-reset text-break">${esc(f.email)}</a></div>` : ''}
               </div>
             </div>
           </td>
@@ -309,7 +309,6 @@ $extraFooterScripts = <<<'HTML'
           <td class="small text-secondary mw-250">${esc(f.aoi)}</td>
           <td class="text-center text-nowrap">
             <div class="d-flex gap-1 justify-content-center">
-              ${f.email ? `<a href="mailto:${esc(f.email)}" class="faculty-btn-icon faculty-btn-icon-sm" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>` : ''}
               ${icons}
             </div>
           </td>`;

@@ -34,15 +34,15 @@ include __DIR__ . '/partials/page-banner.php';
             <div class="hod-profile-layout mb-0">
               <article class="coordinator-profile-card hod-portrait-card text-center">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/common/faculty-profile/faculty-rohini-pise.jpg" alt="Research Coordinator Desk" loading="lazy" decoding="async">
+                  <img class="profile-photo" src="assets/images/common/faculty-profile/faculty-sandhya-waghere.jpg" alt="Dr. Sandhya Sandeep Waghere" loading="lazy" decoding="async">
                 </div>
-                <h3 class="faculty-card-name">Dr. Rohini Pise</h3>
+                <h3 class="faculty-card-name">Dr. Sandhya Sandeep Waghere</h3>
                 <div class="faculty-card-desig">Research Coordinator</div>
                 <div class="small text-muted mb-2">(Assistant Professor)</div>
                 <div class="coordinator-contact-box">
                   <div class="coordinator-contact-row">
                     <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-                    <div><a href="mailto:rohini.pise@pccoepune.org" class="text-decoration-none fw-semibold text-navy-dark">Email: rohini.pise@pccoepune.org</a></div>
+                    <div>Email: <a href="mailto:sandhya.shinde@pccoepune.org" class="text-decoration-none fw-semibold text-navy-dark text-break">sandhya.shinde@pccoepune.org</a></div>
                   </div>
                 </div>
               </article>
