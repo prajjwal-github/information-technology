@@ -38,7 +38,7 @@ Website for the **Department of Information Technology, Pimpri Chinchwad College
 information-technology/
 ├── index.php                           # Home page (hero slider, notices, overview, glance, links, testimonials, honours, Swaratarang 2k24)
 ├── 404.php                             # Custom styled HTTP 404 page (noindex)
-├── *.php                               # 45 inner pages (42 linked sitemap pages + 4 unlinked ambiguous core-team pages + 404.php = 47 root PHP files)
+├── *.php                               # 41 inner pages (42 indexed root .php pages + 404.php = 43 root PHP files)
 ├── includes/
 │   ├── .htaccess                       # Deny direct web access (Require all denied)
 │   ├── bootstrap.php                   # e(), current_page(), sessions & CSRF helpers
@@ -84,7 +84,7 @@ information-technology/
 └── _redirects                          # Courtesy redirect mirror (Netlify does not run PHP)
 ```
 
-### Final Page List (42 Linked Pages + 4 Unlinked Ambiguous + `404.php`)
+### Final Page List (42 Public Pages + `404.php`)
 
 - **Top-Level Navigation (37 internal pages + 1 external):**
   - `index.php` (HOME)
@@ -98,8 +98,7 @@ information-technology/
   - `activities.php` (Activities)
   - `contact.php` (Contact)
 - **Linked Original Subpages (5):** `dcoe.php`, `iot.php`, `itsa-event.php`, `higher-study-cell-events.php`, `notices.php`
-- **Unlinked Ambiguous Subpages Kept for Department Decision (4):** `codechef-core-team.php`, `gdgc-core-team.php`, `ieee-core-team.php`, `mlsc-core-team.php` *(existed on original site only under removed `itsa`)*
-- **Removed Non-Original Pages (8, retargeted via `301` in `.htaccess`):** `archives_syllabi.php` (+ 15 exclusive PDFs), `research-area-sigs.php`, `stud_satisfaction.php`, `itsa.php`, `nss-and-isr.php`, `higher-studies.php`, `stud-activities.php`, `workshops.php`
+- **Removed Non-Original / Unlinked Pages (12, retargeted via `301` in `.htaccess`):** `archives_syllabi.php` (+ 15 exclusive PDFs), `research-area-sigs.php`, `stud_satisfaction.php`, `itsa.php`, `nss-and-isr.php`, `higher-studies.php`, `stud-activities.php`, `workshops.php`, `codechef-core-team.php`, `gdgc-core-team.php`, `ieee-core-team.php`, `mlsc-core-team.php`
 
 **Original Parity Updates (`original-parity` branch):**
 - Navigation, sidebar, home portal links, and `sitemap.xml` trimmed to exact original `https://it.pccoepune.com` structure.

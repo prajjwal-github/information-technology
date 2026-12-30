@@ -166,22 +166,13 @@ def collect_referenced_media(php_files, available_files):
     return media, deferred
 
 
-AMBIGUOUS_UNLINKED_PAGES = {
-    "codechef-core-team.php",
-    "gdgc-core-team.php",
-    "ieee-core-team.php",
-    "mlsc-core-team.php",
-}
-
-
 def run_checks():
     pages = {p.name for p in ROOT.glob("*.php")} - {"404.php"}
-    linked_pages = pages - AMBIGUOUS_UNLINKED_PAGES
-    check(len(linked_pages) == 42, f"Expected 42 linked root pages, found {len(linked_pages)}")
+    check(len(pages) == 42, f"Expected 42 root pages, found {len(pages)}")
 
     urls = [node.text for node in ET.parse(ROOT / "sitemap.xml").iterfind(".//{*}loc")]
-    check(sorted(urls) == sorted(ORIGIN + p for p in linked_pages), "sitemap.xml URL mismatch")
-    print(f"Sitemap check passed: {len(urls)} URLs match all 42 linked public pages (+ {len(pages & AMBIGUOUS_UNLINKED_PAGES)} unlinked ambiguous).")
+    check(sorted(urls) == sorted(ORIGIN + p for p in pages), "sitemap.xml URL mismatch")
+    print(f"Sitemap check passed: {len(urls)} URLs match all 42 public pages.")
 
     required_shell = {
         "404.php",
