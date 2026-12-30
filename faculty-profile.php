@@ -1,182 +1,163 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="view-transition" content="same-origin">
-  <title>Faculty Profile | PCCOE Information Technology</title>
-  <meta name="description" content="Faculty Profile - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#035a91">
-  <link rel="icon" type="image/png" href="assets/images/common/logo/favicon-32x32.png">
+<?php
+$pageTitle = 'Faculty Profile | PCCOE Information Technology';
+$pageDescription = 'Faculty Profile - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$bannerTitle = 'Faculty Profile';
+$breadcrumbs = ['People', 'Faculty Profile'];
+$sidebarSection = 'people';
 
-  <!-- Fonts and icons -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-
-  <!-- Bootstrap 5 -->
-  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
-
-  <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
-
-  <!-- Shared Site Header & Navigation -->
-  <div data-pccoe-header></div>
-
-  <!-- Page Header Banner -->
-  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
-    <div class="container">
-      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
-        <a href="index.php"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span>People</span>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span class="current-page">Faculty Profile</span>
-      </nav>
-      <h1 class="page-title">Faculty Profile</h1>
-      <p class="page-subtitle">
-        Faculty &amp; Staff At IT Department — Pimpri Chinchwad College of Engineering (PCCOE), Pune.
-      </p>
-    </div>
-  </section>
+include __DIR__ . '/partials/head.php';
+include __DIR__ . '/partials/header.php';
+include __DIR__ . '/partials/spotlight.php';
+include __DIR__ . '/partials/page-banner.php';
+?>
 
   <!-- Main Content with Sidebar -->
-  <main class="container py-4" id="main-content">
+  <div class="container py-4">
     <div class="row g-4">
 
-      <aside class="col-lg-3 col-md-4" aria-label="People Directory Navigation">
-        <div>
-          <div data-pccoe-sidebar="people"></div>
-          <div data-pccoe-video></div>
-        </div>
+      <aside class="col-lg-3 col-md-4 sidebar-wrapper" aria-label="People Directory Navigation">
+        <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
       <!-- ===== PAGE CONTENT START ===== -->
-      <div class="col-lg-9 col-md-8">
+      <main class="col-lg-9 col-md-8 main-content-stream" id="main-content">
 
-        <!-- Impact Summary Row (computed strictly from IT_FACULTY_DATA) -->
-        <div class="row row-cols-2 row-cols-md-4 g-3 mb-4">
+        <!-- #14 Impact Summary Metric Cards (computed from IT_FACULTY_DATA) -->
+        <div class="row row-cols-2 row-cols-md-4 g-3">
           <div class="col">
-            <div class="card shadow-sm border-0 h-100 p-3 text-center d-flex flex-column align-items-center justify-content-center" style="background: linear-gradient(135deg, #f0f8ff 0%, #ffffff 100%); border-left: 4px solid var(--pccoe-navy) !important;">
-              <i class="fa-solid fa-chalkboard-user fs-3 text-primary mb-2" aria-hidden="true"></i>
-              <h3 class="fw-bold mb-0" style="color: var(--pccoe-navy);" id="statAllCount">25</h3>
-              <span class="text-muted small text-uppercase fw-semibold">Total Faculty</span>
+            <div class="metric-card h-100">
+              <div class="metric-icon-box"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></div>
+              <div>
+                <div class="metric-number-wrap"><span class="metric-number" id="statAllCount">25</span></div>
+                <div class="metric-label">Total Faculty</div>
+              </div>
             </div>
           </div>
           <div class="col">
-            <div class="card shadow-sm border-0 h-100 p-3 text-center d-flex flex-column align-items-center justify-content-center" style="background: linear-gradient(135deg, #fef3c7 0%, #ffffff 100%); border-left: 4px solid var(--pccoe-gold-primary) !important;">
-              <i class="fa-solid fa-graduation-cap fs-3 mb-2" style="color: var(--pccoe-gold-dark);" aria-hidden="true"></i>
-              <h3 class="fw-bold mb-0" style="color: var(--pccoe-gold-dark);" id="statPhdCount">10</h3>
-              <span class="text-muted small text-uppercase fw-semibold">Ph.D. Faculty</span>
+            <div class="metric-card accent-gold h-100">
+              <div class="metric-icon-box"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+              <div>
+                <div class="metric-number-wrap"><span class="metric-number" id="statPhdCount">10</span></div>
+                <div class="metric-label">Ph.D. Faculty</div>
+              </div>
             </div>
           </div>
           <div class="col">
-            <div class="card shadow-sm border-0 h-100 p-3 text-center d-flex flex-column align-items-center justify-content-center" style="background: linear-gradient(135deg, #e0f2fe 0%, #ffffff 100%); border-left: 4px solid var(--pccoe-navy-royal) !important;">
-              <i class="fa-solid fa-user-tie fs-3 text-info mb-2" aria-hidden="true"></i>
-              <h3 class="fw-bold mb-0" style="color: var(--pccoe-navy-royal);" id="statLeadCount">5</h3>
-              <span class="text-muted small text-uppercase fw-semibold">Leadership &amp; Deans</span>
+            <div class="metric-card accent-sky h-100">
+              <div class="metric-icon-box"><i class="fa-solid fa-user-tie" aria-hidden="true"></i></div>
+              <div>
+                <div class="metric-number-wrap"><span class="metric-number" id="statLeadCount">5</span></div>
+                <div class="metric-label">Leadership &amp; Deans</div>
+              </div>
             </div>
           </div>
           <div class="col">
-            <div class="card shadow-sm border-0 h-100 p-3 text-center d-flex flex-column align-items-center justify-content-center" style="background: linear-gradient(135deg, #f1f5f9 0%, #ffffff 100%); border-left: 4px solid #64748b !important;">
-              <i class="fa-solid fa-book-open-reader fs-3 text-secondary mb-2" aria-hidden="true"></i>
-              <h3 class="fw-bold mb-0 text-secondary" id="statAssistCount">20</h3>
-              <span class="text-muted small text-uppercase fw-semibold">Assistant Professors</span>
+            <div class="metric-card accent-cyan h-100">
+              <div class="metric-icon-box"><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i></div>
+              <div>
+                <div class="metric-number-wrap"><span class="metric-number" id="statAssistCount">20</span></div>
+                <div class="metric-label">Assistant Professors</div>
+              </div>
             </div>
           </div>
         </div>
 
-        <!-- Faculty Profile Main Card -->
-        <div class="card shadow-sm border-0 mb-4 overflow-hidden">
-          <h2 class="card-header bg-info text-white text-uppercase py-3 px-4 m-0 d-flex align-items-center justify-content-between h6">
-            <span><b>Faculty &amp; Staff At IT Department</b></span>
-            <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fw-bold">
-              Showing <span id="visibleCount">25</span> of <span id="totalCount">25</span>
-            </span>
-          </h2>
-          <div class="card-body p-4">
+        <!-- #08 Faculty Directory Main Card -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-users" aria-hidden="true"></i> Faculty &amp; Staff At IT Department
+            </h2>
+            <span class="pccoe-pill-tag">Showing <span id="visibleCount">25</span> of <span id="totalCount">25</span></span>
+          </div>
+          <div class="content-card-body">
 
-            <!-- Search Input -->
-            <div class="input-group mb-3 shadow-sm" role="search">
-              <span class="input-group-text bg-white border-end-0 text-muted">
-                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-              </span>
-              <input aria-label="Filter by name or specialization" class="form-control border-start-0 ps-0" id="myinput" placeholder="Filter by name or specialization..." type="search">
-              <button aria-label="Clear search" class="btn btn-outline-secondary border-start-0" id="clearFacultySearch" style="display: none;" type="button">
-                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-              </button>
-            </div>
-
-            <!-- Category Filter Pills & View Switcher Bar -->
-            <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4 pb-3 border-bottom">
-              <div class="d-flex flex-wrap align-items-center gap-2" id="categoryFilterWrap" role="group" aria-label="Filter faculty by designation">
-                <button type="button" class="filter-pill active" data-category="all">
-                  All <span class="pill-count" id="pillAllCount">25</span>
-                </button>
-                <button type="button" class="filter-pill" data-category="leadership">
-                  Professors &amp; Deans <span class="pill-count" id="pillLeadCount">5</span>
-                </button>
-                <button type="button" class="filter-pill" data-category="associate">
-                  Associate Professors <span class="pill-count" id="pillAssocCount">2</span>
-                </button>
-                <button type="button" class="filter-pill" data-category="assistant">
-                  Assistant Professors <span class="pill-count" id="pillAssistCount">20</span>
-                </button>
-                <button type="button" class="filter-pill" data-category="adjunct">
-                  Visiting / Industry <span class="pill-count" id="pillAdjunctCount">1</span>
-                </button>
-              </div>
-
-              <div class="d-flex align-items-center gap-2">
-                <div aria-label="View Switcher" class="btn-group btn-group-sm" role="group">
-                  <button class="btn btn-outline-primary active" id="btnAccordionView" title="Accordion View" type="button">
-                    <i class="fa-solid fa-bars-staggered" aria-hidden="true"></i> Accordion
-                  </button>
-                  <button class="btn btn-outline-primary" id="btnGridView" title="Grid View" type="button">
-                    <i class="fa-solid fa-grip" aria-hidden="true"></i> Grid
-                  </button>
-                  <button class="btn btn-outline-primary" id="btnTableView" title="Table View" type="button">
-                    <i class="fa-solid fa-table-list" aria-hidden="true"></i> Table
+            <!-- #27 Directory Search & Filter Pill Toolbar -->
+            <div class="faculty-toolbar-card">
+              <div class="faculty-search-row">
+                <div class="faculty-search-box">
+                  <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                  <input aria-label="Filter by name or specialization" class="faculty-search-input" id="myinput" placeholder="Filter by name or specialization..." type="search">
+                  <button aria-label="Clear search" class="faculty-search-clear d-none" id="clearFacultySearch" type="button">
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                   </button>
                 </div>
-                <button class="btn btn-link btn-sm text-decoration-none p-0 ms-2 text-primary fw-semibold" id="expandAllBtn" type="button">
-                  <i class="fa-solid fa-angles-down" aria-hidden="true"></i> Expand
-                </button>
-                <button class="btn btn-link btn-sm text-decoration-none p-0 text-primary fw-semibold" id="collapseAllBtn" type="button">
-                  <i class="fa-solid fa-angles-up" aria-hidden="true"></i> Collapse
-                </button>
-                <button class="btn btn-link btn-sm text-decoration-none p-0 text-danger fw-semibold" id="resetFiltersBtn" style="display: none;" type="button">
-                  <i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Reset
-                </button>
+              </div>
+
+              <div class="faculty-filter-groups">
+                <div class="filter-group-row">
+                  <span class="filter-group-label">Designation:</span>
+                  <div class="filter-pill-wrap" id="categoryFilterWrap" role="group" aria-label="Filter faculty by designation">
+                    <button type="button" class="filter-pill active" data-category="all">
+                      All <span class="pill-count" id="pillAllCount">25</span>
+                    </button>
+                    <button type="button" class="filter-pill" data-category="leadership">
+                      Professors &amp; Deans <span class="pill-count" id="pillLeadCount">5</span>
+                    </button>
+                    <button type="button" class="filter-pill" data-category="associate">
+                      Associate Professors <span class="pill-count" id="pillAssocCount">2</span>
+                    </button>
+                    <button type="button" class="filter-pill" data-category="assistant">
+                      Assistant Professors <span class="pill-count" id="pillAssistCount">20</span>
+                    </button>
+                    <button type="button" class="filter-pill" data-category="adjunct">
+                      Visiting / Industry <span class="pill-count" id="pillAdjunctCount">1</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faculty-results-bar mb-0 mt-3 pt-3 border-top">
+                <div class="d-flex flex-wrap align-items-center gap-2">
+                  <div aria-label="View Switcher" class="btn-group btn-group-sm" role="group">
+                    <button class="btn btn-outline-primary active" id="btnAccordionView" title="Accordion View" type="button">
+                      <i class="fa-solid fa-bars-staggered" aria-hidden="true"></i> Accordion
+                    </button>
+                    <button class="btn btn-outline-primary" id="btnGridView" title="Grid View" type="button">
+                      <i class="fa-solid fa-grip" aria-hidden="true"></i> Grid
+                    </button>
+                    <button class="btn btn-outline-primary" id="btnTableView" title="Table View" type="button">
+                      <i class="fa-solid fa-table-list" aria-hidden="true"></i> Table
+                    </button>
+                  </div>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                  <button class="btn btn-link btn-sm text-decoration-none p-0 text-primary fw-semibold" id="expandAllBtn" type="button">
+                    <i class="fa-solid fa-angles-down" aria-hidden="true"></i> Expand
+                  </button>
+                  <button class="btn btn-link btn-sm text-decoration-none p-0 text-primary fw-semibold" id="collapseAllBtn" type="button">
+                    <i class="fa-solid fa-angles-up" aria-hidden="true"></i> Collapse
+                  </button>
+                  <button class="reset-filters-btn d-none" id="resetFiltersBtn" type="button">
+                    <i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Reset
+                  </button>
+                </div>
               </div>
             </div>
 
             <!-- Empty State -->
-            <p id="facultyEmpty" class="text-danger my-5 text-center fw-bold" style="display: none;">
+            <p id="facultyEmpty" class="text-danger my-5 text-center fw-bold d-none">
               <i class="fa-solid fa-circle-exclamation me-2" aria-hidden="true"></i> No matching faculty profiles found.
             </p>
 
             <!-- 1. ACCORDION VIEW -->
-            <div class="faculty-accordion-container" id="accordionExample" style="min-height: 50vh;"></div>
+            <div class="faculty-accordion-container" id="accordionExample"></div>
 
-            <!-- 2. GRID VIEW -->
-            <div class="faculty-cards-grid" id="facultyCardsGrid" style="display: none;"></div>
+            <!-- 2. GRID VIEW (#11) -->
+            <div class="row row-cols-1 row-cols-md-2 g-3 d-none" id="facultyCardsGrid"></div>
 
-            <!-- 3. TABLE VIEW -->
-            <div class="table-responsive faculty-table-wrap" id="facultyTableWrap" style="display: none;">
-              <table class="table table-hover align-middle mb-0" id="facultyDataTable">
-                <thead class="table-light">
+            <!-- 3. TABLE VIEW (#10) -->
+            <div class="table-responsive pccoe-table-wrap d-none" id="facultyTableWrap">
+              <table class="table table-bordered align-middle pccoe-table mb-0" id="facultyDataTable">
+                <thead>
                   <tr>
-                    <th class="text-center" style="width: 50px;">#</th>
-                    <th>Faculty Member</th>
-                    <th>Designation</th>
-                    <th>Qualifications</th>
-                    <th>Experience</th>
-                    <th>Area of Interest</th>
-                    <th class="text-center">Profiles</th>
+                    <th scope="col" class="text-center w-50px">#</th>
+                    <th scope="col">Faculty Member</th>
+                    <th scope="col">Designation</th>
+                    <th scope="col">Qualifications</th>
+                    <th scope="col">Experience</th>
+                    <th scope="col">Area of Interest</th>
+                    <th scope="col" class="text-center">Profiles</th>
                   </tr>
                 </thead>
                 <tbody id="facultyTableBody"></tbody>
@@ -184,20 +165,16 @@
             </div>
 
           </div>
-        </div>
+        </section>
 
-      </div>
+      </main>
       <!-- ===== PAGE CONTENT END ===== -->
 
     </div>
-  </main>
+  </div>
 
-  <!-- Shared Master Footer & Back to Top -->
-  <div data-pccoe-footer></div>
-
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/site-components.js"></script>
-  <script src="assets/js/main.js"></script>
+<?php
+$extraFooterScripts = <<<'HTML'
   <script src="data/faculty-data.js"></script>
   <script>
   document.addEventListener('DOMContentLoaded', () => {
@@ -211,7 +188,6 @@
     const clearSearchBtn = document.getElementById('clearFacultySearch');
     const categoryPills = document.querySelectorAll('#categoryFilterWrap .filter-pill');
     const visibleCountEl = document.getElementById('visibleCount');
-    const totalCountEl = document.getElementById('totalCount');
     const resetFiltersBtn = document.getElementById('resetFiltersBtn');
     const expandAllBtn = document.getElementById('expandAllBtn');
     const collapseAllBtn = document.getElementById('collapseAllBtn');
@@ -272,7 +248,7 @@
 
         const badgeClass = f.category === 'leadership' ? 'leadership' : '';
         const personalWebBtn = f.personalWebsite ? `
-          <p style="margin: 8px 0 0;">
+          <p class="mt-2 mb-0">
             <a href="${esc(f.personalWebsite)}" class="btn-personal-web" target="_blank" rel="noopener noreferrer">
               <i class="fa-solid fa-globe" aria-hidden="true"></i> Personal Website
             </a>
@@ -285,12 +261,12 @@
           <a href="${esc(f.googleScholar)}" target="_blank" rel="noopener noreferrer" class="badge-scholar" title="Google Scholar Profile">
             <i class="fa-brands fa-google-scholar" aria-hidden="true"></i> Google Scholar Profile
           </a>` : '';
-        const emailLink = f.email ? `<a href="mailto:${esc(f.email)}" style="color: var(--pccoe-navy); font-weight: 600;">${esc(f.email)}</a>` : '';
+        const emailLink = f.email ? `<a href="mailto:${esc(f.email)}" class="text-navy fw-semibold">${esc(f.email)}</a>` : '';
 
         item.innerHTML = `
           <button class="faculty-accordion-header" type="button" aria-expanded="false">
             <div class="faculty-header-left">
-              <img src="${esc(f.image)}" alt="${esc(f.name)}" class="faculty-thumb-img" loading="lazy">
+              <img src="${esc(f.image)}" alt="${esc(f.name)}" class="faculty-thumb-img" loading="lazy" decoding="async">
               <div class="faculty-header-title">
                 <span>${esc(f.title || f.name)}</span>
                 ${f.designation ? `<span class="faculty-header-badge ${badgeClass}">${esc(f.designation)}</span>` : ''}
@@ -301,12 +277,12 @@
           <div class="faculty-accordion-body">
             <div class="faculty-profile-split">
               <div class="faculty-profile-left">
-                <img src="${esc(f.image)}" alt="${esc(f.name)}" class="faculty-full-photo" loading="lazy">
+                <img src="${esc(f.image)}" alt="${esc(f.name)}" class="faculty-full-photo" loading="lazy" decoding="async">
                 <div class="faculty-left-name">${esc(f.name)}</div>
                 ${f.designation ? `<div class="faculty-left-desig">${esc(f.designation)}</div>` : ''}
                 ${personalWebBtn}
               </div>
-              <div class="faculty-profile-right table-responsive">
+              <div class="table-responsive">
                 <table class="faculty-detail-table">
                   <tbody>
                     <tr><th scope="row">Name</th><td><strong>${esc(f.name)}</strong></td></tr>
@@ -340,28 +316,30 @@
     function renderGrid(list) {
       gridContainer.innerHTML = '';
       list.forEach(f => {
-        const card = document.createElement('article');
-        card.className = 'faculty-card h-100 shadow-sm';
+        const col = document.createElement('div');
+        col.className = 'col';
         const badgeClass = f.category === 'leadership' ? 'leadership' : '';
         const tags = (f.aoi || '').split(',').map(s => s.trim()).filter(Boolean).slice(0, 4)
           .map(t => `<span class="faculty-domain-tag">${esc(t)}</span>`).join('');
-        card.innerHTML = `
-          ${f.designation ? `<span class="faculty-card-role-badge ${badgeClass}">${esc(f.designation)}</span>` : ''}
-          <div class="faculty-avatar-box">
-            <img src="${esc(f.image)}" alt="${esc(f.name)}" class="faculty-avatar-img" loading="lazy">
-          </div>
-          <h3 class="faculty-card-name">${esc(f.name)}</h3>
-          ${f.designation ? `<div class="faculty-card-desig">${esc(f.designation)}</div>` : ''}
-          ${f.qualification ? `<div class="faculty-card-qual">${esc(f.qualification)}</div>` : ''}
-          ${f.experience ? `<div class="faculty-card-exp"><i class="fa-solid fa-clock" aria-hidden="true"></i> ${esc(f.experience)}</div>` : ''}
-          ${tags ? `<div class="faculty-card-domains">${tags}</div>` : ''}
-          <div class="faculty-card-actions">
-            ${f.email ? `<a href="mailto:${esc(f.email)}" class="faculty-btn-bio"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>` : ''}
-            ${f.personalWebsite ? `<a href="${esc(f.personalWebsite)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Personal Website"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>` : ''}
-            ${f.googleScholar ? `<a href="${esc(f.googleScholar)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Google Scholar"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a>` : ''}
-            ${f.scopus ? `<a href="${esc(f.scopus)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Scopus"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a>` : ''}
-          </div>`;
-        gridContainer.appendChild(card);
+        col.innerHTML = `
+          <article class="faculty-card h-100 shadow-sm">
+            ${f.designation ? `<span class="faculty-card-role-badge ${badgeClass}">${esc(f.designation)}</span>` : ''}
+            <div class="faculty-avatar-box">
+              <img src="${esc(f.image)}" alt="${esc(f.name)}" class="faculty-avatar-img" loading="lazy" decoding="async">
+            </div>
+            <h3 class="faculty-card-name">${esc(f.name)}</h3>
+            ${f.designation ? `<div class="faculty-card-desig">${esc(f.designation)}</div>` : ''}
+            ${f.qualification ? `<div class="faculty-card-qual">${esc(f.qualification)}</div>` : ''}
+            ${f.experience ? `<div class="faculty-card-exp"><i class="fa-solid fa-clock" aria-hidden="true"></i> ${esc(f.experience)}</div>` : ''}
+            ${tags ? `<div class="faculty-card-domains">${tags}</div>` : ''}
+            <div class="faculty-card-actions">
+              ${f.email ? `<a href="mailto:${esc(f.email)}" class="faculty-btn-bio"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>` : ''}
+              ${f.personalWebsite ? `<a href="${esc(f.personalWebsite)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Personal Website"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>` : ''}
+              ${f.googleScholar ? `<a href="${esc(f.googleScholar)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Google Scholar"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a>` : ''}
+              ${f.scopus ? `<a href="${esc(f.scopus)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Scopus"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a>` : ''}
+            </div>
+          </article>`;
+        gridContainer.appendChild(col);
       });
     }
 
@@ -370,28 +348,28 @@
       list.forEach((f, idx) => {
         const tr = document.createElement('tr');
         const icons = [
-          f.personalWebsite ? `<a href="${esc(f.personalWebsite)}" target="_blank" rel="noopener noreferrer" class="faculty-btn-icon" style="width:24px;height:24px;font-size:0.75rem;" title="Personal Website"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>` : '',
-          f.googleScholar ? `<a href="${esc(f.googleScholar)}" target="_blank" rel="noopener noreferrer" class="faculty-btn-icon" style="width:24px;height:24px;font-size:0.75rem;" title="Google Scholar"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a>` : '',
-          f.scopus ? `<a href="${esc(f.scopus)}" target="_blank" rel="noopener noreferrer" class="faculty-btn-icon" style="width:24px;height:24px;font-size:0.75rem;" title="Scopus"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a>` : ''
+          f.personalWebsite ? `<a href="${esc(f.personalWebsite)}" target="_blank" rel="noopener noreferrer" class="faculty-btn-icon faculty-btn-icon-sm" title="Personal Website"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>` : '',
+          f.googleScholar ? `<a href="${esc(f.googleScholar)}" target="_blank" rel="noopener noreferrer" class="faculty-btn-icon faculty-btn-icon-sm" title="Google Scholar"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a>` : '',
+          f.scopus ? `<a href="${esc(f.scopus)}" target="_blank" rel="noopener noreferrer" class="faculty-btn-icon faculty-btn-icon-sm" title="Scopus"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a>` : ''
         ].join(' ');
         tr.innerHTML = `
-          <td style="text-align: center; font-weight: 700; color: var(--pccoe-navy);">${idx + 1}</td>
+          <th scope="row" class="text-center fw-bold text-navy">${idx + 1}</th>
           <td>
             <div class="table-faculty-cell">
-              <img src="${esc(f.image)}" alt="${esc(f.name)}" class="table-faculty-avatar" loading="lazy">
+              <img src="${esc(f.image)}" alt="${esc(f.name)}" class="table-faculty-avatar" loading="lazy" decoding="async">
               <div>
                 <div class="table-faculty-name">${esc(f.name)}</div>
-                ${f.email ? `<div class="table-faculty-role"><a href="mailto:${esc(f.email)}" style="color:inherit;">${esc(f.email)}</a></div>` : ''}
+                ${f.email ? `<div class="table-faculty-role"><a href="mailto:${esc(f.email)}" class="text-reset">${esc(f.email)}</a></div>` : ''}
               </div>
             </div>
           </td>
           <td><strong>${esc(f.designation)}</strong></td>
-          <td><span style="font-size: 0.8rem; color: var(--text-secondary);">${esc(f.qualification)}</span></td>
-          <td style="font-weight: 600; color: var(--pccoe-gold-dark);">${esc(f.experience)}</td>
-          <td style="font-size: 0.8rem; color: var(--text-secondary); max-width: 250px;">${esc(f.aoi)}</td>
-          <td style="text-align: center; white-space: nowrap;">
-            <div style="display: flex; gap: 4px; justify-content: center;">
-              ${f.email ? `<a href="mailto:${esc(f.email)}" class="faculty-btn-icon" style="width:24px;height:24px;font-size:0.75rem;" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>` : ''}
+          <td><span class="small text-secondary">${esc(f.qualification)}</span></td>
+          <td class="fw-semibold text-gold-dark">${esc(f.experience)}</td>
+          <td class="small text-secondary mw-250">${esc(f.aoi)}</td>
+          <td class="text-center text-nowrap">
+            <div class="d-flex gap-1 justify-content-center">
+              ${f.email ? `<a href="mailto:${esc(f.email)}" class="faculty-btn-icon faculty-btn-icon-sm" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>` : ''}
               ${icons}
             </div>
           </td>`;
@@ -407,17 +385,17 @@
       });
       if (visibleCountEl) visibleCountEl.textContent = filtered.length;
       if (filtered.length === 0) {
-        emptyAlert.style.display = 'block';
-        accordionContainer.style.display = 'none';
-        gridContainer.style.display = 'none';
-        tableWrap.style.display = 'none';
+        emptyAlert.classList.remove('d-none');
+        accordionContainer.classList.add('d-none');
+        gridContainer.classList.add('d-none');
+        tableWrap.classList.add('d-none');
       } else {
-        emptyAlert.style.display = 'none';
-        accordionContainer.style.display = currentView === 'accordion' ? 'flex' : 'none';
-        gridContainer.style.display = currentView === 'grid' ? 'grid' : 'none';
-        tableWrap.style.display = currentView === 'table' ? 'block' : 'none';
+        emptyAlert.classList.add('d-none');
+        accordionContainer.classList.toggle('d-none', currentView !== 'accordion');
+        gridContainer.classList.toggle('d-none', currentView !== 'grid');
+        tableWrap.classList.toggle('d-none', currentView !== 'table');
       }
-      resetFiltersBtn.style.display = (activeCategory !== 'all' || searchText !== '') ? 'inline-flex' : 'none';
+      resetFiltersBtn.classList.toggle('d-none', activeCategory === 'all' && searchText === '');
       renderAccordion(filtered);
       renderGrid(filtered);
       renderTable(filtered);
@@ -446,21 +424,21 @@
 
     searchInput.addEventListener('input', () => {
       searchText = searchInput.value.toLowerCase().trim();
-      clearSearchBtn.style.display = searchText ? 'block' : 'none';
+      clearSearchBtn.classList.toggle('d-none', !searchText);
       applyFilter();
     });
 
     clearSearchBtn.addEventListener('click', () => {
       searchInput.value = '';
       searchText = '';
-      clearSearchBtn.style.display = 'none';
+      clearSearchBtn.classList.add('d-none');
       applyFilter();
     });
 
     resetFiltersBtn.addEventListener('click', () => {
       searchInput.value = '';
       searchText = '';
-      clearSearchBtn.style.display = 'none';
+      clearSearchBtn.classList.add('d-none');
       activeCategory = 'all';
       categoryPills.forEach(p => p.classList.toggle('active', p.dataset.category === 'all'));
       applyFilter();
@@ -483,5 +461,7 @@
     applyFilter();
   });
   </script>
-</body>
-</html>
+HTML;
+
+include __DIR__ . '/partials/footer.php';
+?>

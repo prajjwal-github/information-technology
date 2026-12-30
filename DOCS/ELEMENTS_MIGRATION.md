@@ -14,13 +14,13 @@
 |---|---|---|---|---|---|
 | 1 | `index.php` | Batch 1 | Home Page (Hero, Metrics, Overview, Testimonials, Events) | `#01, #02, #03, #04, #05, #07, #08, #12, #13, #14, #15, #16, #17, #20, #22, #29, #31, #34` (+ `mca-new` `#02` notice feed) | Done |
 | 2 | `notices.php` | Batch 1 | Notices & Announcements Archive | `#01, #02, #03, #05, #06, #07, #08, #12, #17, #25, #29` (+ `mca-new` `#02` notice feed) | Done |
-| 3 | `about.php` | Batch 2 | Department Overview & Establishment Table | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #24, #29` | Pending |
-| 4 | `vision-mission.php` | Batch 2 | Vision & Mission Statements | `#01, #02, #03, #05, #06, #07, #08, #17, #23, #29, #35` | Pending |
-| 5 | `hod.php` | Batch 2 | Head of Department Desk | `#01, #02, #03, #05, #06, #07, #08, #17, #18, #29, #32` | Pending |
-| 6 | `pso.php` | Batch 2 | PEOs, POs & PSOs | `#01, #02, #03, #05, #06, #07, #08, #17, #23, #29` | Pending |
-| 7 | `bos.php` | Batch 2 | Board of Studies Composition & Minutes | `#01, #02, #03, #05, #06, #07, #08, #10, #12, #17, #25, #29, #32` | Pending |
-| 8 | `faculty-profile.php` | Batch 3 | Interactive Faculty Directory (25 records, 3 views) | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #11, #14, #17, #25, #27, #29, #31` | Pending |
-| 9 | `admin-staff-profile.php` | Batch 3 | Admin & Lab Support Staff Directory (9 records) | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #27, #29` | Pending |
+| 3 | `about.php` | Batch 2 | Department Overview & Establishment Table | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #24, #29` | Done |
+| 4 | `vision-mission.php` | Batch 2 | Vision & Mission Statements | `#01, #02, #03, #05, #06, #07, #08, #17, #23, #29, #35` | Done |
+| 5 | `hod.php` | Batch 2 | Head of Department Desk | `#01, #02, #03, #05, #06, #07, #08, #17, #18, #29, #32` | Done |
+| 6 | `pso.php` | Batch 2 | PEOs, POs & PSOs | `#01, #02, #03, #05, #06, #07, #08, #17, #23, #29` | Done |
+| 7 | `bos.php` | Batch 2 | Board of Studies Composition & Minutes | `#01, #02, #03, #05, #06, #07, #08, #10, #12, #17, #25, #29, #32` | Done |
+| 8 | `faculty-profile.php` | Batch 3 | Interactive Faculty Directory (25 records, 3 views) | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #11, #14, #17, #25, #27, #29, #31` | Done |
+| 9 | `admin-staff-profile.php` | Batch 3 | Admin & Lab Support Staff Directory (9 records) | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #27, #29` | Done |
 | 10 | `b-tech-it.php` | Batch 4 | B.Tech Program & Academic Coordinators | `#01, #02, #03, #05, #06, #07, #08, #10, #11, #17, #24, #29` | Pending |
 | 11 | `m-tech-it.php` | Batch 4 | M.Tech (AI & DS) Program, Coordinators, Placements & Activities | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #11, #12, #16, #17, #21, #24, #29, #34` | Pending |
 | 12 | `btechsyllabus.php` | Batch 4 | Autonomous Syllabus & Credit Links | `#01, #02, #03, #05, #06, #07, #08, #10, #12, #17, #25, #29` | Pending |
