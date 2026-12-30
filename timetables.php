@@ -1,112 +1,86 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="view-transition" content="same-origin">
-  <title>Timetable | PCCOE Information Technology</title>
-  <meta name="description" content="Timetable - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#035a91">
-  <link rel="icon" type="image/png" href="assets/images/common/logo/favicon-32x32.png">
+<?php
+$pageTitle = 'Timetable | PCCOE Information Technology';
+$pageDescription = 'Timetable - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$bannerTitle = 'Timetable';
+$breadcrumbs = ['Academics', 'Timetable'];
+$sidebarSection = 'academics';
 
-  <!-- Fonts and icons -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+include __DIR__ . '/partials/head.php';
+include __DIR__ . '/partials/header.php';
+include __DIR__ . '/partials/spotlight.php';
+include __DIR__ . '/partials/page-banner.php';
 
-  <!-- Bootstrap 5 -->
-  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
-
-  <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
-
-  <!-- Shared Site Header & Navigation -->
-  <div data-pccoe-header></div>
-
-  <!-- Page Header Banner -->
-  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
-    <div class="container">
-      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
-        <a href="index.php"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span>Academics</span>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span class="current-page">Timetable</span>
-      </nav>
-      <h1 class="page-title">Timetable</h1>
-      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
-    </div>
-  </section>
+$timetables = [
+    'A.Y. 2026-27, Sem-1' => [
+        ['BTech. Second Year, Div A', 'assets/pdf/btech-second-year-div-a-2026-27-sem1.pdf'],
+        ['BTech. Second Year, Div B', 'assets/pdf/btech-second-year-div-b-2026-27-sem1.pdf'],
+        ['BTech. Third Year, Div A', 'assets/pdf/btech-third-year-div-a-2026-27-sem1.pdf'],
+        ['BTech. Third Year, Div B', 'assets/pdf/btech-third-year-div-b-2026-27-sem1.pdf'],
+        ['BTech. Final Year, Div A', 'assets/pdf/btech-final-year-div-a-2026-27-sem1.pdf'],
+        ['BTech. Final Year, Div B', 'assets/pdf/btech-final-year-div-b-2026-27-sem1.pdf'],
+    ],
+    'A.Y. 2025-26, Sem-2' => [
+        ['BTech. Second Year, Div A', 'assets/pdf/btech-second-year-div-a-2025-26-sem2.pdf'],
+        ['BTech. Second Year, Div B', 'assets/pdf/btech-second-year-div-b-2025-26-sem2.pdf'],
+        ['BTech. Third Year, Div A', 'assets/pdf/btech-third-year-div-a-2025-26-sem2.pdf'],
+        ['BTech. Third Year, Div B', 'assets/pdf/btech-third-year-div-b-2025-26-sem2.pdf'],
+    ],
+    'A.Y. 2025-26, Sem-1' => [
+        ['BTech. Second Year, Div A', 'assets/pdf/btech-second-year-div-a.pdf'],
+        ['BTech. Second Year, Div B', 'assets/pdf/btech-second-year-div-b.pdf'],
+        ['BTech. Third Year, Div A', 'assets/pdf/btech-third-year-div-a.pdf'],
+        ['BTech. Third Year, Div B', 'assets/pdf/btech-third-year-div-b.pdf'],
+        ['BTech. Final Year, Div A', 'assets/pdf/btech-final-year-div-a.pdf'],
+        ['BTech. Final Year, Div B', 'assets/pdf/btech-final-year-div-b.pdf'],
+    ],
+];
+?>
 
   <!-- Main Content with Sidebar -->
-  <main class="container py-4" id="main-content">
+  <div class="container py-4">
     <div class="row g-4">
 
-      <aside class="col-lg-3 col-md-4" aria-label="Academics Navigation">
-        <div>
-          <div data-pccoe-sidebar="academics"></div>
-          <div data-pccoe-video></div>
-        </div>
+      <aside class="col-lg-3 col-md-4 sidebar-wrapper" aria-label="Academics Navigation">
+        <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
       <!-- ===== PAGE CONTENT START ===== -->
-      <div class="col-lg-9 col-md-8">
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
-<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
-<b>TimeTable</b>
-</h2><br>
-<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
-<b>A.Y. 2026-27, Sem-1</b>
-</h2>
-<div class="card-body">
-<div class="row g-3">
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-second-year-div-a-2026-27-sem1.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Second Year, Div A</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-second-year-div-b-2026-27-sem1.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Second Year, Div B</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-third-year-div-a-2026-27-sem1.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Third Year, Div A</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-third-year-div-b-2026-27-sem1.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Third Year, Div B</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-final-year-div-a-2026-27-sem1.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Final Year, Div A</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-final-year-div-b-2026-27-sem1.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Final Year, Div B</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-</div>
-</div>
-<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
-<b>A.Y. 2025-26, Sem-2</b>
-</h2>
-<div class="card-body">
-<div class="row g-3">
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-second-year-div-a-2025-26-sem2.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Second Year, Div A</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-second-year-div-b-2025-26-sem2.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Second Year, Div B</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-third-year-div-a-2025-26-sem2.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Third Year, Div A</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-third-year-div-b-2025-26-sem2.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Third Year, Div B</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-</div>
-</div>
-<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
-<b>A.Y. 2025-26, Sem-1</b>
-</h2>
-<div class="card-body">
-<div class="row g-3">
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-second-year-div-a.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Second Year, Div A</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-second-year-div-b.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Second Year, Div B</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-third-year-div-a.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Third Year, Div A</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-third-year-div-b.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Third Year, Div B</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-final-year-div-a.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Final Year, Div A</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/btech-final-year-div-b.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Final Year, Div B</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-</div>
-</div>
-</div>
-      </div>
+      <main class="col-lg-9 col-md-8 main-content-stream" id="main-content">
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title"><i class="fa-solid fa-table-cells" aria-hidden="true"></i> TimeTable</h2>
+          </div>
+          <div class="content-card-body">
+            <?php
+            $lastTermKey = array_key_last($timetables);
+            foreach ($timetables as $termLabel => $docs):
+                $marginClass = ($termLabel === $lastTermKey) ? 'mb-0' : 'mb-4';
+            ?>
+              <div class="<?= $marginClass ?>">
+                <h3 class="h6 fw-bold text-navy-dark mb-3 pb-2 border-bottom">
+                  <i class="fa-solid fa-calendar-week text-primary me-2" aria-hidden="true"></i> <?= pccoe_e($termLabel) ?>
+                </h3>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+                  <?php foreach ($docs as [$docTitle, $docHref]): ?>
+                    <div class="col">
+                      <a class="pdf-card h-100" href="<?= pccoe_e($docHref) ?>" target="_blank" rel="noopener noreferrer">
+                        <div class="pdf-card-left">
+                          <span class="pdf-icon"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></span>
+                          <span class="pdf-title"><?= pccoe_e($docTitle) ?></span>
+                        </div>
+                        <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                      </a>
+                    </div>
+                  <?php endforeach; ?>
+                </div>
+              </div>
+            <?php endforeach; ?>
+          </div>
+        </section>
+      </main>
       <!-- ===== PAGE CONTENT END ===== -->
 
     </div>
-  </main>
+  </div>
 
-  <!-- Shared Master Footer & Back to Top -->
-  <div data-pccoe-footer></div>
-
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/site-components.js"></script>
-  <script src="assets/js/main.js"></script>
-</body>
-</html>
+<?php include __DIR__ . '/partials/footer.php'; ?>

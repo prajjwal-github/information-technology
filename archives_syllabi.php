@@ -1,225 +1,79 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="view-transition" content="same-origin">
-  <title>Syllabi Archives | PCCOE Information Technology</title>
-  <meta name="description" content="Syllabi Archives - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#035a91">
-  <link rel="icon" type="image/png" href="assets/images/common/logo/favicon-32x32.png">
+<?php
+$pageTitle = 'Syllabi Archives | PCCOE Information Technology';
+$pageDescription = 'Syllabi Archives - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$bannerTitle = 'Syllabi Archives';
+$breadcrumbs = ['Academics', 'Syllabi Archives'];
+$sidebarSection = 'academics';
 
-  <!-- Fonts and icons -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+include __DIR__ . '/partials/head.php';
+include __DIR__ . '/partials/header.php';
+include __DIR__ . '/partials/spotlight.php';
+include __DIR__ . '/partials/page-banner.php';
 
-  <!-- Bootstrap 5 -->
-  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
-
-  <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
-
-  <!-- Shared Site Header & Navigation -->
-  <div data-pccoe-header></div>
-
-  <!-- Page Header Banner -->
-  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
-    <div class="container">
-      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
-        <a href="index.php"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span>Academics</span>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span class="current-page">Syllabi Archives</span>
-      </nav>
-      <h1 class="page-title">Syllabi Archives</h1>
-      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
-    </div>
-  </section>
+$archiveYears = [
+    'Syllabi 2024/25' => [
+        ['SY BTech IT cycle2 v1', 'assets/pdf/sy-btech-it-cycle2-v1.pdf'],
+        ['TY Btech IT cycle1 v3', 'assets/pdf/ty-btech-it-cycle1-v3.pdf'],
+        ['Final Year B.Tech IT cycle1 v2', 'assets/pdf/final-year-b-tech-it-cycle1-v2.pdf'],
+        ['Honor in Blockchain Technology cycle1 v2', 'assets/pdf/honor-in-blockchain-technology-cycle1-v2.pdf'],
+        ['Minor in Software Development cycle1 v2', 'assets/pdf/minor-in-software-development-cycle1-v2.pdf'],
+    ],
+    'Syllabi 2023/24' => [
+        ['BTech. Second Year(version 3)', 'assets/pdf/SY-B.Tech-Information-Technology.pdf'],
+        ['BTech. Third Year(version 2)', 'assets/pdf/TY-B.Tech-IT-Engineering.pdf'],
+        ['BTech. Final Year(version 1)', 'assets/pdf/Final-Year-B.Tech-IT-Engineering.pdf'],
+        ['Honors - BLockchain', 'assets/pdf/Honors_Blockchain_Technology_IT-Comp-E_TC(offered-by-IT).pdf'],
+        ['Minor - Software Development', 'assets/pdf/Minor_Software_Development_Civil-Mech-E_TC(Offered-by-IT).pdf'],
+        ['Amendment', 'assets/pdf/amendment-2023-2024.pdf'],
+    ],
+    'Syllabi 2022/23' => [
+        ['BTech. Second Year(version 2)', 'assets/pdf/2022-23sy.pdf'],
+        ['BTech. Third Year(version 1)', 'assets/pdf/2022-23ty.pdf'],
+        ['Honors & Minors(version 1)', 'assets/pdf/honors-and-minors-version1.pdf'],
+    ],
+    'Syllabi 2021/22' => [
+        ['BTech. Second Year(version 1)', 'assets/pdf/2021-22sy.pdf'],
+    ],
+];
+?>
 
   <!-- Main Content with Sidebar -->
-  <main class="container py-4" id="main-content">
+  <div class="container py-4">
     <div class="row g-4">
 
-      <aside class="col-lg-3 col-md-4" aria-label="Academics Navigation">
-        <div>
-          <div data-pccoe-sidebar="academics"></div>
-          <div data-pccoe-video></div>
-        </div>
+      <aside class="col-lg-3 col-md-4 sidebar-wrapper" aria-label="Academics Navigation">
+        <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
       <!-- ===== PAGE CONTENT START ===== -->
-      <div class="col-lg-9 col-md-8">
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
-
-                        <h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>Syllabi 2024/25</b></h2>
-
-                        <div class="card-body">
-
-                            <div class="row g-3">
-
-                                <div class="card-body">
-
-                                    <div class="row g-3">
-
-                                        <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/sy-btech-it-cycle2-v1.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> SY BTech IT cycle2 v1</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                        <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/ty-btech-it-cycle1-v3.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> TY Btech IT cycle1 v3</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                        
-
-                                        <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/final-year-b-tech-it-cycle1-v2.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> Final Year B.Tech IT cycle1 v2 </b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                        <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/honor-in-blockchain-technology-cycle1-v2.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> Honor in Blockchain Technology cycle1 v2</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                        <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/minor-in-software-development-cycle1-v2.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> Minor in Software Development cycle1 v2</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                      
-
-                                    </div>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    
-
-                    <div class="card shadow-sm border-0 mb-4 overflow-hidden">
-
-                        <h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>Syllabi 2023/24</b></h2>
-
-                        <div class="card-body">
-
-                            <div class="row g-3">
-
-                                <div class="card-body">
-
-                                    <div class="row g-3">
-
-                                        <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/SY-B.Tech-Information-Technology.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Second Year(version 3)</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                        <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/TY-B.Tech-IT-Engineering.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Third Year(version 2)</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                        
-
-                                        <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/Final-Year-B.Tech-IT-Engineering.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Final Year(version 1)</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                        <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/Honors_Blockchain_Technology_IT-Comp-E_TC(offered-by-IT).pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> Honors - BLockchain</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                        <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/Minor_Software_Development_Civil-Mech-E_TC(Offered-by-IT).pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> Minor - Software Development</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                       <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/amendment-2023-2024.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> Amendment</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                    </div>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-
-                    
-
-                    <div class="card shadow-sm border-0 mb-4 overflow-hidden">
-
-                        <h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>Syllabi 2022/23</b></h2>
-
-                        <div class="card-body">
-
-                            <div class="row g-3">
-
-                                <div class="card-body">
-
-                                    <div class="row g-3">
-
-                                       <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/2022-23sy.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Second Year(version 2)</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                        <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/2022-23ty.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Third Year(version 1)</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                        <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/honors-and-minors-version1.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> Honors & Minors(version 1)</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                        
-
-                                        
-
-                                        
-
-                                        
-
-                                        
-
-                                    </div>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-
-                    
-
-                    <div class="card shadow-sm border-0 mb-4 overflow-hidden">
-
-                        <h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6"><b>Syllabi 2021/22</b></h2>
-
-                        <div class="card-body">
-
-                            <div class="row g-3">
-
-                                <div class="card-body">
-
-                                    <div class="row g-3">
-
-                                       <div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/2021-22sy.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> BTech. Second Year(version 1)</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-
-                                       
-
-                                        
-
-                                        
-
-                                        
-
-                                        
-
-                                        
-
-                                    </div>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-      </div>
+      <main class="col-lg-9 col-md-8 main-content-stream" id="main-content">
+        <?php foreach ($archiveYears as $yearTitle => $docs): ?>
+          <section class="content-card">
+            <div class="content-card-header">
+              <h2 class="content-card-title"><i class="fa-solid fa-box-archive" aria-hidden="true"></i> <?= pccoe_e($yearTitle) ?></h2>
+              <span class="content-card-badge"><?= count($docs) ?> PDF<?= count($docs) === 1 ? '' : 's' ?></span>
+            </div>
+            <div class="content-card-body">
+              <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+                <?php foreach ($docs as [$docTitle, $docHref]): ?>
+                  <div class="col">
+                    <a class="pdf-card h-100" href="<?= pccoe_e($docHref) ?>" target="_blank" rel="noopener noreferrer">
+                      <div class="pdf-card-left">
+                        <span class="pdf-icon"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></span>
+                        <span class="pdf-title"><?= pccoe_e($docTitle) ?></span>
+                      </div>
+                      <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                  </div>
+                <?php endforeach; ?>
+              </div>
+            </div>
+          </section>
+        <?php endforeach; ?>
+      </main>
       <!-- ===== PAGE CONTENT END ===== -->
 
     </div>
-  </main>
+  </div>
 
-  <!-- Shared Master Footer & Back to Top -->
-  <div data-pccoe-footer></div>
-
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/site-components.js"></script>
-  <script src="assets/js/main.js"></script>
-</body>
-</html>
+<?php include __DIR__ . '/partials/footer.php'; ?>

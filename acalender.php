@@ -1,85 +1,60 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="view-transition" content="same-origin">
-  <title>Academic Calender | PCCOE Information Technology</title>
-  <meta name="description" content="Academic Calender - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.">
-  <meta name="theme-color" content="#035a91">
-  <link rel="icon" type="image/png" href="assets/images/common/logo/favicon-32x32.png">
+<?php
+$pageTitle = 'Academic Calender | PCCOE Information Technology';
+$pageDescription = 'Academic Calender - Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.';
+$bannerTitle = 'Academic Calender';
+$breadcrumbs = ['Academics', 'Academic Calender'];
+$sidebarSection = 'academics';
 
-  <!-- Fonts and icons -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+include __DIR__ . '/partials/head.php';
+include __DIR__ . '/partials/header.php';
+include __DIR__ . '/partials/spotlight.php';
+include __DIR__ . '/partials/page-banner.php';
 
-  <!-- Bootstrap 5 -->
-  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
-
-  <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
-
-  <!-- Shared Site Header & Navigation -->
-  <div data-pccoe-header></div>
-
-  <!-- Page Header Banner -->
-  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
-    <div class="container">
-      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
-        <a href="index.php"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span>Academics</span>
-        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        <span class="current-page">Academic Calender</span>
-      </nav>
-      <h1 class="page-title">Academic Calender</h1>
-      <p class="page-subtitle">Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
-    </div>
-  </section>
+$calendars = [
+    ['B.Tech. 2026-27, Sem-I', 'assets/pdf/ac-btech-2026-27-sem-i.pdf'],
+    ['B.Tech. 2025-26, Sem-II', 'assets/pdf/ac-b-tech-2025-26-sem-ii.pdf'],
+    ['B.Tech. 2025-26, Sem-I', 'assets/pdf/ac-b-tech-2025-26-sem-i.pdf'],
+    ['B.Tech. 2024-25, Sem-II', 'assets/pdf/ac-b-tech-2024-25-sem-ii.pdf'],
+    ['B.Tech. 2024-25, Sem-I', 'assets/pdf/event-calender-of-the-department-2024-25-sem-i.pdf'],
+    ['Btech. 2023-24', 'assets/pdf/event-calender-of-the-department-2023-24-sem-i.pdf'],
+];
+?>
 
   <!-- Main Content with Sidebar -->
-  <main class="container py-4" id="main-content">
+  <div class="container py-4">
     <div class="row g-4">
 
-      <aside class="col-lg-3 col-md-4" aria-label="Academics Navigation">
-        <div>
-          <div data-pccoe-sidebar="academics"></div>
-          <div data-pccoe-video></div>
-        </div>
+      <aside class="col-lg-3 col-md-4 sidebar-wrapper" aria-label="Academics Navigation">
+        <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
       <!-- ===== PAGE CONTENT START ===== -->
-      <div class="col-lg-9 col-md-8">
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
-<h2 class="card-header text-uppercase bg-info text-white py-3 px-4 m-0 h6">
-<b>Academic Calendar</b>
-</h2>
-<div class="card-body">
-<div class="row g-3">
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/ac-btech-2026-27-sem-i.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> B.Tech. 2026-27, Sem-I</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/ac-b-tech-2025-26-sem-ii.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> B.Tech. 2025-26, Sem-II</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/ac-b-tech-2025-26-sem-i.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> B.Tech. 2025-26, Sem-I</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/ac-b-tech-2024-25-sem-ii.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> B.Tech. 2024-25, Sem-II</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/event-calender-of-the-department-2024-25-sem-i.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> B.Tech. 2024-25, Sem-I</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-<div class="col-md-4 col-sm-6"><a class="pdf-card h-100" href="assets/pdf/event-calender-of-the-department-2023-24-sem-i.pdf" target="_blank" rel="noopener noreferrer"><div class="pdf-card-left"><div class="pdf-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><div class="pdf-info"><span class="pdf-title"><b> Btech. 2023-24</b></span></div></div><span class="pdf-download-btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a></div>
-</div>
-</div>
-</div>
-      </div>
+      <main class="col-lg-9 col-md-8 main-content-stream" id="main-content">
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Academic Calendar</h2>
+            <span class="content-card-badge">6 PDFs</span>
+          </div>
+          <div class="content-card-body">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+              <?php foreach ($calendars as [$calTitle, $calHref]): ?>
+                <div class="col">
+                  <a class="pdf-card h-100" href="<?= pccoe_e($calHref) ?>" target="_blank" rel="noopener noreferrer">
+                    <div class="pdf-card-left">
+                      <span class="pdf-icon"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></span>
+                      <span class="pdf-title"><?= pccoe_e($calTitle) ?></span>
+                    </div>
+                    <span class="pdf-download-btn" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                  </a>
+                </div>
+              <?php endforeach; ?>
+            </div>
+          </div>
+        </section>
+      </main>
       <!-- ===== PAGE CONTENT END ===== -->
 
     </div>
-  </main>
+  </div>
 
-  <!-- Shared Master Footer & Back to Top -->
-  <div data-pccoe-footer></div>
-
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/site-components.js"></script>
-  <script src="assets/js/main.js"></script>
-</body>
-</html>
+<?php include __DIR__ . '/partials/footer.php'; ?>

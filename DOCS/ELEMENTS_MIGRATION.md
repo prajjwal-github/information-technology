@@ -21,12 +21,12 @@
 | 7 | `bos.php` | Batch 2 | Board of Studies Composition & Minutes | `#01, #02, #03, #05, #06, #07, #08, #10, #12, #17, #25, #29, #32` | Done |
 | 8 | `faculty-profile.php` | Batch 3 | Interactive Faculty Directory (25 records, 3 views) | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #11, #14, #17, #25, #27, #29, #31` | Done |
 | 9 | `admin-staff-profile.php` | Batch 3 | Admin & Lab Support Staff Directory (9 records) | `#01, #02, #03, #05, #06, #07, #08, #10, #17, #25, #27, #29` | Done |
-| 10 | `b-tech-it.php` | Batch 4 | B.Tech Program & Academic Coordinators | `#01, #02, #03, #05, #06, #07, #08, #10, #11, #17, #24, #29` | Pending |
-| 11 | `m-tech-it.php` | Batch 4 | M.Tech (AI & DS) Program, Coordinators, Placements & Activities | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #11, #12, #16, #17, #21, #24, #29, #34` | Pending |
-| 12 | `btechsyllabus.php` | Batch 4 | Autonomous Syllabus & Credit Links | `#01, #02, #03, #05, #06, #07, #08, #10, #12, #17, #25, #29` | Pending |
-| 13 | `archives_syllabi.php` | Batch 4 | Previous Years Syllabi Archive | `#01, #02, #03, #05, #06, #07, #08, #12, #17, #25, #29` | Pending |
-| 14 | `timetables.php` | Batch 4 | Academic Timetables (PDF Archive) | `#01, #02, #03, #05, #06, #07, #08, #12, #17, #25, #29` | Pending |
-| 15 | `acalender.php` | Batch 4 | Academic Calendar (PDF Downloads) | `#01, #02, #03, #05, #06, #07, #08, #12, #17, #25, #29` | Pending |
+| 10 | `b-tech-it.php` | Batch 4 | B.Tech Program & Academic Coordinators | `#01, #02, #03, #05, #06, #07, #08, #10, #11, #17, #24, #29` | Done |
+| 11 | `m-tech-it.php` | Batch 4 | M.Tech (AI & DS) Program, Coordinators, Placements & Activities | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #11, #12, #16, #17, #21, #24, #29, #34` | Done |
+| 12 | `btechsyllabus.php` | Batch 4 | Autonomous Syllabus & Credit Links | `#01, #02, #03, #05, #06, #07, #08, #10, #12, #17, #25, #29` | Done |
+| 13 | `archives_syllabi.php` | Batch 4 | Previous Years Syllabi Archive | `#01, #02, #03, #05, #06, #07, #08, #12, #17, #25, #29` | Done |
+| 14 | `timetables.php` | Batch 4 | Academic Timetables (PDF Archive) | `#01, #02, #03, #05, #06, #07, #08, #12, #17, #25, #29` | Done |
+| 15 | `acalender.php` | Batch 4 | Academic Calendar (PDF Downloads) | `#01, #02, #03, #05, #06, #07, #08, #12, #17, #25, #29` | Done |
 | 16 | `research-coordinator-desk.php` | Batch 5 | Research Coordinator Profile & Message | `#01, #02, #03, #05, #06, #07, #08, #17, #18, #29` | Pending |
 | 17 | `research-area-sigs.php` | Batch 5 | Special Interest Groups (SIGs) & Coordinator | `#01, #02, #03, #05, #06, #07, #08, #17, #18, #22, #29` | Pending |
 | 18 | `patents-and-copyrights.php` | Batch 5 | IPR, Patents & Copyrights (Stats, Gallery & Tables) | `#01, #02, #03, #05, #06, #07, #08, #09, #10, #12, #14, #16, #17, #29, #34` | Pending |
