@@ -50,13 +50,13 @@
 | 36 | `itsa.php` | Batch 6 | IT Student Association & Chapters Hub | `#01, #02, #03, #05, #06, #07, #08, #13, #17, #22, #29, #31` | Done |
 | 37 | `itsa-event.php` | Batch 6 | ITSA Coordinators, Core Team & Event Reports | `#01, #02, #03, #05, #06, #07, #08, #09, #11, #12, #16, #17, #29, #34` | Done |
 | 38 | `codechef-core-team.php` | Batch 6 | CodeChef Chapter Core Team & Events | `#01, #02, #03, #05, #06, #07, #08, #11, #16, #17, #29, #34` | Done |
-| 39 | `gdgc-core-team.php` | Batch 6 | GDGC Core Team & Chapter Events | `#01, #02, #03, #05, #06, #07, #08, #11, #16, #17, #29, #34` | Pending |
-| 40 | `ieee-core-team.php` | Batch 6 | IEEE Core Team & Chapter Events | `#01, #02, #03, #05, #06, #07, #08, #11, #16, #17, #29, #34` | Pending |
-| 41 | `mlsc-core-team.php` | Batch 6 | MLSC Core Team & Chapter Events | `#01, #02, #03, #05, #06, #07, #08, #11, #16, #17, #29, #34` | Pending |
-| 42 | `nss-and-isr.php` | Batch 6 | NSS & Institutional Social Responsibility | `#01, #02, #03, #05, #06, #07, #08, #17, #24, #28, #29, #34` | Pending |
-| 43 | `higher-studies.php` | Batch 6 | Higher Studies Cell Features, Events & Student Records | `#01, #02, #03, #05, #06, #07, #08, #10, #16, #17, #24, #29, #34` | Pending |
-| 44 | `higher-study-cell-events.php` | Batch 6 | Higher Study Cell Event Reports | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Pending |
-| 45 | `stud-activities.php` | Batch 6 | Student Activities Archive | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Pending |
+| 39 | `gdgc-core-team.php` | Batch 6 | GDGC Core Team & Chapter Events | `#01, #02, #03, #05, #06, #07, #08, #11, #16, #17, #29, #34` | Done |
+| 40 | `ieee-core-team.php` | Batch 6 | IEEE Core Team & Chapter Events | `#01, #02, #03, #05, #06, #07, #08, #11, #16, #17, #29, #34` | Done |
+| 41 | `mlsc-core-team.php` | Batch 6 | MLSC Core Team & Chapter Events | `#01, #02, #03, #05, #06, #07, #08, #11, #16, #17, #29, #34` | Done |
+| 42 | `nss-and-isr.php` | Batch 6 | NSS & Institutional Social Responsibility | `#01, #02, #03, #05, #06, #07, #08, #17, #24, #28, #29, #34` | Done |
+| 43 | `higher-studies.php` | Batch 6 | Higher Studies Cell Features, Events & Student Records | `#01, #02, #03, #05, #06, #07, #08, #10, #16, #17, #24, #29, #34` | Done |
+| 44 | `higher-study-cell-events.php` | Batch 6 | Higher Study Cell Event Reports | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Done |
+| 45 | `stud-activities.php` | Batch 6 | Student Activities Archive | `#01, #02, #03, #05, #06, #07, #08, #09, #16, #17, #29, #34` | Done |
 | 46 | `placements.php` | Batch 7 | Placements, III Coordinator, Graphs & Recruiters | `#01, #02, #03, #05, #06, #07, #08, #12, #16, #17, #18, #21, #29, #34` | Pending |
 | 47 | `internships.php` | Batch 7 | Student Internships, Recruiters & Placement Report PDFs | `#01, #02, #03, #05, #06, #07, #08, #10, #12, #16, #17, #21, #29, #34` | Pending |
 | 48 | `alumini.php` | Batch 7 | Alumni Association, Felicitation, Feedback Videos & Profiles | `#01, #02, #03, #05, #06, #07, #08, #16, #17, #20, #29, #30, #31, #34` | Pending |
