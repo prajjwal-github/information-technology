@@ -1,0 +1,37 @@
+<!-- =========================================================================
+     Element: Contact & Enquiry Form Controls [common]
+     Used In: ENTC • AI&ML • MCA
+     Stylesheet: elements/css/pccoe-elements.css
+     ========================================================================= -->
+<!-- Common: Contact & Enquiry Form -->
+<form class="row g-3 p-3 border rounded-3 bg-white" onsubmit="return false;">
+  <div class="col-md-6">
+    <label for="elemFormName" class="form-label fw-semibold small">Full Name</label>
+    <input type="text" class="form-control" id="elemFormName" placeholder="Enter your name" required>
+  </div>
+  <div class="col-md-6">
+    <label for="elemFormEmail" class="form-label fw-semibold small">Email Address</label>
+    <input type="email" class="form-control" id="elemFormEmail" placeholder="name@example.com" required>
+  </div>
+  <div class="col-md-6">
+    <label for="elemFormTopic" class="form-label fw-semibold small">Enquiry Type</label>
+    <select id="elemFormTopic" class="form-select">
+      <option selected>Admissions &amp; Academics</option>
+      <option>Placements &amp; Internships</option>
+      <option>Research &amp; Consultancy</option>
+    </select>
+  </div>
+  <div class="col-md-6">
+    <label for="elemFormPhone" class="form-label fw-semibold small">Contact Number</label>
+    <input type="tel" class="form-control" id="elemFormPhone" placeholder="+91 98XXXXXXXX">
+  </div>
+  <div class="col-12">
+    <label for="elemFormMsg" class="form-label fw-semibold small">Message</label>
+    <textarea class="form-control" id="elemFormMsg" rows="3" placeholder="Write your message here..."></textarea>
+  </div>
+  <div class="col-12">
+    <button type="submit" class="btn btn-primary fw-semibold px-4">
+      <i class="fa-solid fa-paper-plane me-1" aria-hidden="true"></i> Send Message
+    </button>
+  </div>
+</form>

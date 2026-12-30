@@ -1,0 +1,599 @@
+/* ==========================================================================
+   PCCOE Department of Information Technology — Scoped Stylesheet (it-style.css)
+   Loads AFTER Bootstrap 5.3.3, main.css, and elements.css.
+   Contains ONLY:
+   1. IT shell adjustments preserving the 5 approved UI requirements
+   2. IT-specific page/component classes not defined in main.css or elements.css
+   ========================================================================== */
+
+:root {
+  --shadow-sidebar: 0 1px 4px rgba(4, 40, 71, 0.12);
+}
+
+/* --------------------------------------------------------------------------
+   1. Shell Adjustments (5 Earlier Requirements — scoped overrides on main/elements)
+   -------------------------------------------------------------------------- */
+
+/* Top strip 5 institute social links */
+.top-social-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 6px;
+  padding-left: 10px;
+  border-left: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Req #1: Header Department Pill (+1px) & College Name (-1px) over main.css */
+.college-name {
+  font-size: calc(1.28rem - 1px);
+}
+
+.brand-text-center .dept-title-text,
+.dept-title-text {
+  font-size: calc(clamp(1.15rem, 1.72vw, 1.4rem) + 1px);
+}
+
+@media (max-width: 991.98px) {
+  .college-name {
+    font-size: calc(1.12rem - 1px);
+  }
+  .brand-text-center .dept-title-text,
+  .dept-title-text {
+    font-size: calc(0.94rem + 1px);
+  }
+}
+
+@media (max-width: 768px) {
+  .college-name {
+    font-size: calc(0.98rem - 1px);
+  }
+  .brand-text-center .dept-title-text,
+  .dept-title-text {
+    font-size: calc(0.94rem + 1px);
+  }
+}
+
+@media (max-width: 640px) {
+  .college-name {
+    font-size: calc(0.88rem - 1px);
+  }
+  .brand-text-center .dept-title-text,
+  .dept-title-text {
+    font-size: calc(0.9rem + 1px);
+  }
+}
+
+@media (max-width: 425px) {
+  .college-name {
+    font-size: calc(0.9rem - 1px);
+  }
+  .brand-text-center .dept-title-text,
+  .dept-title-text {
+    font-size: calc(0.86rem + 1px);
+  }
+}
+
+/* Req #3: Bold (700) single-row desktop menu at 1280px, 1366px, and 1536px */
+.nav-link-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+@media (min-width: 1200px) {
+  .site-navigation .nav-list {
+    flex-wrap: nowrap;
+  }
+  .site-navigation .nav-link-btn {
+    font-weight: 700;
+    padding: 0 9px;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .site-navigation .nav-link-btn {
+    font-size: 0.75rem;
+    padding: 0 6px;
+    letter-spacing: 0.015em;
+  }
+}
+
+/* Req #4: Narrower compact breadcrumbs */
+.page-header-banner .breadcrumbs-nav {
+  font-size: 0.75rem;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+/* Req #5: Minimal shadow on all sidebar cards (no hover enlargement) */
+.sidebar-wrapper .sidebar-card,
+.sidebar-wrapper .sidebar-card:hover,
+.sidebar-wrapper .sitemap-sidebar-card,
+.sidebar-wrapper .sitemap-sidebar-card:hover,
+.sidebar-wrapper .card,
+.sidebar-wrapper .card:hover {
+  box-shadow: var(--shadow-sidebar);
+}
+
+/* Footer IT logo and responsive map aspect wrapper */
+.footer-brand-logo-link {
+  display: inline-block;
+  margin-bottom: 14px;
+}
+
+.footer-logo-img {
+  height: 58px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.footer-map-container.ratio {
+  height: auto;
+  max-width: 240px;
+}
+
+/* --------------------------------------------------------------------------
+   2. IT Home & Notices Components
+   -------------------------------------------------------------------------- */
+.hero-slider .slider-arrow-btn.next {
+  right: 18px;
+}
+
+.hero-slider .slider-arrow-btn.prev {
+  left: 18px;
+}
+
+.metrics-section .metric-card.accent-red::before {
+  background: #dc2626;
+}
+
+.metrics-section .metric-card.accent-red .metric-icon-box {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.glance-icon-stage {
+  background: var(--pccoe-navy-wash);
+}
+
+.glance-icon-stage i {
+  font-size: 3.5rem;
+  color: var(--pccoe-navy);
+}
+
+.block-badge,
+.content-card-badge {
+  background: var(--pccoe-gold-soft);
+  color: var(--pccoe-gold-dark);
+  border: 1px solid var(--pccoe-gold-wash);
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.content-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.content-card-body {
+  padding: 20px 22px;
+}
+
+.pillar-mini-card {
+  background: var(--pccoe-navy-wash);
+  border: 1px solid var(--pccoe-navy-subtle);
+  border-radius: var(--radius-md);
+  padding: 18px 12px;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.pillar-mini-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+  border-color: var(--pccoe-gold-primary);
+}
+
+.pillar-mini-card i {
+  font-size: 1.5rem;
+  color: var(--pccoe-navy);
+  margin-bottom: 8px;
+}
+
+/* Notices Sidebar Feed (#mca-new/02 compatible) */
+.notice-feed {
+  display: flex;
+  flex-direction: column;
+}
+
+.notice-scroll {
+  max-height: 290px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.notice-item {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.notice-item:last-child {
+  border-bottom: 0;
+}
+
+.notice-date {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--pccoe-gold-dark);
+  background: var(--pccoe-gold-soft);
+  padding: 1px 7px;
+  border-radius: var(--radius-full);
+  margin-bottom: 4px;
+}
+
+/* Testimonials Carousel & Read More Toggle */
+.testi-quote.is-clamped {
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.testi-toggle-btn {
+  align-self: center;
+  margin-top: 6px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--pccoe-navy);
+  text-decoration: underline;
+  background: none;
+  border: 0;
+  padding: 2px 6px;
+}
+
+.testi-toggle-btn:hover {
+  color: var(--pccoe-gold-dark);
+}
+
+.testi-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.testi-nav-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--pccoe-navy-wash);
+  border: 1px solid var(--pccoe-navy-subtle);
+  color: var(--pccoe-navy);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.testi-nav-btn:hover {
+  background: var(--pccoe-navy);
+  color: #ffffff;
+}
+
+.testi-bullet {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--border-medium);
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+}
+
+.testi-bullet.active {
+  background: var(--pccoe-navy);
+  width: 24px;
+  border-radius: 9999px;
+}
+
+.pdf-icon-navy {
+  background: var(--pccoe-navy-subtle);
+  color: var(--pccoe-navy);
+}
+
+.pdf-meta {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.event-poster-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #ffffff;
+  padding: 0;
+}
+
+.event-poster-btn img {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.event-poster-zoom {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(7, 56, 96, 0.88);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+}
+
+/* --------------------------------------------------------------------------
+   3. Faculty Directory Accordion & Table View Styles
+   -------------------------------------------------------------------------- */
+.faculty-accordion-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faculty-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.faculty-thumb-img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 2px solid var(--pccoe-gold-primary);
+  flex-shrink: 0;
+}
+
+.faculty-header-title {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  font-weight: 700;
+  color: var(--pccoe-navy-darkest);
+  font-size: 0.92rem;
+}
+
+.faculty-header-badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  background: var(--pccoe-navy-subtle);
+  color: var(--pccoe-navy-darkest);
+}
+
+.faculty-header-badge.leadership {
+  background: var(--pccoe-gold-soft);
+  color: var(--pccoe-gold-dark);
+}
+
+.faculty-header-chevron {
+  color: var(--pccoe-navy);
+  transition: transform var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.faculty-accordion-item.open .faculty-header-chevron {
+  transform: rotate(180deg);
+}
+
+.faculty-profile-split {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (max-width: 767.98px) {
+  .faculty-profile-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+.faculty-profile-left {
+  text-align: center;
+  padding: 12px;
+  background: var(--pccoe-navy-wash);
+  border: 1px solid var(--pccoe-navy-subtle);
+  border-radius: var(--radius-md);
+}
+
+.faculty-full-photo {
+  width: 140px;
+  height: 160px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--pccoe-gold-primary);
+  margin: 0 auto 10px;
+}
+
+.faculty-left-name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: var(--pccoe-navy-darkest);
+}
+
+.faculty-left-desig {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--pccoe-navy);
+  margin-top: 2px;
+}
+
+.btn-personal-web {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  background: var(--pccoe-navy);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.btn-personal-web:hover {
+  background: var(--pccoe-navy-darkest);
+  color: #ffffff;
+}
+
+.faculty-detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+}
+
+.faculty-detail-table th,
+.faculty-detail-table td {
+  padding: 8px 10px;
+  border: 1px solid var(--border-light);
+  vertical-align: top;
+}
+
+.faculty-detail-table th {
+  width: 140px;
+  background: #f8fafc;
+  color: var(--pccoe-navy-darkest);
+  font-weight: 700;
+}
+
+.faculty-scholar-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.badge-scopus,
+.badge-scholar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: 0.76rem;
+  font-weight: 700;
+  background: var(--pccoe-navy-wash);
+  color: var(--pccoe-navy);
+  border: 1px solid var(--pccoe-navy-subtle);
+}
+
+.badge-scopus:hover,
+.badge-scholar:hover {
+  background: var(--pccoe-navy);
+  color: #ffffff;
+}
+
+.table-faculty-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.table-faculty-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  flex-shrink: 0;
+}
+
+.table-faculty-name {
+  font-weight: 700;
+  color: var(--pccoe-navy-darkest);
+}
+
+.table-faculty-role {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.faculty-btn-icon-sm {
+  width: 26px;
+  height: 26px;
+  font-size: 0.75rem;
+}
+
+/* --------------------------------------------------------------------------
+   4. Shared Gallery / Recruiter / Portrait Card Helpers (Zero Inline Styles)
+   -------------------------------------------------------------------------- */
+.hod-portrait-card {
+  border-top: 3px solid var(--pccoe-gold-primary);
+}
+
+.team-avatar-box {
+  height: 240px;
+  overflow: hidden;
+  background: #f8fafc;
+}
+
+.team-avatar-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.pccoe-recruiter-logo-card img.logo-contain-pad {
+  max-height: 76px;
+  object-fit: contain;
+}
+
+.w-50px {
+  width: 50px;
+}
+
+.mw-250 {
+  max-width: 250px;
+}
+
+/* Page transition helper */
+.page-transitioning {
+  opacity: 0.65;
+  transition: opacity 0.18s ease;
+}
+
+/* High contrast additions for IT classes */
+html.contrast-high :is(.pillar-mini-card, .faculty-profile-left, .faculty-detail-table th, .badge-scopus, .badge-scholar, .event-poster-btn),
+body.contrast-high :is(.pillar-mini-card, .faculty-profile-left, .faculty-detail-table th, .badge-scopus, .badge-scholar, .event-poster-btn) {
+  background: #0f0f0f;
+  color: #f9fafb;
+  border-color: #525252;
+}

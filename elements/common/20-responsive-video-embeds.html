@@ -1,0 +1,38 @@
+<!-- =========================================================================
+     Element: Responsive Video Embeds (16:9, 4:3 & Sidebar Drive) [common]
+     Used In: ENTC • AI&ML • MCA
+     Stylesheet: elements/css/pccoe-elements.css
+     ========================================================================= -->
+<!-- Common: Aspect-Matched Responsive Video Embeds -->
+<div class="row g-3">
+  <div class="col-md-4">
+    <div class="aiml-video-item h-100">
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID_16_9" title="Widescreen Lecture (16:9)" loading="lazy" allowfullscreen></iframe>
+      </div>
+      <div class="mca-video-card-label">
+        <i class="fa-brands fa-youtube text-danger" aria-hidden="true"></i> 16:9 Widescreen Lecture
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="mca-video-card h-100">
+      <div class="ratio ratio-4x3">
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID_4_3" title="Classic Lecture (4:3)" loading="lazy" allowfullscreen></iframe>
+      </div>
+      <div class="mca-video-card-label">
+        <i class="fa-brands fa-youtube text-danger" aria-hidden="true"></i> 4:3 Classic Frame Recording
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="aiml-video-frame h-100">
+      <div class="ratio ratio-drive-sidebar">
+        <iframe src="https://drive.google.com/file/d/DRIVE_FILE_ID/preview" title="Sidebar Google Drive Player" loading="lazy" allow="autoplay; fullscreen"></iframe>
+      </div>
+      <div class="mca-video-card-label">
+        <i class="fa-solid fa-clapperboard text-navy" aria-hidden="true"></i> Sidebar Drive (min-height 215px)
+      </div>
+    </div>
+  </div>
+</div>

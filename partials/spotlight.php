@@ -1,6 +1,6 @@
-<!-- Shared Department Spotlight Breaking Updates Ticker (loaded into every page by assets/js/site-components.js) -->
+<!-- #05. Shared Department Spotlight Breaking Updates Ticker -->
 <div class="container spotlight-container">
-  <div class="spotlight-wrapper" aria-label="Department Spotlight Announcements">
+  <div class="spotlight-wrapper" role="region" aria-label="Department Spotlight Announcements">
     <div class="spotlight-badge">
       <i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Spotlight
     </div>

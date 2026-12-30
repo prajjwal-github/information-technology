@@ -1,0 +1,44 @@
+<!-- =========================================================================
+     Element: Bootstrap 5 Accordion List & Bulk Toggle Toolbar [common]
+     Used In: ENTC • AI&ML • MCA
+     Stylesheet: elements/css/pccoe-elements.css
+     ========================================================================= -->
+<!-- Optional Accordion Expand / Collapse All Toolbar (MCA Pattern) -->
+<div class="section-toggle-toolbar" data-demo-acc-toolbar="#demoYearAccordion">
+  <div class="section-toggle-info">
+    <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+    <span>Academic Highlights &amp; Outcomes</span>
+  </div>
+  <div class="section-toggle-actions">
+    <button type="button" class="section-toggle-btn" data-acc-action="expand"><i class="fa-solid fa-angles-down" aria-hidden="true"></i> Expand All</button>
+    <button type="button" class="section-toggle-btn" data-acc-action="collapse"><i class="fa-solid fa-angles-up" aria-hidden="true"></i> Collapse All</button>
+  </div>
+</div>
+
+<!-- Bootstrap 5 Accordion List (First Item Active Only) -->
+<div class="accordion pccoe-accordion" id="demoYearAccordion">
+  <div class="accordion-item">
+    <h3 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#accDemoOne" aria-expanded="true" aria-controls="accDemoOne">
+        Academic Year 2025-26 Highlights (Default Open)
+      </button>
+    </h3>
+    <div id="accDemoOne" class="accordion-collapse collapse show" data-bs-parent="#demoYearAccordion">
+      <div class="accordion-body small text-secondary">
+        Only the first accordion item carries <code>.show</code> on initial load across all department portals to prevent oversized scrolling on mobile viewports.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h3 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accDemoTwo" aria-expanded="false" aria-controls="accDemoTwo">
+        Academic Year 2024-25 Archive
+      </button>
+    </h3>
+    <div id="accDemoTwo" class="accordion-collapse collapse" data-bs-parent="#demoYearAccordion">
+      <div class="accordion-body small text-secondary">
+        Subsequent panels start collapsed with <code>.collapsed</code> and open on click via Bootstrap Bundle JS.
+      </div>
+    </div>
+  </div>
+</div>

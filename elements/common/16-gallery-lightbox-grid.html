@@ -1,0 +1,50 @@
+<!-- =========================================================================
+     Element: Photo Gallery Grid & Compact Lightbox [common]
+     Used In: ENTC • AI&ML • MCA
+     Stylesheet: elements/css/pccoe-elements.css
+     ========================================================================= -->
+<!-- Photo Gallery Grid & Compact Image Lightbox -->
+<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+  <div class="col">
+    <figure class="aiml-gallery-card mb-0" data-lightbox-src="assets/images/gallery-1.webp" data-lightbox-caption="Department Seminar &amp; Academic Hall">
+      <div class="aiml-gallery-thumb">
+        <img src="assets/images/gallery-1.webp" alt="Department Seminar Hall" loading="lazy" decoding="async">
+        <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+      </div>
+      <figcaption class="aiml-gallery-caption">Department Seminar &amp; Academic Hall</figcaption>
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card mb-0" data-lightbox-src="assets/images/gallery-2.webp" data-lightbox-caption="Abhiyantrix Annual Project Exhibition">
+      <div class="aiml-gallery-thumb">
+        <img src="assets/images/gallery-2.webp" alt="Abhiyantrix Project Exhibition" loading="lazy" decoding="async">
+        <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+      </div>
+      <figcaption class="aiml-gallery-caption">Abhiyantrix Annual Project Exhibition</figcaption>
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="aiml-gallery-card mb-0" data-lightbox-src="assets/images/gallery-3.webp" data-lightbox-caption="Workshop &amp; Hands-On Training Session">
+      <div class="aiml-gallery-thumb">
+        <img src="assets/images/gallery-3.webp" alt="Hands-On Workshop" loading="lazy" decoding="async">
+        <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+      </div>
+      <figcaption class="aiml-gallery-caption">Workshop &amp; Hands-On Training Session</figcaption>
+    </figure>
+  </div>
+</div>
+
+<!-- Compact Lightbox Modal (include once before closing body) -->
+<div class="modal fade" id="lightboxModal" tabindex="-1" aria-labelledby="lightboxTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered lightbox-dialog">
+    <div class="modal-content overflow-hidden">
+      <div class="modal-header py-2 px-3 bg-navy-gradient border-0">
+        <h5 class="modal-title fs-6 fw-bold mb-0" id="lightboxTitle">Image Preview</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-2 bg-light text-center">
+        <img id="lightboxImage" src="assets/images/gallery-1.webp" alt="Zoomed preview" class="lightbox-image-preview rounded">
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,28 @@
+<!-- =========================================================================
+     Element: Directory Search & Filter Pill Toolbar [common]
+     Used In: ENTC • AI&ML • MCA
+     Stylesheet: elements/css/pccoe-elements.css
+     ========================================================================= -->
+<!-- Common: Directory Search & Filter Pill Toolbar -->
+<div class="faculty-toolbar-card" data-demo-filter-toolbar>
+  <div class="faculty-search-row">
+    <div class="faculty-search-box">
+      <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+      <input type="text" class="faculty-search-input" placeholder="Search faculty by name, qualification, or domain..." aria-label="Directory search">
+    </div>
+  </div>
+  <div class="faculty-filter-groups">
+    <div class="d-flex align-items-center flex-wrap gap-2">
+      <span class="small fw-bold text-muted">Filter by Role:</span>
+      <div class="filter-pill-wrap">
+        <button type="button" class="filter-pill active" data-demo-pill="10">All <span class="pill-count">10</span></button>
+        <button type="button" class="filter-pill" data-demo-pill="7">Teaching Staff <span class="pill-count">7</span></button>
+        <button type="button" class="filter-pill" data-demo-pill="3">Admin Staff <span class="pill-count">3</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="faculty-results-bar">
+    <div class="faculty-count-text">Showing <strong data-demo-visible-count>10</strong> of <strong>10</strong> entries</div>
+    <button type="button" class="reset-filters-btn"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Reset Filters</button>
+  </div>
+</div>
