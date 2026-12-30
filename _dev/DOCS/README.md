@@ -2,7 +2,7 @@
 
 Website for the **Department of Information Technology, Pimpri Chinchwad College of Engineering (PCCOE), Pune**, structured as **server-rendered PHP include pages (`includes/` + `partials/`) following the PCCOE Elements Library & Coding Standards**, with **year-wise local media folders** for **Apache + PHP** hosting (`FileZilla` upload target). Built with **HTML5, PHP includes, CSS3, Bootstrap 5.3.3, Vanilla JavaScript, and Font Awesome** (no frameworks, no build step).
 
-> **Note on Handover PDF:** `DOCS/IT_Department_Website_Handover.pdf` reflects an earlier revision and is **out of date** (intentionally not regenerated in the `elements-standards` migration). See `DOCS/ELEMENTS_MIGRATION.md` for the full 53-page elements mapping table.
+> **Note on Handover PDF:** `_dev/DOCS/IT_Department_Website_Handover.pdf` reflects an earlier revision and is **out of date** (intentionally not regenerated in the `elements-standards` / `aiml-parity` migrations). See `_dev/DOCS/ELEMENTS_MIGRATION.md` and `_dev/AIML_PARITY_AUDIT.md` for full page mapping tables.
 
 ---
 
@@ -13,21 +13,22 @@ Website for the **Department of Information Technology, Pimpri Chinchwad College
   - `includes/config.php` — Central site constants (`SITE_BASE_URL`, `SITE_URL`, `ASSET_VERSION`, `DEPT_EMAIL`, `DEFAULT_OG_IMAGE`, `DEFAULT_FAVICON`, institute/department contact details), `$SOCIAL_LINKS`, `$NAV_MENU` dropdown definition, `$HOME_PORTAL_LINKS`, and active-route helpers (`pccoe_current_page()`, `pccoe_resolved_active_page()`, `pccoe_link_is_active()`).
   - `includes/.htaccess` & `partials/.htaccess` — Deny direct Apache HTTP requests (`Require all denied`) to internal PHP include/partial files.
   - `partials/head.php` — Document `<head>`, canonical URL, Open Graph tags, meta `description`, conditional meta `keywords`, optional `robots`, favicon, fonts, icons, local Bootstrap 5.3.3, layered CSS, and `<noscript>` fallback styles.
-  - `partials/header.php` — Elements `#01` Top Utility Strip, `#02` Brand Header (`+1px` department pill / `-1px` college name), and `#03` Sticky Department Navigation Bar (bold `700` single-row menu on desktop + mobile drawer).
-  - `partials/spotlight.php` — Element `#05` Spotlight Breaking Updates Ticker rendered on every page.
+  - `partials/header.php` — Elements `#01` Top Utility Strip, `#02` Brand Header (`+1px` department pill / `-1px` college name), and `#03` Sticky Department Navigation Bar (bold `700` single-row menu on desktop + mobile drawer, matching `pccoe-aiml`).
+  - `partials/spotlight.php` — Element `#05` Spotlight Breaking Updates Ticker rendered on every page (with `.ticker-control` pause/resume button).
   - `partials/page-banner.php` — Element `#06` Page Header Banner and compact Breadcrumbs (`0.75rem`, `gap: 6px`).
-  - `partials/sidebar.php` — Element `#07` Dynamic Portal Navigation Sidebar + Element `#20` 16:9 YouTube Virtual Tour Card (plus optional home Notices/Helpdesk extras).
-  - `partials/footer.php` — Element `#17` Quick-Access Social Bar, 4-Column Master Footer (16:9 Campus Map), shared `#lightboxModal` (`#16`/`#34`), Back-to-Top button, Bootstrap bundle, and `assets/js/main.js`.
+  - `partials/sidebar.php` — Element `#07` Dynamic Portal Navigation Sidebar (`#department-links`, mobile `.department-toggle`) + `.department-resources` wrapping Element `#20` 16:9 YouTube Virtual Tour Card (plus optional home Notices/Helpdesk extras).
+  - `partials/footer.php` — Element `#17` Quick-Access Social Bar, 4-Column Master Footer (`GET IN TOUCH` + 5 social links, 170px Campus Map), `Useful Links` bar, shared `#lightboxModal` (`#16`/`#34`), Back-to-Top button, Bootstrap bundle, and `assets/js/main.js`.
 - **Mandatory Stylesheet Load Order (`partials/head.php`):**
   1. `assets/vendor/bootstrap/css/bootstrap.min.css` (local Bootstrap 5.3.3)
-  2. `assets/css/main.css` (byte-identical copy of `elements/css/main.css`)
-  3. `assets/css/elements.css` (byte-identical copy of `elements/css/elements.css`)
+  2. `assets/css/main.css` (byte-identical copy of `pccoe-aiml/assets/css/main.css` & `_dev/elements/css/main.css`)
+  3. `assets/css/elements.css` (byte-identical copy of `pccoe-aiml/assets/css/elements.css` & `_dev/elements/css/elements.css`)
   4. `assets/css/it-style.css` (scoped IT-only overrides and page/component styles)
-- **Interactive JavaScript (`assets/js/main.js`):** Vanilla JS only — sticky nav, hero slider & touch swipe (`#04`), testimonial carousel & `"Read more"` toggle (`#15`), animated KPI counters (`#14`), mobile drawer (`< 1200px`, `#03`), sidebar accordion (`#07`), bootstrap accordion Expand/Collapse toolbars (`#09`), shared gallery lightbox (`#16`/`#28`/`#34`), accessibility font-scale & contrast controls, notice auto-scroll, welcome FDP modal, and `window.PCCOE_UI` directory helpers.
-- **Dev-Only Reference Files (Excluded from Production Upload):**
-  - `CODING_STANDARDS.md`, `build.py`
-  - `elements/` (`HOW_TO_USE.md`, `CODE_REGULATIONS.md`, `common/`, `css/`, `aiml-new/`, `entc-new/`, `mca-new/`)
-  - `DOCS/` (`README.md`, `ELEMENTS_MIGRATION.md`, `IT_Department_Website_Handover.pdf`)
+- **Interactive JavaScript (`assets/js/main.js`):** Vanilla JS only — sticky nav, hero slider & touch swipe (`#04`), testimonial carousel & `"Read more"` toggle (`#15`), animated KPI counters (`#14`), AIML-parity mobile drawer (`< 1200px`, `#03`) with `inert` background trap + `.submenu-button` toggles + strip relocation, sidebar accordion & `.department-toggle` (`#07`), bootstrap accordion Expand/Collapse toolbars (`#09`), spotlight `.ticker-control`, shared gallery lightbox (`#16`/`#28`/`#34`), accessibility font-scale & contrast controls, notice auto-scroll, welcome FDP modal, SVG image fallbacks, and `window.PCCOE_UI` directory helpers.
+- **Dev-Only Reference Files (Isolated in `_dev/` & Protected by `_dev/.htaccess`):**
+  - `_dev/.htaccess` (`Require all denied`)
+  - `_dev/AIML_PARITY_AUDIT.md`, `_dev/CODING_STANDARDS.md`, `_dev/build.py`, `_dev/README.md`
+  - `_dev/elements/` (`HOW_TO_USE.md`, `CODE_REGULATIONS.md`, `common/`, `css/`, `aiml-new/`, `entc-new/`, `mca-new/`)
+  - `_dev/DOCS/` (`README.md`, `ELEMENTS_MIGRATION.md`, `IT_Department_Website_Handover.pdf`)
 
 ---
 
@@ -69,10 +70,14 @@ information-technology/
 │   │   ├── rd_vid.mp4                  # PENDING manual FileZilla upload (130 MB, gitignored)
 │   │   └── undated/                    # Local student feedback MP4 clips
 │   └── vendor/bootstrap/               # Local Bootstrap 5.3.3 CSS & JS bundle
-├── elements/                           # Dev-only PCCOE elements catalog & templates (do not upload)
-├── CODING_STANDARDS.md                 # Dev-only coding standards (do not upload)
-├── DOCS/                               # Documentation & migration tracker (do not upload)
-├── build.py                            # Dev-only QA verification script (do not upload)
+├── _dev/                               # Dev-only tools, docs & standards (Require all denied; filter out in FileZilla)
+│   ├── .htaccess                       # Deny direct web access (Require all denied)
+│   ├── AIML_PARITY_AUDIT.md            # AIML parity audit & 53-page checklist
+│   ├── CODING_STANDARDS.md             # PCCOE coding standards
+│   ├── DOCS/                           # Handover docs & migration tracker
+│   ├── elements/                       # PCCOE elements catalog & templates
+│   ├── README.md                       # Repository README
+│   └── build.py                        # Automated QA verification script
 ├── robots.txt                          # Search crawler rules & sitemap location
 ├── sitemap.xml                         # XML sitemap covering all 53 root PHP pages
 ├── .htaccess                           # Live Apache PHP + security headers + ErrorDocument 404 + 301s
@@ -102,7 +107,7 @@ Visit `http://localhost:8000/index.php`.
 Run the automated QA suite (PHP lint, sitemap, `.htaccess`, local media, `php -S` HTTP 200/404, canonical/OG/keywords, contact CSRF + validation):
 
 ```bash
-python build.py
+python _dev/build.py
 ```
 
 ---
@@ -118,12 +123,12 @@ python build.py
 
 ## 6. Deployment & Rollback
 
-- **Production Upload (`it-php-upload`):** Upload site root **excluding** `.git/`, `DOCS/`, `_redirects`, `elements/`, `CODING_STANDARDS.md`, and `build.py`, while **including `.htaccess`, `includes/.htaccess`, and `partials/.htaccess`**.
+- **FileZilla Direct Upload Filter (`E:\information-technology-main` -> Server):** In FileZilla (`View -> Filename filters...`), exclude **`_dev`**, **`.git`**, **`.gitignore`**, and **`_redirects`** (both directories and files as applicable) so development files and Git metadata are never uploaded, while **including `.htaccess`, `includes/.htaccess`, and `partials/.htaccess`**.
 - **Manual FileZilla Upload for Large Video (`rd_vid.mp4`):** `research_facilities.php` uses `<video controls>` pointing to `assets/videos/rd_vid.mp4`. Because the video is `~130 MB` (above GitHub's `100 MB` file limit), `assets/videos/rd_vid.mp4` is listed in `.gitignore` and **must be uploaded separately via FileZilla** into `assets/videos/rd_vid.mp4` on the Apache server (currently marked **pending**).
 - **Server Requirements:** PHP 8.x, Apache with `mod_rewrite` + `mod_headers` + `mod_authz_core` enabled, and `AllowOverride All`.
 - **Rollback Checkpoints:**
-  - `before-elements-standards` (`73ba0ff`) — pre-elements PHP + year-wise state.
-  - Earlier tags: `before-php-year-wise`, `before-asset-update`, `before-mayur-design`, `before-animation-update`.
+  - `before-aiml-parity` (`20ecc8d`) — pre-AIML-parity state on `main`.
+  - Earlier tags: `before-elements-standards`, `before-php-year-wise`, `before-asset-update`, `before-mayur-design`, `before-animation-update`.
 
 ---
 

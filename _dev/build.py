@@ -8,11 +8,11 @@ import subprocess
 import tempfile
 import time
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode, urlsplit, unquote
+from urllib.parse import quote, urlencode, urlsplit, unquote
 from urllib.request import build_opener, HTTPCookieProcessor, ProxyHandler
 import xml.etree.ElementTree as ET
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 ORIGIN = "https://it.pccoepune.com/"
 PHP = ["php", "-d", "date.timezone=Asia/Kolkata"]
 
@@ -86,9 +86,10 @@ def smoke(site, pages, available_files):
             for page in sorted(pages | {"404.php"}):
                 body = request(page, status=404 if page == "404.php" else 200)
                 if page in pages:
+                    expected_canonical = ORIGIN if page == "index.php" else ORIGIN + quote(page)
                     check(
-                        f'href="{ORIGIN}{page}" rel="canonical"' in body,
-                        f"{page}: missing canonical link for {ORIGIN}{page}",
+                        f'href="{expected_canonical}" rel="canonical"' in body,
+                        f"{page}: missing canonical link for {expected_canonical}",
                     )
                     check('property="og:title"' in body, f"{page}: missing og:title")
                     check('name="description"' in body, f"{page}: missing description")
@@ -203,7 +204,7 @@ def run_checks():
     root_ht = (ROOT / ".htaccess").read_text(encoding="utf-8")
     for directive in ("Options -Indexes", "DirectoryIndex index.php", "ErrorDocument 404 /404.php", "X-Content-Type-Options", "Referrer-Policy"):
         check(directive in root_ht, f"Missing in .htaccess: {directive}")
-    for sub in ("includes/.htaccess", "partials/.htaccess"):
+    for sub in ("includes/.htaccess", "partials/.htaccess", "_dev/.htaccess"):
         check("Require all denied" in (ROOT / sub).read_text(encoding="utf-8"), f"Missing Require all denied in {sub}")
 
     all_php = sorted(
@@ -218,7 +219,7 @@ def run_checks():
     available_files = {
         p.relative_to(ROOT).as_posix()
         for p in ROOT.rglob("*")
-        if p.is_file() and ".git" not in p.parts and "elements" not in p.parts
+        if p.is_file() and ".git" not in p.parts and "_dev" not in p.parts
     }
     php_rel = {p.relative_to(ROOT).as_posix() for p in all_php}
     media, deferred = collect_referenced_media(php_rel, available_files)
