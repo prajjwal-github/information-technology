@@ -104,6 +104,23 @@
   box-shadow: var(--shadow-sidebar);
 }
 
+/* Job 1: Left-align Department Portal sidebar sub-items & keep chevron-to-text gap consistent */
+.sidebar-wrapper #department-links .sidebar-nav-item > a.sitemap-sublink {
+  justify-content: flex-start;
+  gap: 8px;
+  text-align: left;
+  padding: 7px 14px 7px 26px;
+}
+
+.sidebar-wrapper #department-links .sidebar-nav-item > a.sitemap-sublink:hover {
+  padding-left: 29px;
+}
+
+.site-navigation #mobileNavDrawer .dropdown-item-link {
+  justify-content: flex-start;
+  text-align: left;
+}
+
 /* Footer Campus Map fills column at 170px inside responsive ratio wrapper */
 .footer-map-container.ratio {
   height: 170px;
