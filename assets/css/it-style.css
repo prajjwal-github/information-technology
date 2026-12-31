@@ -614,9 +614,448 @@
   transition: opacity 0.18s ease;
 }
 
-html.contrast-high :is(.pillar-mini-card, .faculty-profile-left, .faculty-detail-table th, .badge-scopus, .badge-scholar, .event-poster-btn, .pccoe-poster-stage),
-body.contrast-high :is(.pillar-mini-card, .faculty-profile-left, .faculty-detail-table th, .badge-scopus, .badge-scholar, .event-poster-btn, .pccoe-poster-stage) {
-  background: #0f0f0f;
-  color: #f9fafb;
-  border-color: #525252;
+/* ==========================================================================
+   HIGH CONTRAST: PURE BLACK AND WHITE (Job 2 — html.contrast-high / body.contrast-high)
+   Strict #000000 & #FFFFFF only. !important allowed ONLY in this block.
+   ========================================================================== */
+html.contrast-high,
+body.contrast-high {
+  --bs-primary: #ffffff !important;
+  --bs-primary-rgb: 255, 255, 255 !important;
+  --bs-secondary: #000000 !important;
+  --bs-secondary-rgb: 0, 0, 0 !important;
+  --bs-success: #ffffff !important;
+  --bs-info: #ffffff !important;
+  --bs-info-rgb: 255, 255, 255 !important;
+  --bs-warning: #ffffff !important;
+  --bs-warning-rgb: 255, 255, 255 !important;
+  --bs-danger: #ffffff !important;
+  --bs-light: #000000 !important;
+  --bs-light-rgb: 0, 0, 0 !important;
+  --bs-dark: #ffffff !important;
+  --bs-body-bg: #000000 !important;
+  --bs-body-color: #ffffff !important;
+  --bs-emphasis-color: #ffffff !important;
+  --bs-secondary-color: #ffffff !important;
+  --bs-tertiary-color: #ffffff !important;
+  --bs-link-color: #ffffff !important;
+  --bs-link-hover-color: #ffffff !important;
+  --bs-border-color: #ffffff !important;
+  --bs-border-color-translucent: #ffffff !important;
+  --bs-card-bg: #000000 !important;
+  --bs-card-cap-bg: #000000 !important;
+  --bs-card-color: #ffffff !important;
+  --bs-card-border-color: #ffffff !important;
+  --bs-table-bg: #000000 !important;
+  --bs-table-color: #ffffff !important;
+  --bs-table-striped-bg: #000000 !important;
+  --bs-table-striped-color: #ffffff !important;
+  --bs-table-hover-bg: #000000 !important;
+  --bs-table-hover-color: #ffffff !important;
+  --bs-table-border-color: #ffffff !important;
+  --bs-accordion-bg: #000000 !important;
+  --bs-accordion-color: #ffffff !important;
+  --bs-accordion-border-color: #ffffff !important;
+  --bs-accordion-btn-bg: #000000 !important;
+  --bs-accordion-btn-color: #ffffff !important;
+  --bs-accordion-active-bg: #ffffff !important;
+  --bs-accordion-active-color: #000000 !important;
+  --bs-modal-bg: #000000 !important;
+  --bs-modal-color: #ffffff !important;
+  --bs-modal-border-color: #ffffff !important;
+  --pccoe-navy-darkest: #000000 !important;
+  --pccoe-navy: #000000 !important;
+  --pccoe-navy-royal: #000000 !important;
+  --pccoe-navy-mid: #ffffff !important;
+  --pccoe-navy-subtle: #ffffff !important;
+  --pccoe-navy-wash: #000000 !important;
+  --pccoe-gold-primary: #ffffff !important;
+  --pccoe-gold-bright: #ffffff !important;
+  --pccoe-gold-warm: #ffffff !important;
+  --pccoe-gold-dark: #ffffff !important;
+  --pccoe-gold-soft: #000000 !important;
+  --pccoe-gold-wash: #ffffff !important;
+  --pccoe-gold-gradient: none !important;
+  --bg-page: #000000 !important;
+  --bg-surface: #000000 !important;
+  --bg-muted: #000000 !important;
+  --text-main: #ffffff !important;
+  --text-secondary: #ffffff !important;
+  --text-muted: #ffffff !important;
+  --text-inverse: #ffffff !important;
+  --border-light: #ffffff !important;
+  --border-medium: #ffffff !important;
+  --shadow-xs: none !important;
+  --shadow-sm: none !important;
+  --shadow-md: none !important;
+  --shadow-lg: none !important;
+  --shadow-sidebar: none !important;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+html.contrast-high,
+html.contrast-high body,
+body.contrast-high {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+html.contrast-high img,
+html.contrast-high video,
+html.contrast-high iframe,
+body.contrast-high img,
+body.contrast-high video,
+body.contrast-high iframe {
+  filter: none !important;
+  box-shadow: none !important;
+}
+
+html.contrast-high[lang][class*="contrast"][class*="high"] *:not(img):not(video):not(iframe),
+html.contrast-high[lang][class*="contrast"][class*="high"] *::before,
+html.contrast-high[lang][class*="contrast"][class*="high"] *::after,
+html.contrast-high *:not(img):not(video):not(iframe),
+html.contrast-high *::before,
+html.contrast-high *::after,
+body.contrast-high *:not(img):not(video):not(iframe),
+body.contrast-high *::before,
+body.contrast-high *::after {
+  background-image: none !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+  border-color: #ffffff !important;
+  transition: none !important;
+}
+
+html.contrast-high :is(.metric-card::before, .faculty-card::after, .pccoe-hero-stage::before),
+body.contrast-high :is(.metric-card::before, .faculty-card::after, .pccoe-hero-stage::before) {
+  background: transparent !important;
+  content: none !important;
+}
+
+html.contrast-high[lang][class*="contrast"][class*="high"] *:not(img):not(video):not(iframe):not(svg):not(path),
+html.contrast-high[lang][class*="contrast"][class*="high"] body.contrast-high *:not(img):not(video):not(iframe):not(svg):not(path),
+body.contrast-high *:not(img):not(video):not(iframe):not(svg):not(path) {
+  color: #ffffff !important;
+}
+
+html.contrast-high[lang][class*="contrast"][class*="high"] *:not(img):not(video):not(iframe):not(svg):not(path):not(.carousel-control-prev):not(.carousel-control-next) {
+  background-color: #000000 !important;
+}
+
+html.contrast-high[lang][class*="contrast"][class*="high"] :is(.carousel-control-prev, .carousel-control-next),
+body.contrast-high :is(.carousel-control-prev, .carousel-control-next) {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+}
+
+html.contrast-high[lang][class*="contrast"][class*="high"] :is(.carousel-control-prev-icon, .carousel-control-next-icon),
+body.contrast-high :is(.carousel-control-prev-icon, .carousel-control-next-icon) {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  border: 1px solid #ffffff !important;
+  border-radius: 50% !important;
+  width: 34px !important;
+  height: 34px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+html.contrast-high .carousel-control-prev-icon::after,
+body.contrast-high .carousel-control-prev-icon::after {
+  content: "\2039" !important;
+  color: #ffffff !important;
+  font-size: 1.4rem !important;
+  line-height: 1 !important;
+}
+
+html.contrast-high .carousel-control-next-icon::after,
+body.contrast-high .carousel-control-next-icon::after {
+  content: "\203A" !important;
+  color: #ffffff !important;
+  font-size: 1.4rem !important;
+  line-height: 1 !important;
+}
+
+html.contrast-high a:not(.btn):not(.nav-link-btn):not(.list-group-item.active),
+html.contrast-high[lang][class*="contrast"][class*="high"] body.contrast-high a,
+body.contrast-high a {
+  color: #ffffff !important;
+  text-decoration: underline !important;
+}
+
+html.contrast-high[lang][class*="contrast"][class*="high"] :is(header, nav, main, aside, footer, section, article,
+  .top-strip, .top-enquiry-link, .brand-header, .dept-title-text,
+  .site-navigation, .nav-dropdown, .nav-links-wrapper, .mobile-drawer-header, .mobile-quick-menu,
+  .spotlight-wrapper, .spotlight-badge, .ticker-tag, .ticker-control,
+  .page-header-banner, .department-toggle, .sitemap-sidebar-card,
+  .sitemap-direct-link, .sitemap-group-btn, .sitemap-sublist, .sitemap-sublink,
+  .important-link-item, .sidebar-card, .sidebar-box, .department-sidebar-card,
+  .card, .card-header, .card-header.bg-info, .card-body, .card-footer,
+  .content-card, .content-card-header, .content-block-card, .block-header,
+  .hero-slider, .broad-slider-container, .carousel-inner, .hero-caption-overlay, .slider-arrow-btn,
+  .modal-backdrop, .modal-backdrop.show,
+  .glance-card, .glance-media-box, .glance-icon-stage, .glance-btn,
+  .pillar-mini-card, .pdf-card, .pdf-compact-card,
+  .metric-card, .metric-icon-box, .highlights-panel, .highlight-item,
+  .program-card, .portal-callout-card, .about-action-card, .facility-chip-card,
+  .ejournal-card, .pccoe-media-box, .pccoe-contact-item, .pccoe-contact-icon,
+  .fdp-meta-box, .mca-book-card, .mca-gallery-card, .aiml-gallery-card, .aiml-gallery-zoom,
+  .gallery-card, .mca-recruiter-logo-card, .pccoe-recruiter-logo-card, .pccoe-poster-stage,
+  .event-poster-btn, .event-poster-zoom, .testimonial-modern-card, .testi-nav-btn, .testi-bullet,
+  .coordinator-profile-card, .hod-portrait-card, .profile-message,
+  .faculty-card, .faculty-toolbar-card, .faculty-search-box, .faculty-accordion-item,
+  .faculty-accordion-header, .faculty-accordion-body, .faculty-profile-left,
+  .faculty-detail-table th, .faculty-detail-table td, .faculty-domain-tag,
+  .faculty-header-badge, .faculty-card-role-badge, .faculty-btn, .faculty-btn-icon,
+  .btn-personal-web, .badge-scopus, .badge-scholar,
+  .pccoe-outcome-card, .pccoe-outcome-item, .pccoe-outcome-code,
+  .accordion-item, .accordion-button, .accordion-body,
+  .notice-card, .notice-item, .notice-date, .list-group-item,
+  .access-btn, .filter-pill, .pccoe-tabs .nav-link, .modal-content, .modal-header, .modal-body, .modal-footer,
+  .site-master-footer, .footer-main-body, .footer-bottom-strip, .footer-social-link,
+  .pccoe-quick-access-bar, .quick-access-link, .back-to-top-btn,
+  .btn, .badge, .alert, .form-control, .form-select, input, textarea, select, button,
+  .bg-white, .bg-light, .bg-info, .bg-warning, .bg-primary, .bg-secondary, .bg-dark, [class*="bg-"]),
+body.contrast-high :is(header, nav, main, aside, footer, section, article,
+  .top-strip, .top-enquiry-link, .brand-header, .dept-title-text,
+  .site-navigation, .nav-dropdown, .nav-links-wrapper, .mobile-drawer-header, .mobile-quick-menu,
+  .spotlight-wrapper, .spotlight-badge, .ticker-tag, .ticker-control,
+  .page-header-banner, .department-toggle, .sitemap-sidebar-card,
+  .sitemap-direct-link, .sitemap-group-btn, .sitemap-sublist, .sitemap-sublink,
+  .important-link-item, .sidebar-card, .sidebar-box, .department-sidebar-card,
+  .card, .card-header, .card-header.bg-info, .card-body, .card-footer,
+  .content-card, .content-card-header, .content-block-card, .block-header,
+  .hero-slider, .broad-slider-container, .carousel-inner, .hero-caption-overlay, .slider-arrow-btn,
+  .modal-backdrop, .modal-backdrop.show,
+  .glance-card, .glance-media-box, .glance-icon-stage, .glance-btn,
+  .pillar-mini-card, .pdf-card, .pdf-compact-card,
+  .metric-card, .metric-icon-box, .highlights-panel, .highlight-item,
+  .program-card, .portal-callout-card, .about-action-card, .facility-chip-card,
+  .ejournal-card, .pccoe-media-box, .pccoe-contact-item, .pccoe-contact-icon,
+  .fdp-meta-box, .mca-book-card, .mca-gallery-card, .aiml-gallery-card, .aiml-gallery-zoom,
+  .gallery-card, .mca-recruiter-logo-card, .pccoe-recruiter-logo-card, .pccoe-poster-stage,
+  .event-poster-btn, .event-poster-zoom, .testimonial-modern-card, .testi-nav-btn, .testi-bullet,
+  .coordinator-profile-card, .hod-portrait-card, .profile-message,
+  .faculty-card, .faculty-toolbar-card, .faculty-search-box, .faculty-accordion-item,
+  .faculty-accordion-header, .faculty-accordion-body, .faculty-profile-left,
+  .faculty-detail-table th, .faculty-detail-table td, .faculty-domain-tag,
+  .faculty-header-badge, .faculty-card-role-badge, .faculty-btn, .faculty-btn-icon,
+  .btn-personal-web, .badge-scopus, .badge-scholar,
+  .pccoe-outcome-card, .pccoe-outcome-item, .pccoe-outcome-code,
+  .accordion-item, .accordion-button, .accordion-body,
+  .notice-card, .notice-item, .notice-date, .list-group-item,
+  .access-btn, .filter-pill, .pccoe-tabs .nav-link, .modal-content, .modal-header, .modal-body, .modal-footer,
+  .site-master-footer, .footer-main-body, .footer-bottom-strip, .footer-social-link,
+  .pccoe-quick-access-bar, .quick-access-link, .back-to-top-btn,
+  .btn, .badge, .alert, .form-control, .form-select, input, textarea, select, button,
+  .bg-white, .bg-light, .bg-info, .bg-warning, .bg-primary, .bg-secondary, .bg-dark, [class*="bg-"]) {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Borders: 1px solid #ffffff on all framed UI controls, cards, headers & inputs */
+html.contrast-high :is(.top-strip, .top-enquiry-link, .dept-title-text, .site-navigation, .nav-dropdown,
+  .spotlight-wrapper, .spotlight-badge, .ticker-control, .page-header-banner,
+  .sitemap-sidebar-card, .sitemap-group, .department-toggle, .sidebar-card, .card, .card-footer,
+  .content-card, .content-block-card, .glance-card, .glance-media-box, .glance-btn, .pillar-mini-card,
+  .pdf-card, .metric-card, .metric-icon-box, .coordinator-profile-card, .profile-message,
+  .faculty-card, .faculty-toolbar-card, .faculty-search-box, .faculty-accordion-item, .faculty-profile-left,
+  .faculty-header-badge, .faculty-card-role-badge, .faculty-domain-tag, .faculty-btn, .faculty-btn-icon,
+  .btn-personal-web, .badge-scopus, .badge-scholar,
+  .pccoe-outcome-card, .pccoe-recruiter-logo-card, .pccoe-poster-stage, .event-poster-btn, .aiml-gallery-card,
+  .testimonial-modern-card, .testi-nav-btn, .testi-bullet, .slider-arrow-btn,
+  .pccoe-contact-item, .pccoe-contact-icon, .accordion-item, .modal-content, .list-group-item,
+  .site-master-footer, .footer-bottom-strip, .footer-social-link, .pccoe-quick-access-bar, .quick-access-link,
+  .access-btn, .filter-pill, .pccoe-tabs .nav-link, .btn, .badge, .alert,
+  .form-control, .form-select, input, textarea, select),
+body.contrast-high :is(.top-strip, .top-enquiry-link, .dept-title-text, .site-navigation, .nav-dropdown,
+  .spotlight-wrapper, .spotlight-badge, .ticker-control, .page-header-banner,
+  .sitemap-sidebar-card, .sitemap-group, .department-toggle, .sidebar-card, .card, .card-footer,
+  .content-card, .content-block-card, .glance-card, .glance-media-box, .glance-btn, .pillar-mini-card,
+  .pdf-card, .metric-card, .metric-icon-box, .coordinator-profile-card, .profile-message,
+  .faculty-card, .faculty-toolbar-card, .faculty-search-box, .faculty-accordion-item, .faculty-profile-left,
+  .faculty-header-badge, .faculty-card-role-badge, .faculty-domain-tag, .faculty-btn, .faculty-btn-icon,
+  .btn-personal-web, .badge-scopus, .badge-scholar,
+  .pccoe-outcome-card, .pccoe-recruiter-logo-card, .pccoe-poster-stage, .event-poster-btn, .aiml-gallery-card,
+  .testimonial-modern-card, .testi-nav-btn, .testi-bullet, .slider-arrow-btn,
+  .pccoe-contact-item, .pccoe-contact-icon, .accordion-item, .modal-content, .list-group-item,
+  .site-master-footer, .footer-bottom-strip, .footer-social-link, .pccoe-quick-access-bar, .quick-access-link,
+  .access-btn, .filter-pill, .pccoe-tabs .nav-link, .btn, .badge, .alert,
+  .form-control, .form-select, input, textarea, select) {
+  border: 1px solid #ffffff !important;
+}
+
+/* Card headers & hero caption strip */
+html.contrast-high :is(.content-card-header, .block-header, .card-header, .card-header.bg-info, .sidebar-header, .modal-header, .accordion-button, .hero-caption-overlay),
+body.contrast-high :is(.content-card-header, .block-header, .card-header, .card-header.bg-info, .sidebar-header, .modal-header, .accordion-button, .hero-caption-overlay) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-bottom: 1px solid #ffffff !important;
+}
+
+html.contrast-high .hero-caption-overlay,
+body.contrast-high .hero-caption-overlay {
+  border-top: 1px solid #ffffff !important;
+  border-bottom: 0 !important;
+}
+
+/* PDF icon tiles (2px white border, black square, white icon) & PDF open/download buttons */
+html.contrast-high :is(.pdf-icon, .pdf-download-file-icon, .pdf-icon-navy),
+body.contrast-high :is(.pdf-icon, .pdf-download-file-icon, .pdf-icon-navy) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid #ffffff !important;
+}
+
+html.contrast-high :is(.pdf-download-btn, .pdf-download-arrow, .pccoe-pill-pdf, .pdf-pill-btn),
+body.contrast-high :is(.pdf-download-btn, .pdf-download-arrow, .pccoe-pill-pdf, .pdf-pill-btn) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1px solid #ffffff !important;
+}
+
+/* Tables: black cells, white 1px borders, thicker white header bottom border */
+html.contrast-high[lang][class*="contrast"][class*="high"] :is(.table, .table tr, .table th, .table td, .table thead th, .table tbody tr, .table tbody td, .table tbody th),
+body.contrast-high :is(.table, .table tr, .table th, .table td, .table thead th, .table tbody tr, .table tbody td, .table tbody th) {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border: 1px solid #ffffff !important;
+}
+
+html.contrast-high[lang][class*="contrast"][class*="high"] .table thead th,
+body.contrast-high .table thead th {
+  border-bottom: 2px solid #ffffff !important;
+}
+
+/* Placeholder & input text contrast */
+html.contrast-high ::placeholder,
+body.contrast-high ::placeholder {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+html.contrast-high :is(.nav-link-btn, .dropdown-item-link, .mobile-quick-link, .sitemap-direct-link, .sitemap-sublink,
+  .important-link-item, .btn, .pdf-card, .pccoe-pill-pdf, .pdf-pill-btn, .glance-btn, .btn-personal-web,
+  .badge-scopus, .badge-scholar, .footer-social-link, .quick-access-link, .top-enquiry-link, .logo-link,
+  .faculty-btn, .faculty-btn-icon),
+html.contrast-high[lang][class*="contrast"][class*="high"] body.contrast-high :is(.nav-link-btn, .dropdown-item-link, .mobile-quick-link, .sitemap-direct-link, .sitemap-sublink,
+  .important-link-item, .btn, .pdf-card, .pccoe-pill-pdf, .pdf-pill-btn, .glance-btn, .btn-personal-web,
+  .badge-scopus, .badge-scholar, .footer-social-link, .quick-access-link, .top-enquiry-link, .logo-link,
+  .faculty-btn, .faculty-btn-icon) {
+  text-decoration: none !important;
+}
+
+/* Visible text/icons/dividers must never be faded below opacity 1 */
+html.contrast-high[lang][class*="contrast"][class*="high"] :is(header *, nav *, main *, aside *, footer *, .modal.show *, .modal-backdrop.show, .back-to-top-btn.visible,
+  .hero-caption-overlay, .hero-caption-text, .slider-arrow-btn),
+body.contrast-high :is(header *, nav *, main *, aside *, footer *, .modal.show *, .modal-backdrop.show, .back-to-top-btn.visible,
+  .hero-caption-overlay, .hero-caption-text, .slider-arrow-btn) {
+  opacity: 1 !important;
+}
+
+html.contrast-high :is(.nav-dropdown, .accordion-collapse:not(.show), .slide-item:not(.active)),
+body.contrast-high :is(.nav-dropdown, .accordion-collapse:not(.show), .slide-item:not(.active)) {
+  opacity: 0 !important;
+}
+
+html.contrast-high .nav-item:hover > .nav-dropdown,
+html.contrast-high .nav-item.open > .nav-dropdown,
+body.contrast-high .nav-item:hover > .nav-dropdown,
+body.contrast-high .nav-item.open > .nav-dropdown {
+  opacity: 1 !important;
+}
+
+/* Active, selected & hovered states: INVERTED (#FFFFFF bg, #000000 text & ALL child icons/spans) */
+html.contrast-high[lang][class*="contrast"][class*="high"] body.contrast-high :is(.sitemap-direct-link.active, .sitemap-direct-link:hover,
+  .sitemap-group.active > .sitemap-group-btn, .sitemap-group-btn:hover,
+  .sitemap-sublink.active, .sitemap-sublink:hover, #department-links a[aria-current="page"],
+  .important-link-item:hover,
+  .site-navigation .nav-item.active > .nav-link-btn, .site-navigation .nav-link-btn:hover,
+  .site-navigation .dropdown-item-link.active, .site-navigation .dropdown-item-link:hover,
+  .mobile-quick-link:hover,
+  .filter-pill.active, .filter-pill:hover,
+  .pccoe-tabs .nav-link.active, .pccoe-tabs .nav-link:hover,
+  .access-btn.active, .access-btn:hover,
+  .btn-group .btn.active, .btn:hover,
+  .accordion-button:not(.collapsed), .accordion-button:hover,
+  .glance-btn:hover, .btn-personal-web:hover, .badge-scopus:hover, .badge-scholar:hover,
+  .testi-nav-btn:hover, .testi-bullet.active,
+  .faculty-btn:hover, .faculty-btn-icon:hover,
+  .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn,
+  .footer-social-link:hover, .quick-access-link:hover, .back-to-top-btn:hover),
+html.contrast-high[lang][class*="contrast"][class*="high"] :is(.sitemap-direct-link.active, .sitemap-direct-link:hover,
+  .sitemap-group.active > .sitemap-group-btn, .sitemap-group-btn:hover,
+  .sitemap-sublink.active, .sitemap-sublink:hover, #department-links a[aria-current="page"],
+  .important-link-item:hover,
+  .site-navigation .nav-item.active > .nav-link-btn, .site-navigation .nav-link-btn:hover,
+  .site-navigation .dropdown-item-link.active, .site-navigation .dropdown-item-link:hover,
+  .mobile-quick-link:hover,
+  .filter-pill.active, .filter-pill:hover,
+  .pccoe-tabs .nav-link.active, .pccoe-tabs .nav-link:hover,
+  .access-btn.active, .access-btn:hover,
+  .btn-group .btn.active, .btn:hover,
+  .accordion-button:not(.collapsed), .accordion-button:hover,
+  .glance-btn:hover, .btn-personal-web:hover, .badge-scopus:hover, .badge-scholar:hover,
+  .testi-nav-btn:hover, .testi-bullet.active,
+  .faculty-btn:hover, .faculty-btn-icon:hover,
+  .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn,
+  .footer-social-link:hover, .quick-access-link:hover, .back-to-top-btn:hover) {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+html.contrast-high[lang][class*="contrast"][class*="high"] body.contrast-high .sitemap-group.active > .sitemap-group-btn {
+  border-bottom: 1px solid #000000 !important;
+}
+
+html.contrast-high[lang][class*="contrast"][class*="high"] body.contrast-high :is(.sitemap-direct-link.active, .sitemap-direct-link:hover,
+  .sitemap-group.active > .sitemap-group-btn, .sitemap-group-btn:hover,
+  .sitemap-sublink.active, .sitemap-sublink:hover, #department-links a[aria-current="page"],
+  .important-link-item:hover,
+  .site-navigation .nav-item.active > .nav-link-btn, .site-navigation .nav-link-btn:hover,
+  .site-navigation .dropdown-item-link.active, .site-navigation .dropdown-item-link:hover,
+  .mobile-quick-link:hover,
+  .filter-pill.active, .filter-pill:hover,
+  .pccoe-tabs .nav-link.active, .pccoe-tabs .nav-link:hover,
+  .access-btn.active, .access-btn:hover,
+  .btn-group .btn.active, .btn:hover,
+  .accordion-button:not(.collapsed), .accordion-button:hover,
+  .glance-btn:hover, .btn-personal-web:hover, .badge-scopus:hover, .badge-scholar:hover,
+  .testi-nav-btn:hover, .faculty-btn:hover, .faculty-btn-icon:hover,
+  .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn,
+  .footer-social-link:hover, .quick-access-link:hover, .back-to-top-btn:hover) :is(*, span, span:not(.badge), i, strong, small),
+html.contrast-high[lang][class*="contrast"][class*="high"] :is(.sitemap-direct-link.active, .sitemap-direct-link:hover,
+  .sitemap-group.active > .sitemap-group-btn, .sitemap-group-btn:hover,
+  .sitemap-sublink.active, .sitemap-sublink:hover, #department-links a[aria-current="page"],
+  .important-link-item:hover,
+  .site-navigation .nav-item.active > .nav-link-btn, .site-navigation .nav-link-btn:hover,
+  .site-navigation .dropdown-item-link.active, .site-navigation .dropdown-item-link:hover,
+  .mobile-quick-link:hover,
+  .filter-pill.active, .filter-pill:hover,
+  .pccoe-tabs .nav-link.active, .pccoe-tabs .nav-link:hover,
+  .access-btn.active, .access-btn:hover,
+  .btn-group .btn.active, .btn:hover,
+  .accordion-button:not(.collapsed), .accordion-button:hover,
+  .glance-btn:hover, .btn-personal-web:hover, .badge-scopus:hover, .badge-scholar:hover,
+  .testi-nav-btn:hover, .faculty-btn:hover, .faculty-btn-icon:hover,
+  .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn,
+  .footer-social-link:hover, .quick-access-link:hover, .back-to-top-btn:hover) :is(*, span, span:not(.badge), i, strong, small) {
+  color: #000000 !important;
+  background-color: transparent !important;
+}
+
+/* Focus outline: 2px solid white with offset */
+html.contrast-high :focus-visible,
+body.contrast-high :focus-visible {
+  outline: 2px solid #ffffff !important;
+  outline-offset: 2px !important;
 }
