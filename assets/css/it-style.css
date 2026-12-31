@@ -397,181 +397,8 @@
 }
 
 /* --------------------------------------------------------------------------
-   4. Faculty Directory Accordion & Table View Styles
+   4. Shared Table Avatar & Utility Helpers
    -------------------------------------------------------------------------- */
-.faculty-accordion-container {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.faculty-header-left {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-width: 0;
-}
-
-.faculty-thumb-img {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  object-fit: cover;
-  object-position: center top;
-  border: 2px solid var(--pccoe-gold-primary);
-  flex-shrink: 0;
-}
-
-.faculty-header-title {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  min-width: 0;
-  font-weight: 700;
-  color: var(--pccoe-navy-darkest);
-  font-size: 0.92rem;
-}
-
-.faculty-header-badge {
-  display: inline-block;
-  align-self: flex-start;
-  font-size: 0.7rem;
-  font-weight: 700;
-  padding: 2px 8px;
-  border-radius: var(--radius-full);
-  background: var(--pccoe-navy-subtle);
-  color: var(--pccoe-navy-darkest);
-}
-
-.faculty-header-badge.leadership {
-  background: var(--pccoe-gold-soft);
-  color: var(--pccoe-gold-dark);
-}
-
-.faculty-header-chevron {
-  color: var(--pccoe-navy);
-  transition: transform var(--transition-fast);
-  flex-shrink: 0;
-}
-
-.faculty-accordion-item.open .faculty-header-chevron {
-  transform: rotate(180deg);
-}
-
-.faculty-profile-split {
-  display: grid;
-  grid-template-columns: 200px 1fr;
-  gap: 1.5rem;
-  align-items: start;
-}
-
-@media (max-width: 767.98px) {
-  .faculty-profile-split {
-    grid-template-columns: 1fr;
-  }
-}
-
-.faculty-profile-left {
-  text-align: center;
-  padding: 12px;
-  background: var(--pccoe-navy-wash);
-  border: 1px solid var(--pccoe-navy-subtle);
-  border-radius: var(--radius-md);
-}
-
-.faculty-full-photo {
-  width: 140px;
-  height: 160px;
-  object-fit: cover;
-  object-position: center top;
-  border-radius: var(--radius-sm);
-  border: 2px solid var(--pccoe-gold-primary);
-  margin: 0 auto 10px;
-}
-
-.faculty-left-name {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 0.95rem;
-  color: var(--pccoe-navy-darkest);
-}
-
-.faculty-left-desig {
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--pccoe-navy);
-  margin-top: 2px;
-}
-
-.btn-personal-web {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 12px;
-  border-radius: var(--radius-full);
-  background: var(--pccoe-navy);
-  color: #ffffff;
-  font-size: 0.75rem;
-  font-weight: 700;
-}
-
-.btn-personal-web:hover {
-  background: var(--pccoe-navy-darkest);
-  color: #ffffff;
-}
-
-.faculty-detail-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.86rem;
-}
-
-.faculty-detail-table th,
-.faculty-detail-table td {
-  padding: 8px 10px;
-  border: 1px solid var(--border-light);
-  vertical-align: top;
-}
-
-.faculty-detail-table th {
-  width: 140px;
-  background: #f8fafc;
-  color: var(--pccoe-navy-darkest);
-  font-weight: 700;
-}
-
-.faculty-scholar-badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.badge-scopus,
-.badge-scholar {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 4px 10px;
-  border-radius: var(--radius-full);
-  font-size: 0.76rem;
-  font-weight: 700;
-  background: var(--pccoe-navy-wash);
-  color: var(--pccoe-navy);
-  border: 1px solid var(--pccoe-navy-subtle);
-}
-
-.badge-scopus:hover,
-.badge-scholar:hover {
-  background: var(--pccoe-navy);
-  color: #ffffff;
-}
-
-.table-faculty-cell {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
 .table-faculty-avatar {
   width: 40px;
   height: 40px;
@@ -581,32 +408,12 @@
   flex-shrink: 0;
 }
 
-.table-faculty-name {
-  font-weight: 700;
-  color: var(--pccoe-navy-darkest);
-}
-
-.table-faculty-role {
-  font-size: 0.76rem;
-  color: var(--text-muted);
-}
-
-.faculty-btn-icon-sm {
-  width: 26px;
-  height: 26px;
-  font-size: 0.75rem;
-}
-
 .hod-portrait-card {
   border-top: 3px solid var(--pccoe-gold-primary);
 }
 
 .w-50px {
   width: 50px;
-}
-
-.mw-250 {
-  max-width: 250px;
 }
 
 .page-transitioning {
@@ -808,11 +615,8 @@ html.contrast-high[lang][class*="contrast"][class*="high"] :is(header, nav, main
   .gallery-card, .mca-recruiter-logo-card, .pccoe-recruiter-logo-card, .pccoe-poster-stage,
   .event-poster-btn, .event-poster-zoom, .testimonial-modern-card, .testi-nav-btn, .testi-bullet,
   .coordinator-profile-card, .hod-portrait-card, .profile-message,
-  .faculty-card, .faculty-toolbar-card, .faculty-search-box, .faculty-accordion-item,
-  .faculty-accordion-header, .faculty-accordion-body, .faculty-profile-left,
-  .faculty-detail-table th, .faculty-detail-table td, .faculty-domain-tag,
-  .faculty-header-badge, .faculty-card-role-badge, .faculty-btn, .faculty-btn-icon,
-  .btn-personal-web, .badge-scopus, .badge-scholar,
+  .faculty-card, .faculty-toolbar-card, .faculty-search-box,
+  .faculty-domain-tag, .faculty-btn, .faculty-btn-icon,
   .pccoe-outcome-card, .pccoe-outcome-item, .pccoe-outcome-code,
   .accordion-item, .accordion-button, .accordion-body,
   .notice-card, .notice-item, .notice-date, .list-group-item,
@@ -841,11 +645,8 @@ body.contrast-high :is(header, nav, main, aside, footer, section, article,
   .gallery-card, .mca-recruiter-logo-card, .pccoe-recruiter-logo-card, .pccoe-poster-stage,
   .event-poster-btn, .event-poster-zoom, .testimonial-modern-card, .testi-nav-btn, .testi-bullet,
   .coordinator-profile-card, .hod-portrait-card, .profile-message,
-  .faculty-card, .faculty-toolbar-card, .faculty-search-box, .faculty-accordion-item,
-  .faculty-accordion-header, .faculty-accordion-body, .faculty-profile-left,
-  .faculty-detail-table th, .faculty-detail-table td, .faculty-domain-tag,
-  .faculty-header-badge, .faculty-card-role-badge, .faculty-btn, .faculty-btn-icon,
-  .btn-personal-web, .badge-scopus, .badge-scholar,
+  .faculty-card, .faculty-toolbar-card, .faculty-search-box,
+  .faculty-domain-tag, .faculty-btn, .faculty-btn-icon,
   .pccoe-outcome-card, .pccoe-outcome-item, .pccoe-outcome-code,
   .accordion-item, .accordion-button, .accordion-body,
   .notice-card, .notice-item, .notice-date, .list-group-item,
@@ -865,9 +666,8 @@ html.contrast-high :is(.top-strip, .top-enquiry-link, .dept-title-text, .site-na
   .sitemap-sidebar-card, .sitemap-group, .department-toggle, .sidebar-card, .card, .card-footer,
   .content-card, .content-block-card, .glance-card, .glance-media-box, .glance-btn, .pillar-mini-card,
   .pdf-card, .metric-card, .metric-icon-box, .coordinator-profile-card, .profile-message,
-  .faculty-card, .faculty-toolbar-card, .faculty-search-box, .faculty-accordion-item, .faculty-profile-left,
-  .faculty-header-badge, .faculty-card-role-badge, .faculty-domain-tag, .faculty-btn, .faculty-btn-icon,
-  .btn-personal-web, .badge-scopus, .badge-scholar,
+  .faculty-card, .faculty-toolbar-card, .faculty-search-box,
+  .faculty-domain-tag, .faculty-btn, .faculty-btn-icon,
   .pccoe-outcome-card, .pccoe-recruiter-logo-card, .pccoe-poster-stage, .event-poster-btn, .aiml-gallery-card,
   .testimonial-modern-card, .testi-nav-btn, .testi-bullet, .slider-arrow-btn,
   .pccoe-contact-item, .pccoe-contact-icon, .accordion-item, .modal-content, .list-group-item,
@@ -879,9 +679,8 @@ body.contrast-high :is(.top-strip, .top-enquiry-link, .dept-title-text, .site-na
   .sitemap-sidebar-card, .sitemap-group, .department-toggle, .sidebar-card, .card, .card-footer,
   .content-card, .content-block-card, .glance-card, .glance-media-box, .glance-btn, .pillar-mini-card,
   .pdf-card, .metric-card, .metric-icon-box, .coordinator-profile-card, .profile-message,
-  .faculty-card, .faculty-toolbar-card, .faculty-search-box, .faculty-accordion-item, .faculty-profile-left,
-  .faculty-header-badge, .faculty-card-role-badge, .faculty-domain-tag, .faculty-btn, .faculty-btn-icon,
-  .btn-personal-web, .badge-scopus, .badge-scholar,
+  .faculty-card, .faculty-toolbar-card, .faculty-search-box,
+  .faculty-domain-tag, .faculty-btn, .faculty-btn-icon,
   .pccoe-outcome-card, .pccoe-recruiter-logo-card, .pccoe-poster-stage, .event-poster-btn, .aiml-gallery-card,
   .testimonial-modern-card, .testi-nav-btn, .testi-bullet, .slider-arrow-btn,
   .pccoe-contact-item, .pccoe-contact-icon, .accordion-item, .modal-content, .list-group-item,
@@ -942,12 +741,12 @@ body.contrast-high ::placeholder {
 }
 
 html.contrast-high :is(.nav-link-btn, .dropdown-item-link, .mobile-quick-link, .sitemap-direct-link, .sitemap-sublink,
-  .important-link-item, .btn, .pdf-card, .pccoe-pill-pdf, .pdf-pill-btn, .glance-btn, .btn-personal-web,
-  .badge-scopus, .badge-scholar, .footer-social-link, .quick-access-link, .top-enquiry-link, .logo-link,
+  .important-link-item, .btn, .pdf-card, .pccoe-pill-pdf, .pdf-pill-btn, .glance-btn,
+  .footer-social-link, .quick-access-link, .top-enquiry-link, .logo-link,
   .faculty-btn, .faculty-btn-icon),
 html.contrast-high[lang][class*="contrast"][class*="high"] body.contrast-high :is(.nav-link-btn, .dropdown-item-link, .mobile-quick-link, .sitemap-direct-link, .sitemap-sublink,
-  .important-link-item, .btn, .pdf-card, .pccoe-pill-pdf, .pdf-pill-btn, .glance-btn, .btn-personal-web,
-  .badge-scopus, .badge-scholar, .footer-social-link, .quick-access-link, .top-enquiry-link, .logo-link,
+  .important-link-item, .btn, .pdf-card, .pccoe-pill-pdf, .pdf-pill-btn, .glance-btn,
+  .footer-social-link, .quick-access-link, .top-enquiry-link, .logo-link,
   .faculty-btn, .faculty-btn-icon) {
   text-decoration: none !important;
 }
@@ -985,7 +784,7 @@ html.contrast-high[lang][class*="contrast"][class*="high"] body.contrast-high :i
   .access-btn.active, .access-btn:hover,
   .btn-group .btn.active, .btn:hover,
   .accordion-button:not(.collapsed), .accordion-button:hover,
-  .glance-btn:hover, .btn-personal-web:hover, .badge-scopus:hover, .badge-scholar:hover,
+  .glance-btn:hover,
   .testi-nav-btn:hover, .testi-bullet.active,
   .faculty-btn:hover, .faculty-btn-icon:hover,
   .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn,
@@ -1002,7 +801,7 @@ html.contrast-high[lang][class*="contrast"][class*="high"] :is(.sitemap-direct-l
   .access-btn.active, .access-btn:hover,
   .btn-group .btn.active, .btn:hover,
   .accordion-button:not(.collapsed), .accordion-button:hover,
-  .glance-btn:hover, .btn-personal-web:hover, .badge-scopus:hover, .badge-scholar:hover,
+  .glance-btn:hover,
   .testi-nav-btn:hover, .testi-bullet.active,
   .faculty-btn:hover, .faculty-btn-icon:hover,
   .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn,
@@ -1029,7 +828,7 @@ html.contrast-high[lang][class*="contrast"][class*="high"] body.contrast-high :i
   .access-btn.active, .access-btn:hover,
   .btn-group .btn.active, .btn:hover,
   .accordion-button:not(.collapsed), .accordion-button:hover,
-  .glance-btn:hover, .btn-personal-web:hover, .badge-scopus:hover, .badge-scholar:hover,
+  .glance-btn:hover,
   .testi-nav-btn:hover, .faculty-btn:hover, .faculty-btn-icon:hover,
   .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn,
   .footer-social-link:hover, .quick-access-link:hover, .back-to-top-btn:hover) :is(*, span, span:not(.badge), i, strong, small),
@@ -1045,7 +844,7 @@ html.contrast-high[lang][class*="contrast"][class*="high"] :is(.sitemap-direct-l
   .access-btn.active, .access-btn:hover,
   .btn-group .btn.active, .btn:hover,
   .accordion-button:not(.collapsed), .accordion-button:hover,
-  .glance-btn:hover, .btn-personal-web:hover, .badge-scopus:hover, .badge-scholar:hover,
+  .glance-btn:hover,
   .testi-nav-btn:hover, .faculty-btn:hover, .faculty-btn-icon:hover,
   .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn,
   .footer-social-link:hover, .quick-access-link:hover, .back-to-top-btn:hover) :is(*, span, span:not(.badge), i, strong, small) {

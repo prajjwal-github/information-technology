@@ -11,7 +11,7 @@ if (!defined('SITE_URL')) {
     define('SITE_URL', SITE_BASE_URL . '/');
 }
 if (!defined('ASSET_VERSION')) {
-    define('ASSET_VERSION', '20261231');
+    define('ASSET_VERSION', '20261231-2');
 }
 if (!defined('DEFAULT_OG_IMAGE')) {
     define('DEFAULT_OG_IMAGE', SITE_BASE_URL . '/assets/images/common/logo/pccoe-logo.webp');
