@@ -44,7 +44,7 @@ include __DIR__ . '/partials/page-banner.php';
                 <div class="col-md-8">
                   <div class="card-body">
                     <h3 class="h5 fw-bold text-navy-dark mb-2">IT students shines at IEEE Innovation &amp; Entrepreneurship Pitch Competition 2026!</h3>
-                    <p class="small text-secondary lh-relaxed mb-0">We are proud to announce that our TY IT students secured the Third Winner position at the IEEE Innovation &amp;amp; Entrepreneurship Pitch Competition 2026, held on 24 August 2026.<br><br>
+                    <p class="small text-secondary lh-relaxed mb-0">We are proud to announce that our TY IT students secured the Third Winner position at the IEEE Innovation &amp; Entrepreneurship Pitch Competition 2026, held on 24 August 2026.<br><br>
 												The team was also recognized as the Top Team among the 20 shortlisted teams, showcasing their innovative thinking, entrepreneurial spirit, and strong problem-solving approach.<br><br>
 												Team Members:Madhav Khobare | Om Bharambe | Sidhant Mattoo | Atharva Lokhande | Ojas Barhate
 												Mentor: Mrs. Tanuja S. Patankar<br><br>

@@ -46,7 +46,8 @@ const IT_FACULTY_DATA = [
     "image": "assets/images/common/faculty-profile/faculty-rajesh-phursule.jpg",
     "personalWebsite": "https://sites.google.com/view/dr-rajesh-phursule?pli=1",
     "googleScholar": "https://scholar.google.com/citations?user=9gisL74AAAAJ&hl=en",
-    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57835559400"
+    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57835559400",
+    "webOfScience": "https://www.webofscience.com/wos/author/record/AEQ-2136-2022"
   },
   {
     "id": 4,
@@ -106,7 +107,10 @@ const IT_FACULTY_DATA = [
     "image": "assets/images/common/faculty-profile/faculty-sandhya-waghere.jpg",
     "personalWebsite": "https://sites.google.com/view/sandhyaswaghere/home",
     "googleScholar": "",
-    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57191415393"
+    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57191415393",
+    "webOfScience": "https://www.webofscience.com/wos/woscc/summary/b0d976cb-e187-4395-a4de-68c3e4c5bca9-0100ddf9cc/date-descending/1",
+    "orcid": "https://orcid.org/0000-0002-2349-9639",
+    "publons": "https://www.webofscience.com/wos/author/record/KYP-7956-2024"
   },
   {
     "id": 8,
@@ -121,7 +125,8 @@ const IT_FACULTY_DATA = [
     "image": "assets/images/common/faculty-profile/faculty-tanuja-patankar.jpg",
     "personalWebsite": "https://sites.google.com/view/tanuja-patankar",
     "googleScholar": "https://scholar.google.co.in/citations?user=OEXNSpIAAAAJ",
-    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=55816540900"
+    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=55816540900",
+    "webOfScience": "https://publons.com/wos-op/researcher/2145414/tanuja-shamkant-sali/"
   },
   {
     "id": 9,
@@ -136,7 +141,8 @@ const IT_FACULTY_DATA = [
     "image": "assets/images/common/faculty-profile/faculty-babita-jane.png",
     "personalWebsite": "https://sites.google.com/view/babita-jane",
     "googleScholar": "https://scholar.google.com/citations?user=vOSBO88AAAAJ&hl=en",
-    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57228039800"
+    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57228039800",
+    "webOfScience": "https://www.webofscience.com/wos/author/record/3493488"
   },
   {
     "id": 10,
@@ -166,7 +172,8 @@ const IT_FACULTY_DATA = [
     "image": "assets/images/common/faculty-profile/faculty-maya-bembde.jpg",
     "personalWebsite": "https://sites.google.com/view/dr-maya-s-bembde/home",
     "googleScholar": "https://scholar.google.com/citations?user=UPSVINIAAAAJ&hl=en",
-    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57191991646"
+    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57191991646",
+    "webOfScience": "https://www.webofscience.com/wos/author/record/2448270"
   },
   {
     "id": 12,
@@ -241,7 +248,8 @@ const IT_FACULTY_DATA = [
     "image": "assets/images/common/faculty-profile/faculty-alpana-borse.jpg",
     "personalWebsite": "https://sites.google.com/view/alpanaborse",
     "googleScholar": "https://scholar.google.com/citations?user=L54Gg1kAAAAJ&hl=en",
-    "scopus": ""
+    "scopus": "",
+    "youtube": "https://www.youtube.com/channel/UCYPj7U5faPs0oROWSSok8yQ"
   },
   {
     "id": 17,
@@ -361,7 +369,8 @@ const IT_FACULTY_DATA = [
     "image": "assets/images/common/faculty-profile/faculty-jyoti-manoorkar.webp",
     "personalWebsite": "",
     "googleScholar": "https://scholar.google.com/citations?user=t3896KcAAAAJ&hl=en",
-    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=55334252400"
+    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=55334252400",
+    "scopus2": "https://www.scopus.com/authid/detail.uri?authorId=57189246206"
   },
   {
     "id": 25,
@@ -369,10 +378,12 @@ const IT_FACULTY_DATA = [
     "name": "Dr.R.Venkateswaran",
     "designation": "Adjunct Faculty",
     "category": "adjunct",
+    "company": "Persistent Systems Limited",
     "qualification": "",
     "experience": "17+ Years",
     "aoi": "",
     "email": "venkateswaranr@gmail.com",
+    "phone": "+91-9922434675",
     "image": "assets/images/common/faculty-profile/faculty-r-venkateswaran.jpg",
     "personalWebsite": "",
     "googleScholar": "",

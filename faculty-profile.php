@@ -130,22 +130,30 @@ $extraFooterScripts = <<<'HTML'
         col.className = 'col';
         const tags = (f.aoi || '').split(',').map(s => s.trim()).filter(Boolean).slice(0, 4)
           .map(t => `<span class="faculty-domain-tag">${esc(t)}</span>`).join('');
+        const actionLinks = [
+          f.personalWebsite ? `<a href="${esc(f.personalWebsite)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Personal Website" aria-label="Personal Website"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>` : '',
+          f.googleScholar ? `<a href="${esc(f.googleScholar)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar Profile"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a>` : '',
+          f.scopus ? `<a href="${esc(f.scopus)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Scopus Profile" aria-label="Scopus Profile"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a>` : '',
+          f.scopus2 ? `<a href="${esc(f.scopus2)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Scopus Profile 2" aria-label="Scopus Profile 2"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a>` : '',
+          f.webOfScience ? `<a href="${esc(f.webOfScience)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Web of Science Profile" aria-label="Web of Science Profile"><i class="fa-solid fa-book-open" aria-hidden="true"></i></a>` : '',
+          f.orcid ? `<a href="${esc(f.orcid)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="ORCiD" aria-label="ORCiD"><i class="fa-brands fa-orcid" aria-hidden="true"></i></a>` : '',
+          f.publons ? `<a href="${esc(f.publons)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Publons" aria-label="Publons"><i class="fa-solid fa-award" aria-hidden="true"></i></a>` : '',
+          f.youtube ? `<a href="${esc(f.youtube)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="YouTube Channel" aria-label="YouTube Channel"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>` : ''
+        ].filter(Boolean).join('');
         col.innerHTML = `
           <article class="faculty-card h-100 shadow-sm">
             <div class="faculty-avatar-box">
-              <img src="${esc(f.image)}" alt="${esc(f.name)}" class="faculty-avatar-img" loading="lazy" decoding="async">
+              <img src="${esc(f.image)}" alt="${esc(f.name)}" class="faculty-avatar-img" width="142" height="142" loading="lazy" decoding="async">
             </div>
             <h3 class="faculty-card-name">${esc(f.name)}</h3>
             ${f.designation ? `<div class="faculty-card-desig">${esc(f.designation)}</div>` : ''}
+            ${f.company ? `<div class="faculty-card-qual">${esc(f.company)}</div>` : ''}
             ${f.qualification ? `<div class="faculty-card-qual">${esc(f.qualification)}</div>` : ''}
             ${f.experience ? `<div class="faculty-card-exp"><i class="fa-solid fa-clock" aria-hidden="true"></i> ${esc(f.experience)}</div>` : ''}
             ${tags ? `<div class="faculty-card-domains">${tags}</div>` : ''}
             ${f.email ? `<div class="w-100 text-center mb-2"><a href="mailto:${esc(f.email)}" class="text-navy fw-semibold small text-break"><i class="fa-solid fa-envelope me-1" aria-hidden="true"></i>${esc(f.email)}</a></div>` : ''}
-            <div class="faculty-card-actions">
-              ${f.personalWebsite ? `<a href="${esc(f.personalWebsite)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Personal Website"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>` : ''}
-              ${f.googleScholar ? `<a href="${esc(f.googleScholar)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Google Scholar"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a>` : ''}
-              ${f.scopus ? `<a href="${esc(f.scopus)}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Scopus"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a>` : ''}
-            </div>
+            ${f.phone ? `<div class="w-100 text-center mb-2"><a href="tel:${esc(f.phone.replace(/[^+\d]/g, ''))}" class="text-navy fw-semibold small"><i class="fa-solid fa-phone me-1" aria-hidden="true"></i>${esc(f.phone)}</a></div>` : ''}
+            ${actionLinks ? `<div class="faculty-card-actions">${actionLinks}</div>` : ''}
           </article>`;
         gridContainer.appendChild(col);
       });
@@ -154,7 +162,7 @@ $extraFooterScripts = <<<'HTML'
     function applyFilter() {
       const filtered = data.filter(item => {
         const matchesCategory = matchesCategoryFilter(item, activeCategory);
-        const hay = `${item.title} ${item.name} ${item.designation} ${item.aoi} ${item.qualification} ${item.email}`.toLowerCase();
+        const hay = `${item.title} ${item.name} ${item.designation} ${item.company || ''} ${item.aoi} ${item.qualification} ${item.email} ${item.phone || ''}`.toLowerCase();
         return matchesCategory && (!searchText || hay.includes(searchText));
       });
       if (filtered.length === 0) {
