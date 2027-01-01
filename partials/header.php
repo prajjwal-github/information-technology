@@ -24,6 +24,10 @@ $sidebarSection = $sidebarSection ?? '';
       </div>
 
       <div class="top-links">
+        <a class="top-enquiry-link" href="http://www.pccoepune.com/international-admissions.php" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-globe" aria-hidden="true"></i> International Admission Enquiry
+        </a>
+        <span class="strip-divider" aria-hidden="true">|</span>
         <a class="top-enquiry-link" href="https://forms.zohopublic.in/dmteampcco1/form/PCETForm/formperma/tYvqjs2MVyQV3phz1vyaomCABN2zsmOV12BKDcKD3ck" target="_blank" rel="noopener noreferrer">
           <i class="fa-solid fa-bolt" aria-hidden="true"></i> Admission Enquiry
         </a>

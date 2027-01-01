@@ -15,32 +15,32 @@ include __DIR__ . '/partials/spotlight.php';
   <section class="broad-hero-section" aria-label="Department Photo Gallery and Banners">
     <div class="broad-slider-container">
       <div class="hero-slider">
-        <div class="slide-item active" data-caption="IT Team">
-          <img src="assets/images/undated/home/slider/it-team.webp" alt="IT Team" class="broad-slide-img" decoding="async">
+        <div class="slide-item active" data-caption="Algoverse">
+          <img src="assets/images/2026/home/slider/algoverse.webp" alt="Algoverse" class="broad-slide-img" width="1400" height="525" decoding="async">
         </div>
-        <div class="slide-item" data-caption="B.Tech Batch 2024-25">
-          <img src="assets/images/2024-25/home/slider/btech-batch-2024-25.webp" alt="B.Tech Batch 2024-25" class="broad-slide-img" loading="lazy" decoding="async">
+        <div class="slide-item" data-caption="Pramanik">
+          <img src="assets/images/2026/home/slider/pramanik.webp" alt="Pramanik" class="broad-slide-img" width="1400" height="525" loading="lazy" decoding="async">
         </div>
-        <div class="slide-item" data-caption="Final Year B.Tech Batch 2024-25">
-          <img src="assets/images/2024-25/home/slider/final-year-btech-batch-2024-25.webp" alt="Final Year B.Tech Batch 2024-25" class="broad-slide-img" loading="lazy" decoding="async">
+        <div class="slide-item" data-caption="IEEE InventPitch">
+          <img src="assets/images/2026/home/slider/ieee-invent-pitch.webp" alt="IEEE InventPitch" class="broad-slide-img" width="1400" height="467" loading="lazy" decoding="async">
         </div>
-        <div class="slide-item" data-caption="Akshardhara Inauguration">
-          <img src="assets/images/undated/home/slider/akshardhara-inauguration.webp" alt="Akshardhara Inauguration" class="broad-slide-img" loading="lazy" decoding="async">
+        <div class="slide-item" data-caption="Ideaforge">
+          <img src="assets/images/2026/home/slider/ideaforge.webp" alt="Ideaforge" class="broad-slide-img" width="1400" height="467" loading="lazy" decoding="async">
         </div>
-        <div class="slide-item" data-caption="IEEE &amp; ITSA Team">
-          <img src="assets/images/undated/home/slider/ieee-itsa-team.webp" alt="IEEE &amp; ITSA Team" class="broad-slide-img" loading="lazy" decoding="async">
+        <div class="slide-item" data-caption="SIH_2025">
+          <img src="assets/images/2026/home/slider/sih-2025.webp" alt="SIH_2025" class="broad-slide-img" width="1400" height="467" loading="lazy" decoding="async">
         </div>
-        <div class="slide-item" data-caption="MS-Excel Workshop">
-          <img src="assets/images/undated/home/slider/ms-excel-workshop.webp" alt="MS-Excel Workshop" class="broad-slide-img" loading="lazy" decoding="async">
+        <div class="slide-item" data-caption="InventPitch">
+          <img src="assets/images/2026/home/slider/invent-pitch.webp" alt="InventPitch" class="broad-slide-img" width="1400" height="467" loading="lazy" decoding="async">
         </div>
-        <div class="slide-item" data-caption="SY Induction">
-          <img src="assets/images/undated/home/slider/sy-induction.webp" alt="SY Induction" class="broad-slide-img" loading="lazy" decoding="async">
+        <div class="slide-item" data-caption="students Internship achievement 1">
+          <img src="assets/images/2026/home/slider/internship-slider-2026-27-01.webp" alt="students Internship achievement 1" class="broad-slide-img" width="1600" height="500" loading="lazy" decoding="async">
         </div>
-        <div class="slide-item" data-caption="Teachers Day">
-          <img src="assets/images/undated/home/slider/teachers-day.webp" alt="Teachers Day" class="broad-slide-img" loading="lazy" decoding="async">
+        <div class="slide-item" data-caption="students Internship achievement 2">
+          <img src="assets/images/2026/home/slider/internship-slider-2026-27-02.webp" alt="students Internship achievement 2" class="broad-slide-img" width="1600" height="500" loading="lazy" decoding="async">
         </div>
-        <div class="slide-item" data-caption="FY - M/Tech. Induction">
-          <img src="assets/images/undated/home/slider/fy-mtech-induction.webp" alt="FY - M/Tech. Induction" class="broad-slide-img" loading="lazy" decoding="async">
+        <div class="slide-item" data-caption="students Internship achievement 3">
+          <img src="assets/images/2026/home/slider/internship-slider-2026-27-03.webp" alt="students Internship achievement 3" class="broad-slide-img" width="1600" height="500" loading="lazy" decoding="async">
         </div>
 
         <button type="button" class="slider-arrow-btn prev" aria-label="Previous Slide">
@@ -51,7 +51,7 @@ include __DIR__ . '/partials/spotlight.php';
         </button>
 
         <div class="hero-caption-overlay">
-          <span class="hero-caption-text">IT Team</span>
+          <span class="hero-caption-text">Algoverse</span>
         </div>
       </div>
     </div>
@@ -79,7 +79,7 @@ include __DIR__ . '/partials/spotlight.php';
           </div>
           <div class="block-body">
             <p class="about-dept-intro">
-              Course started in the year 2001 with a vision to develop high quality Information Technology professionals through
+              <strong>Information Technology</strong> Course started in the year 2001 with a vision to develop high quality Information Technology professionals through
               Quality Education and dedicated faculty. The Information Technology Department has well established state of the art
               computer laboratories and class rooms equipped with modern teaching aids and computing facilities. It is a measure of
               its success that in a short span of time, the institution gives out a promise of attaining excellence and keeping

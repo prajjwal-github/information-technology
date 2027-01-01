@@ -54,7 +54,7 @@ $extraFooterScripts = $extraFooterScripts ?? '';
         <div class="col-12 col-lg-3 col-md-6 footer-col">
           <ul class="footer-nav-menu">
             <li><a href="#" class="footer-menu-heading">Quick Links</a></li>
-            <li><a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer">About PCCOE</a></li>
+            <li><a href="http://www.pccoepune.com/best-engineering-college-in-akurdi.php" target="_blank" rel="noopener noreferrer">About PCCOE</a></li>
             <li><a href="http://pcet.org.in/" target="_blank" rel="noopener noreferrer">About PCET</a></li>
             <li><a href="http://www.unipune.ac.in/" target="_blank" rel="noopener noreferrer">Savitribai Phule Pune University</a></li>
             <li><a href="https://www.aicte-india.org/" target="_blank" rel="noopener noreferrer">All India Council for Technical Education</a></li>
