@@ -90,8 +90,8 @@ include __DIR__ . '/partials/page-banner.php';
   </div>
 
 <?php
-$extraFooterScripts = <<<'HTML'
-  <script src="data/faculty-data.js"></script>
+$dataJsSrc = 'data/faculty-data.js?v=' . rawurlencode(ASSET_VERSION);
+$extraFooterScripts = '  <script src="' . e($dataJsSrc) . '"></script>' . "\n" . <<<'HTML'
   <script>
   document.addEventListener('DOMContentLoaded', () => {
     const data = typeof IT_FACULTY_DATA !== 'undefined' ? IT_FACULTY_DATA : [];
