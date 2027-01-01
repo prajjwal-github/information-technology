@@ -63,26 +63,32 @@
   }
 }
 
-/* Req #3: Bold (700) single-row desktop menu at 1280px, 1366px, and 1536px */
+/* Req #3: Bold (700) single-row desktop menu at 1280px, 1366px, and 1536px (including active item) */
 @media (min-width: 1200px) {
   .site-navigation .nav-list {
     flex-wrap: nowrap;
   }
-  .site-navigation .nav-link-btn {
+  .site-navigation .nav-link-btn,
+  .site-navigation .nav-item.active > .nav-link-btn,
+  .site-navigation .nav-item.active .nav-link-btn {
     font-weight: 700;
     padding: 0 7px;
   }
 }
 
 @media (min-width: 1200px) and (max-width: 1399.98px) {
-  .site-navigation .nav-link-btn {
+  .site-navigation .nav-link-btn,
+  .site-navigation .nav-item.active > .nav-link-btn,
+  .site-navigation .nav-item.active .nav-link-btn {
     padding: 0 6px;
     letter-spacing: 0.01em;
   }
 }
 
 @media (max-width: 1199.98px) {
-  .site-navigation .nav-link-btn {
+  .site-navigation .nav-link-btn,
+  .site-navigation .nav-item.active > .nav-link-btn,
+  .site-navigation .nav-item.active .nav-link-btn {
     font-weight: 700;
   }
 }
@@ -104,16 +110,9 @@
   box-shadow: var(--shadow-sidebar);
 }
 
-/* Job 1: Left-align Department Portal sidebar sub-items & keep chevron-to-text gap consistent */
+/* Keep wrapped Department Portal sub-link text left-aligned with Soham's text-first markup */
 .sidebar-wrapper #department-links .sidebar-nav-item > a.sitemap-sublink {
-  justify-content: flex-start;
-  gap: 8px;
   text-align: left;
-  padding: 7px 14px 7px 26px;
-}
-
-.sidebar-wrapper #department-links .sidebar-nav-item > a.sitemap-sublink:hover {
-  padding-left: 29px;
 }
 
 .site-navigation #mobileNavDrawer .dropdown-item-link {
@@ -605,7 +604,8 @@ html.contrast-high[lang][class*="contrast"][class*="high"] :is(header, nav, main
   .card, .card-header, .card-header.bg-info, .card-body, .card-footer,
   .content-card, .content-card-header, .content-block-card, .block-header,
   .hero-slider, .broad-slider-container, .carousel-inner, .hero-caption-overlay, .slider-arrow-btn,
-  .modal-backdrop, .modal-backdrop.show,
+  .mobile-backdrop, .modal-backdrop, .modal-backdrop.show,
+  .pill-count, .filter-pill.active .pill-count,
   .glance-card, .glance-media-box, .glance-icon-stage, .glance-btn,
   .pillar-mini-card, .pdf-card, .pdf-compact-card,
   .metric-card, .metric-icon-box, .highlights-panel, .highlight-item,
@@ -635,7 +635,8 @@ body.contrast-high :is(header, nav, main, aside, footer, section, article,
   .card, .card-header, .card-header.bg-info, .card-body, .card-footer,
   .content-card, .content-card-header, .content-block-card, .block-header,
   .hero-slider, .broad-slider-container, .carousel-inner, .hero-caption-overlay, .slider-arrow-btn,
-  .modal-backdrop, .modal-backdrop.show,
+  .mobile-backdrop, .modal-backdrop, .modal-backdrop.show,
+  .pill-count, .filter-pill.active .pill-count,
   .glance-card, .glance-media-box, .glance-icon-stage, .glance-btn,
   .pillar-mini-card, .pdf-card, .pdf-compact-card,
   .metric-card, .metric-icon-box, .highlights-panel, .highlight-item,
@@ -719,13 +720,47 @@ body.contrast-high :is(.pdf-download-btn, .pdf-download-arrow, .pccoe-pill-pdf, 
   border: 1px solid #ffffff !important;
 }
 
-/* Tables: black cells, white 1px borders, thicker white header bottom border */
-html.contrast-high[lang][class*="contrast"][class*="high"] :is(.table, .table tr, .table th, .table td, .table thead th, .table tbody tr, .table tbody td, .table tbody th),
-body.contrast-high :is(.table, .table tr, .table th, .table td, .table thead th, .table tbody tr, .table tbody td, .table tbody th) {
+/* Tables: black cells, white 1px borders, thicker white header bottom border (override Soham tr:hover #262626) */
+html.contrast-high[lang][class*="contrast"][class*="high"] :is(.table, .table tr, .table th, .table td, .table thead th, .table tbody tr, .table tbody td, .table tbody th,
+  .table tbody tr:hover, .table tbody tr:hover > :is(th, td),
+  .bos-table tbody tr:hover, .bos-table tbody tr:hover > :is(th, td),
+  .dab-table tbody tr:hover, .dab-table tbody tr:hover > :is(th, td),
+  .infra-table tbody tr:hover, .infra-table tbody tr:hover > :is(th, td),
+  .placement-table tbody tr:hover, .placement-table tbody tr:hover > :is(th, td),
+  .ssi-table tbody tr:hover, .ssi-table tbody tr:hover > :is(th, td),
+  .syllabus-batch-table tbody tr:hover, .syllabus-batch-table tbody tr:hover > :is(th, td)),
+body.contrast-high :is(.table, .table tr, .table th, .table td, .table thead th, .table tbody tr, .table tbody td, .table tbody th,
+  .table tbody tr:hover, .table tbody tr:hover > :is(th, td),
+  .bos-table tbody tr:hover, .bos-table tbody tr:hover > :is(th, td),
+  .dab-table tbody tr:hover, .dab-table tbody tr:hover > :is(th, td),
+  .infra-table tbody tr:hover, .infra-table tbody tr:hover > :is(th, td),
+  .placement-table tbody tr:hover, .placement-table tbody tr:hover > :is(th, td),
+  .ssi-table tbody tr:hover, .ssi-table tbody tr:hover > :is(th, td),
+  .syllabus-batch-table tbody tr:hover, .syllabus-batch-table tbody tr:hover > :is(th, td)) {
   background: #000000 !important;
   background-color: #000000 !important;
+  background-image: none !important;
   color: #ffffff !important;
   border: 1px solid #ffffff !important;
+}
+
+/* Override Soham's #262626 / #d4d4d8 card & list hover rules back to pure #000000 & #ffffff */
+html.contrast-high[lang][class*="contrast"][class*="high"] :is(.highlight-item, .about-action-card, .pdf-card,
+  .facility-chip-card, .outcome-card, .syllabus-table-link, .list-group-item-action):hover,
+body.contrast-high :is(.highlight-item, .about-action-card, .pdf-card,
+  .facility-chip-card, .outcome-card, .syllabus-table-link, .list-group-item-action):hover {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html.contrast-high[lang][class*="contrast"][class*="high"] :is(.highlight-item, .about-action-card, .pdf-card,
+  .facility-chip-card, .outcome-card, .syllabus-table-link, .list-group-item-action):hover *,
+body.contrast-high :is(.highlight-item, .about-action-card, .pdf-card,
+  .facility-chip-card, .outcome-card, .syllabus-table-link, .list-group-item-action):hover * {
+  color: #ffffff !important;
 }
 
 html.contrast-high[lang][class*="contrast"][class*="high"] .table thead th,
@@ -773,41 +808,50 @@ body.contrast-high .nav-item.open > .nav-dropdown {
 
 /* Active, selected & hovered states: INVERTED (#FFFFFF bg, #000000 text & ALL child icons/spans) */
 html.contrast-high[lang][class*="contrast"][class*="high"] body.contrast-high :is(.sitemap-direct-link.active, .sitemap-direct-link:hover,
+  .sitemap-direct-link[aria-current="page"],
   .sitemap-group.active > .sitemap-group-btn, .sitemap-group-btn:hover,
   .sitemap-sublink.active, .sitemap-sublink:hover, #department-links a[aria-current="page"],
   .important-link-item:hover,
   .site-navigation .nav-item.active > .nav-link-btn, .site-navigation .nav-link-btn:hover,
+  .site-navigation .nav-item:hover > .nav-link-btn,
   .site-navigation .dropdown-item-link.active, .site-navigation .dropdown-item-link:hover,
-  .mobile-quick-link:hover,
+  .site-navigation .submenu-button:hover, .site-navigation .mobile-menu-toggle:hover, .site-navigation .mobile-drawer-close:hover,
+  .top-enquiry-link:hover, .mobile-quick-link:hover,
   .filter-pill.active, .filter-pill:hover,
   .pccoe-tabs .nav-link.active, .pccoe-tabs .nav-link:hover,
   .access-btn.active, .access-btn:hover,
   .btn-group .btn.active, .btn:hover,
+  .section-toggle-btn:hover, .accordion-tool-btn:hover, .slider-arrow-btn:hover,
   .accordion-button:not(.collapsed), .accordion-button:hover,
   .glance-btn:hover,
   .testi-nav-btn:hover, .testi-bullet.active,
   .faculty-btn:hover, .faculty-btn-icon:hover,
-  .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn,
+  .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn, .syllabus-table-link:hover .pdf-download-arrow,
   .footer-social-link:hover, .quick-access-link:hover, .back-to-top-btn:hover),
 html.contrast-high[lang][class*="contrast"][class*="high"] :is(.sitemap-direct-link.active, .sitemap-direct-link:hover,
+  .sitemap-direct-link[aria-current="page"],
   .sitemap-group.active > .sitemap-group-btn, .sitemap-group-btn:hover,
   .sitemap-sublink.active, .sitemap-sublink:hover, #department-links a[aria-current="page"],
   .important-link-item:hover,
   .site-navigation .nav-item.active > .nav-link-btn, .site-navigation .nav-link-btn:hover,
+  .site-navigation .nav-item:hover > .nav-link-btn,
   .site-navigation .dropdown-item-link.active, .site-navigation .dropdown-item-link:hover,
-  .mobile-quick-link:hover,
+  .site-navigation .submenu-button:hover, .site-navigation .mobile-menu-toggle:hover, .site-navigation .mobile-drawer-close:hover,
+  .top-enquiry-link:hover, .mobile-quick-link:hover,
   .filter-pill.active, .filter-pill:hover,
   .pccoe-tabs .nav-link.active, .pccoe-tabs .nav-link:hover,
   .access-btn.active, .access-btn:hover,
   .btn-group .btn.active, .btn:hover,
+  .section-toggle-btn:hover, .accordion-tool-btn:hover, .slider-arrow-btn:hover,
   .accordion-button:not(.collapsed), .accordion-button:hover,
   .glance-btn:hover,
   .testi-nav-btn:hover, .testi-bullet.active,
   .faculty-btn:hover, .faculty-btn-icon:hover,
-  .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn,
+  .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn, .syllabus-table-link:hover .pdf-download-arrow,
   .footer-social-link:hover, .quick-access-link:hover, .back-to-top-btn:hover) {
   background: #ffffff !important;
   background-color: #ffffff !important;
+  background-image: none !important;
   color: #000000 !important;
   border-color: #ffffff !important;
 }
@@ -817,36 +861,44 @@ html.contrast-high[lang][class*="contrast"][class*="high"] body.contrast-high .s
 }
 
 html.contrast-high[lang][class*="contrast"][class*="high"] body.contrast-high :is(.sitemap-direct-link.active, .sitemap-direct-link:hover,
+  .sitemap-direct-link[aria-current="page"],
   .sitemap-group.active > .sitemap-group-btn, .sitemap-group-btn:hover,
   .sitemap-sublink.active, .sitemap-sublink:hover, #department-links a[aria-current="page"],
   .important-link-item:hover,
   .site-navigation .nav-item.active > .nav-link-btn, .site-navigation .nav-link-btn:hover,
+  .site-navigation .nav-item:hover > .nav-link-btn,
   .site-navigation .dropdown-item-link.active, .site-navigation .dropdown-item-link:hover,
-  .mobile-quick-link:hover,
+  .site-navigation .submenu-button:hover, .site-navigation .mobile-menu-toggle:hover, .site-navigation .mobile-drawer-close:hover,
+  .top-enquiry-link:hover, .mobile-quick-link:hover,
   .filter-pill.active, .filter-pill:hover,
   .pccoe-tabs .nav-link.active, .pccoe-tabs .nav-link:hover,
   .access-btn.active, .access-btn:hover,
   .btn-group .btn.active, .btn:hover,
+  .section-toggle-btn:hover, .accordion-tool-btn:hover, .slider-arrow-btn:hover,
   .accordion-button:not(.collapsed), .accordion-button:hover,
   .glance-btn:hover,
   .testi-nav-btn:hover, .faculty-btn:hover, .faculty-btn-icon:hover,
-  .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn,
+  .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn, .syllabus-table-link:hover .pdf-download-arrow,
   .footer-social-link:hover, .quick-access-link:hover, .back-to-top-btn:hover) :is(*, span, span:not(.badge), i, strong, small),
 html.contrast-high[lang][class*="contrast"][class*="high"] :is(.sitemap-direct-link.active, .sitemap-direct-link:hover,
+  .sitemap-direct-link[aria-current="page"],
   .sitemap-group.active > .sitemap-group-btn, .sitemap-group-btn:hover,
   .sitemap-sublink.active, .sitemap-sublink:hover, #department-links a[aria-current="page"],
   .important-link-item:hover,
   .site-navigation .nav-item.active > .nav-link-btn, .site-navigation .nav-link-btn:hover,
+  .site-navigation .nav-item:hover > .nav-link-btn,
   .site-navigation .dropdown-item-link.active, .site-navigation .dropdown-item-link:hover,
-  .mobile-quick-link:hover,
+  .site-navigation .submenu-button:hover, .site-navigation .mobile-menu-toggle:hover, .site-navigation .mobile-drawer-close:hover,
+  .top-enquiry-link:hover, .mobile-quick-link:hover,
   .filter-pill.active, .filter-pill:hover,
   .pccoe-tabs .nav-link.active, .pccoe-tabs .nav-link:hover,
   .access-btn.active, .access-btn:hover,
   .btn-group .btn.active, .btn:hover,
+  .section-toggle-btn:hover, .accordion-tool-btn:hover, .slider-arrow-btn:hover,
   .accordion-button:not(.collapsed), .accordion-button:hover,
   .glance-btn:hover,
   .testi-nav-btn:hover, .faculty-btn:hover, .faculty-btn-icon:hover,
-  .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn,
+  .pccoe-pill-pdf:hover, .pdf-pill-btn:hover, .pdf-card:hover .pdf-download-btn, .syllabus-table-link:hover .pdf-download-arrow,
   .footer-social-link:hover, .quick-access-link:hover, .back-to-top-btn:hover) :is(*, span, span:not(.badge), i, strong, small) {
   color: #000000 !important;
   background-color: transparent !important;
