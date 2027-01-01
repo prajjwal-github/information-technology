@@ -48,7 +48,8 @@ $showHomeSidebarExtras = $showHomeSidebarExtras ?? false;
                    href="<?= pccoe_e($item['href']) ?>"
                    <?= $isExternal ? 'target="_blank" rel="noopener noreferrer"' : '' ?>
                    <?= $isSubActive ? 'aria-current="page"' : '' ?>>
-                  <i class="fa-solid fa-angle-right" aria-hidden="true"></i> <?= pccoe_e($item['label']) ?>
+                  <span><?= pccoe_e($item['label']) ?></span>
+                  <i class="fa-solid fa-angle-right" aria-hidden="true"></i>
                 </a>
               </li>
             <?php endforeach; ?>

@@ -403,27 +403,20 @@ function initMobileNav() {
     layout();
   }
 
-  // Spotlight play/pause toggle & focus pause
+  // Spotlight reduced-motion & focus handling
   const ticker = document.querySelector('.spotlight-ticker-viewport');
   if (ticker) {
-    const pause = document.createElement('button');
-    pause.className = 'ticker-control';
-    pause.type = 'button';
     const motion = matchMedia('(prefers-reduced-motion: reduce)');
-    function setPaused(paused) {
-      ticker.classList.toggle('manual', paused);
+    function syncMotion() {
+      ticker.classList.toggle('manual', motion.matches);
       ticker.scrollLeft = 0;
-      pause.textContent = paused ? '▶' : 'Ⅱ';
-      pause.setAttribute('aria-label', (paused ? 'Resume' : 'Pause') + ' Spotlight');
     }
-    pause.addEventListener('click', () => setPaused(!ticker.classList.contains('manual')));
     ticker.addEventListener('focusin', (event) => {
-      setPaused(true);
+      ticker.classList.add('manual');
       event.target.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     });
-    ticker.before(pause);
-    motion.addEventListener('change', () => setPaused(motion.matches));
-    setPaused(motion.matches);
+    motion.addEventListener('change', syncMotion);
+    syncMotion();
   }
 }
 
