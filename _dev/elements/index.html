@@ -65,6 +65,38 @@
       right: 20px;
       z-index: 1080;
     }
+
+@media (max-width: 1199.98px) {
+  .top-strip, .top-strip-inner { height: auto; line-height: 1.5; }
+  .top-strip-inner, .top-links, .top-contact-info, .access-tools,
+  .accreditation-ribbon, .dept-title-text {
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 100%;
+    gap: 6px;
+  }
+  .top-strip-inner { padding: 6px 12px; }
+  .top-strip a, .access-btn { min-width: 24px; min-height: 24px; }
+  .brand-header-grid { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .brand-text-center { min-width: 0; overflow-wrap: anywhere; }
+}
+@media (max-width: 575.98px) {
+  .brand-header-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .brand-text-center { grid-column: 1 / -1; grid-row: 2; }
+  .brand-logo-left, .brand-logo-right { justify-content: center; }
+  .dept-title-text, .accreditation-item { white-space: normal; }
+}
+
+    .catalog-hero .d-flex > div { min-width: 0; max-width: 100%; }
+    .catalog-hero .badge, .catalog-toolbar .badge, .badge {
+      white-space: normal;
+      overflow-wrap: anywhere;
+      line-height: 1.4;
+      font-size: .75rem;
+    }
+    @media (max-width: 767px), (max-height: 600px) {
+      .catalog-toolbar { position: static; }
+    }
   </style>
 </head>
 <body class="bg-light">
@@ -418,7 +450,7 @@
     <div class="brand-header-grid">
       <div class="brand-logo-left">
         <a href="index.php" title="PCCOE Portal">
-          <img src="../pccoe-aiml/assets/banner_img/pccoe-logo.webp" alt="PCCOE Logo" class="main-logo-img img-fluid">
+          <img src="../pccoe-aiml/assets/images/shared/branding/pccoe-logo.webp" alt="PCCOE Logo" class="main-logo-img img-fluid">
         </a>
       </div>
       <div class="brand-text-center">
@@ -439,7 +471,7 @@
       </div>
       <div class="brand-logo-right">
         <a href="http://pcet.org.in/" target="_blank" rel="noopener noreferrer" title="PCET Trust">
-          <img src="../pccoe-aiml/assets/banner_img/pcet-trust-logo.webp" alt="PCET Trust Logo" class="trust-logo-img img-fluid">
+          <img src="../pccoe-aiml/assets/images/shared/branding/pcet-trust-logo.webp" alt="PCET Trust Logo" class="trust-logo-img img-fluid">
         </a>
       </div>
     </div>
@@ -895,10 +927,10 @@
   <div class="broad-slider-container">
     <div class="hero-slider" data-demo-slider>
       <div class="slide-item active" data-caption="Welcome to PCCOE — Excellence in Engineering Education &amp; Research">
-        <img src="../pccoe-aiml/assets/images/slider/pccoe-campus.webp" alt="PCCOE Campus Showcase" class="broad-slide-img">
+        <img src="../pccoe-aiml/assets/images/home/pccoe-campus.webp" alt="PCCOE Campus Showcase" class="broad-slide-img">
       </div>
       <div class="slide-item" data-caption="State-of-the-Art Laboratories &amp; Industry-Integrated Learning Programs">
-        <img src="../pccoe-aiml/assets/images/slider/aiml-program-overview.webp" alt="Department Program Overview" class="broad-slide-img" loading="lazy" decoding="async">
+        <img src="../pccoe-aiml/assets/images/home/aiml-program-overview.webp" alt="Department Program Overview" class="broad-slide-img" loading="lazy" decoding="async">
       </div>
       <button type="button" class="slider-arrow-btn prev" aria-label="Previous slide">
         <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
@@ -2443,7 +2475,7 @@ document.querySelectorAll(&#x27;.sitemap-group-btn&#x27;).forEach((btn) =&gt; {
     <article class="faculty-card h-100">
       <span class="faculty-card-role-badge leadership">HOD</span>
       <div class="faculty-avatar-box">
-        <img src="../pccoe-aiml/assets/images/faculty/anuradha-thakare-hod.webp" alt="Faculty Member" class="faculty-avatar-img" loading="lazy" decoding="async">
+        <img src="../pccoe-aiml/assets/images/about-us/hod-desk/anuradha-thakare-hod.webp" alt="Faculty Member" class="faculty-avatar-img" loading="lazy" decoding="async">
       </div>
       <h3 class="faculty-card-name">Dr. Anuradha Thakare</h3>
       <div class="faculty-card-desig">Professor &amp; Head of Department</div>
@@ -2467,7 +2499,7 @@ document.querySelectorAll(&#x27;.sitemap-group-btn&#x27;).forEach((btn) =&gt; {
     <article class="faculty-card h-100">
       <span class="faculty-card-role-badge">SY Coordinator</span>
       <div class="faculty-avatar-box">
-        <img src="../pccoe-aiml/assets/images/faculty/ashwini-deshpande.webp" alt="Faculty Coordinator" class="faculty-avatar-img" loading="lazy" decoding="async">
+        <img src="../pccoe-aiml/assets/images/shared/faculty/ashwini-deshpande.webp" alt="Faculty Coordinator" class="faculty-avatar-img" loading="lazy" decoding="async">
       </div>
       <h3 class="faculty-card-name">Dr. Ashwini Deshpande</h3>
       <div class="faculty-card-desig">Assistant Professor</div>
@@ -2903,7 +2935,7 @@ document.querySelectorAll(&#x27;.sitemap-group-btn&#x27;).forEach((btn) =&gt; {
     <article class="glance-card h-100">
       <div class="glance-media-box hod-glance-box">
         <span class="glance-badge-tag">HOD Desk</span>
-        <img src="../pccoe-aiml/assets/images/faculty/anuradha-thakare-homepage.webp" alt="Head of Department" class="glance-img hod-portrait-mode" loading="lazy" decoding="async">
+        <img src="../pccoe-aiml/assets/images/home/anuradha-thakare-homepage.webp" alt="Head of Department" class="glance-img hod-portrait-mode" loading="lazy" decoding="async">
       </div>
       <div class="glance-body">
         <h3 class="glance-title">From the HOD's Desk</h3>
@@ -2916,7 +2948,7 @@ document.querySelectorAll(&#x27;.sitemap-group-btn&#x27;).forEach((btn) =&gt; {
     <article class="glance-card h-100">
       <div class="glance-media-box">
         <span class="glance-badge-tag">Industry Training</span>
-        <img src="../pccoe-aiml/assets/images/quantiphi-mentored-ai-ml-training.webp" alt="Industry Mentored Lab" class="glance-img" loading="lazy" decoding="async">
+        <img src="../pccoe-aiml/assets/images/home/quantiphi-mentored-ai-ml-training.webp" alt="Industry Mentored Lab" class="glance-img" loading="lazy" decoding="async">
       </div>
       <div class="glance-body">
         <h3 class="glance-title">Industry-Mentored Computing Labs</h3>
@@ -3376,7 +3408,7 @@ document.querySelectorAll(&#x27;.sitemap-group-btn&#x27;).forEach((btn) =&gt; {
       <div class="testimonial-slide-page">
         <article class="testimonial-modern-card h-100">
           <div class="testi-avatar-frame">
-            <img src="../pccoe-aiml/assets/images/aarya-hire.webp" alt="Aarya Hire" class="testi-avatar-img" loading="lazy" decoding="async">
+            <img src="../pccoe-aiml/assets/images/student-corner/aimsa/aarya-hire.webp" alt="Aarya Hire" class="testi-avatar-img" loading="lazy" decoding="async">
           </div>
           <div class="testi-name">Aarya Hire</div>
           <div class="testi-role">Software Engineer &bull; Batch 2024</div>
@@ -3385,7 +3417,7 @@ document.querySelectorAll(&#x27;.sitemap-group-btn&#x27;).forEach((btn) =&gt; {
         </article>
         <article class="testimonial-modern-card h-100">
           <div class="testi-avatar-frame">
-            <img src="../pccoe-aiml/assets/images/atharva-joshi.webp" alt="Atharva Joshi" class="testi-avatar-img" loading="lazy" decoding="async">
+            <img src="../pccoe-aiml/assets/images/student-corner/aimsa/atharva-joshi.webp" alt="Atharva Joshi" class="testi-avatar-img" loading="lazy" decoding="async">
           </div>
           <div class="testi-name">Atharva Joshi</div>
           <div class="testi-role">AI Research Intern &bull; Batch 2025</div>
@@ -3394,7 +3426,7 @@ document.querySelectorAll(&#x27;.sitemap-group-btn&#x27;).forEach((btn) =&gt; {
         </article>
         <article class="testimonial-modern-card h-100">
           <div class="testi-avatar-frame">
-            <img src="../pccoe-aiml/assets/images/harshal-nikalje.webp" alt="Harshal Nikalje" class="testi-avatar-img" loading="lazy" decoding="async">
+            <img src="../pccoe-aiml/assets/images/student-corner/aimsa/harshal-nikalje.webp" alt="Harshal Nikalje" class="testi-avatar-img" loading="lazy" decoding="async">
           </div>
           <div class="testi-name">Harshal Nikalje</div>
           <div class="testi-role">Systems Analyst &bull; Alumni</div>
@@ -3616,27 +3648,27 @@ document.querySelectorAll(&#x27;.sitemap-group-btn&#x27;).forEach((btn) =&gt; {
             <!-- Photo Gallery Grid & Compact Image Lightbox -->
 <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
   <div class="col">
-    <figure class="aiml-gallery-card mb-0" data-lightbox-src="../pccoe-entc/assets/images/about-entc-department.webp" data-lightbox-caption="Department Seminar &amp; Academic Hall">
+    <figure class="aiml-gallery-card mb-0" data-lightbox-src="../pccoe-entc/assets/images/about-us/about/new2.webp" data-lightbox-caption="Department Seminar &amp; Academic Hall">
       <div class="aiml-gallery-thumb">
-        <img src="../pccoe-entc/assets/images/about-entc-department.webp" alt="Department Seminar Hall" loading="lazy" decoding="async">
+        <img src="../pccoe-entc/assets/images/about-us/about/new2.webp" alt="Department Seminar Hall" loading="lazy" decoding="async">
         <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
       </div>
       <figcaption class="aiml-gallery-caption">Department Seminar &amp; Academic Hall</figcaption>
     </figure>
   </div>
   <div class="col">
-    <figure class="aiml-gallery-card mb-0" data-lightbox-src="../pccoe-entc/assets/images/abhiyantrix-2025.webp" data-lightbox-caption="Abhiyantrix Annual Project Exhibition">
+    <figure class="aiml-gallery-card mb-0" data-lightbox-src="../pccoe-entc/assets/images/shared/examples/abhiyantrix-2025.webp" data-lightbox-caption="Abhiyantrix Annual Project Exhibition">
       <div class="aiml-gallery-thumb">
-        <img src="../pccoe-entc/assets/images/abhiyantrix-2025.webp" alt="Abhiyantrix Project Exhibition" loading="lazy" decoding="async">
+        <img src="../pccoe-entc/assets/images/shared/examples/abhiyantrix-2025.webp" alt="Abhiyantrix Project Exhibition" loading="lazy" decoding="async">
         <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
       </div>
       <figcaption class="aiml-gallery-caption">Abhiyantrix Annual Project Exhibition</figcaption>
     </figure>
   </div>
   <div class="col">
-    <figure class="aiml-gallery-card mb-0" data-lightbox-src="../pccoe-aiml/assets/images/slider/aiml-program-overview.webp" data-lightbox-caption="Workshop &amp; Hands-On Training Session">
+    <figure class="aiml-gallery-card mb-0" data-lightbox-src="../pccoe-aiml/assets/images/home/aiml-program-overview.webp" data-lightbox-caption="Workshop &amp; Hands-On Training Session">
       <div class="aiml-gallery-thumb">
-        <img src="../pccoe-aiml/assets/images/slider/aiml-program-overview.webp" alt="Hands-On Workshop" loading="lazy" decoding="async">
+        <img src="../pccoe-aiml/assets/images/home/aiml-program-overview.webp" alt="Hands-On Workshop" loading="lazy" decoding="async">
         <span class="aiml-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
       </div>
       <figcaption class="aiml-gallery-caption">Workshop &amp; Hands-On Training Session</figcaption>
@@ -4187,7 +4219,7 @@ document.querySelectorAll(&#x27;[data-lightbox-src]&#x27;).forEach((card) =&gt; 
 <div class="hod-profile-layout">
   <article class="coordinator-profile-card text-center">
     <div class="profile-photo-wrap">
-      <img class="profile-photo" src="../pccoe-aiml/assets/images/pallavi-v-dhade.webp" alt="Coordinator Portrait" loading="lazy" decoding="async">
+      <img class="profile-photo" src="../pccoe-aiml/assets/images/shared/faculty/pallavi-v-dhade.webp" alt="Coordinator Portrait" loading="lazy" decoding="async">
     </div>
     <h3 class="faculty-card-name">Prof. Department Coordinator</h3>
     <div class="faculty-card-desig">Academic Coordinator</div>
@@ -4852,22 +4884,22 @@ document.querySelectorAll(&#x27;[data-lightbox-src]&#x27;).forEach((card) =&gt; 
 <div class="row row-cols-2 row-cols-sm-4 g-3">
   <div class="col">
     <div class="pccoe-recruiter-logo-card" title="KPIT">
-      <img src="../pccoe-mca/assets/images/recruiter-kpit.webp" alt="KPIT logo" loading="lazy" decoding="async">
+      <img src="../pccoe-mca/assets/images/placements/training-and-placement/recruiter-kpit.webp" alt="KPIT logo" loading="lazy" decoding="async">
     </div>
   </div>
   <div class="col">
     <div class="pccoe-recruiter-logo-card" title="IBM">
-      <img src="../pccoe-mca/assets/images/recruiter-ibm.webp" alt="IBM logo" loading="lazy" decoding="async">
+      <img src="../pccoe-mca/assets/images/placements/training-and-placement/recruiter-ibm.webp" alt="IBM logo" loading="lazy" decoding="async">
     </div>
   </div>
   <div class="col">
     <div class="pccoe-recruiter-logo-card" title="Infosys">
-      <img src="../pccoe-mca/assets/images/recruiter-infosys.webp" alt="Infosys logo" loading="lazy" decoding="async">
+      <img src="../pccoe-mca/assets/images/placements/training-and-placement/recruiter-infosys.webp" alt="Infosys logo" loading="lazy" decoding="async">
     </div>
   </div>
   <div class="col">
     <div class="pccoe-recruiter-logo-card" title="Capgemini">
-      <img src="../pccoe-mca/assets/images/recruiter-capgemini.webp" alt="Capgemini logo" loading="lazy" decoding="async">
+      <img src="../pccoe-mca/assets/images/placements/training-and-placement/recruiter-capgemini.webp" alt="Capgemini logo" loading="lazy" decoding="async">
     </div>
   </div>
 </div>
@@ -6279,10 +6311,10 @@ document.querySelectorAll(&#x27;[data-lightbox-src]&#x27;).forEach((card) =&gt; 
     <div id="demoFdpCarousel" class="carousel slide fdp-carousel" data-bs-ride="carousel" aria-label="Workshop photo carousel">
       <div class="carousel-inner">
         <div class="carousel-item active">
-          <img src="../pccoe-entc/assets/images/about-entc-department.webp" class="d-block w-100 object-fit-cover" alt="Workshop Slide 1" data-lightbox-src="../pccoe-entc/assets/images/about-entc-department.webp" data-lightbox-caption="Industry Collaboration Slide 1">
+          <img src="../pccoe-entc/assets/images/about-us/about/new2.webp" class="d-block w-100 object-fit-cover" alt="Workshop Slide 1" data-lightbox-src="../pccoe-entc/assets/images/about-us/about/new2.webp" data-lightbox-caption="Industry Collaboration Slide 1">
         </div>
         <div class="carousel-item">
-          <img src="../pccoe-entc/assets/images/abhiyantrix-2025.webp" class="d-block w-100 object-fit-cover" alt="Workshop Slide 2" data-lightbox-src="../pccoe-entc/assets/images/abhiyantrix-2025.webp" data-lightbox-caption="Industry Collaboration Slide 2" loading="lazy" decoding="async">
+          <img src="../pccoe-entc/assets/images/shared/examples/abhiyantrix-2025.webp" class="d-block w-100 object-fit-cover" alt="Workshop Slide 2" data-lightbox-src="../pccoe-entc/assets/images/shared/examples/abhiyantrix-2025.webp" data-lightbox-caption="Industry Collaboration Slide 2" loading="lazy" decoding="async">
         </div>
       </div>
       <button class="carousel-control-prev" type="button" data-bs-target="#demoFdpCarousel" data-bs-slide="prev">
@@ -6637,18 +6669,18 @@ document.querySelectorAll(&#x27;[data-lightbox-src]&#x27;).forEach((card) =&gt; 
 <div class="row g-3">
   <div class="col-md-4">
     <figure class="figure w-100 mb-0">
-      <img src="../pccoe-entc/assets/images/about-entc-department.webp" class="figure-img img-fluid w-100 h-200 object-fit-cover rounded-3 shadow-sm border" alt="Responsive cover photo" loading="lazy" decoding="async">
+      <img src="../pccoe-entc/assets/images/about-us/about/new2.webp" class="figure-img img-fluid w-100 h-200 object-fit-cover rounded-3 shadow-sm border" alt="Responsive cover photo" loading="lazy" decoding="async">
       <figcaption class="figure-caption text-center small text-secondary">Cover Frame (<code>.h-200.object-fit-cover</code>)</figcaption>
     </figure>
   </div>
   <div class="col-md-4">
     <figure class="figure w-100 mb-0">
-      <img src="../pccoe-entc/assets/images/abhiyantrix-2025.webp" class="figure-img img-fluid w-100 mh-240 object-fit-contain bg-light rounded-3 shadow-sm border p-2" alt="Uncropped chart or certificate" loading="lazy" decoding="async">
+      <img src="../pccoe-entc/assets/images/shared/examples/abhiyantrix-2025.webp" class="figure-img img-fluid w-100 mh-240 object-fit-contain bg-light rounded-3 shadow-sm border p-2" alt="Uncropped chart or certificate" loading="lazy" decoding="async">
       <figcaption class="figure-caption text-center small text-secondary">Contain Frame (<code>.mh-240.object-fit-contain</code>)</figcaption>
     </figure>
   </div>
   <div class="col-md-4 d-flex flex-column align-items-center justify-content-center">
-    <img src="../pccoe-aiml/assets/images/faculty/anuradha-thakare-hod.webp" class="img-fluid rounded-circle border border-3 border-warning shadow-sm object-fit-cover mb-2" width="120" height="120" alt="Portrait avatar" loading="lazy" decoding="async">
+    <img src="../pccoe-aiml/assets/images/about-us/hod-desk/anuradha-thakare-hod.webp" class="img-fluid rounded-circle border border-3 border-warning shadow-sm object-fit-cover mb-2" width="120" height="120" alt="Portrait avatar" loading="lazy" decoding="async">
     <span class="small text-secondary text-center">Circular Avatar (<code>.rounded-circle</code>)</span>
   </div>
 </div>
@@ -7979,7 +8011,7 @@ document.querySelectorAll(&#x27;[data-lightbox-src]&#x27;).forEach((card) =&gt; 
   <div class="col">
     <article class="mca-book-card">
       <div class="mca-book-cover">
-        <img src="../pccoe-mca/assets/images/book-advanced-dbms-prof-bali-s-khurana.webp" alt="Advanced DBMS Book Cover" loading="lazy" decoding="async">
+        <img src="../pccoe-mca/assets/images/research/book-advanced-dbms-prof-bali-s-khurana.webp" alt="Advanced DBMS Book Cover" loading="lazy" decoding="async">
       </div>
       <div class="mca-book-body">
         <strong class="text-navy-dark">Advanced Database Management Systems</strong>
@@ -7991,7 +8023,7 @@ document.querySelectorAll(&#x27;[data-lightbox-src]&#x27;).forEach((card) =&gt; 
   <div class="col">
     <article class="mca-book-card">
       <div class="mca-book-cover">
-        <img src="../pccoe-mca/assets/images/book-mobile-computing-prof-rajkamal-sangole.webp" alt="Mobile Computing Book Cover" loading="lazy" decoding="async">
+        <img src="../pccoe-mca/assets/images/research/book-mobile-computing-prof-rajkamal-sangole.webp" alt="Mobile Computing Book Cover" loading="lazy" decoding="async">
       </div>
       <div class="mca-book-body">
         <strong class="text-navy-dark">Mobile Computing</strong>
@@ -8968,7 +9000,7 @@ document.querySelectorAll(&#x27;[data-lightbox-src]&#x27;).forEach((card) =&gt; 
           <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
         <div class="modal-body p-2 bg-light text-center">
-          <img id="lightboxImage" src="../pccoe-entc/assets/images/about-entc-department.webp" alt="Zoomed preview" class="lightbox-image-preview rounded">
+          <img id="lightboxImage" src="../pccoe-entc/assets/images/about-us/about/new2.webp" alt="Zoomed preview" class="lightbox-image-preview rounded">
         </div>
       </div>
     </div>
