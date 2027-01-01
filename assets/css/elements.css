@@ -318,7 +318,7 @@
 }
 
 .breadcrumbs-nav i {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   opacity: 0.75;
 }
 
@@ -642,10 +642,10 @@ main .content-card>.card-header.bg-info {
 
 .syllabus-batch-table {
   width: 100%;
-  min-width: 740px;
+  min-width: 0;
   margin: 0;
   border-collapse: collapse;
-  table-layout: fixed;
+  table-layout: auto;
   font-size: 0.9rem;
 }
 
@@ -654,6 +654,8 @@ main .content-card>.card-header.bg-info {
   padding: 10px 12px;
   border: 1px solid var(--border-light);
   vertical-align: middle;
+  overflow-wrap: break-word;
+  word-break: normal;
 }
 
 .syllabus-batch-table thead th {
@@ -1095,6 +1097,11 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
   margin-bottom: 4px;
 }
 
+.faculty-card-email {
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
+
 .faculty-card-qual {
   font-size: 0.775rem;
   color: var(--text-muted);
@@ -1105,7 +1112,7 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  font-size: 0.725rem;
+  font-size: 0.75rem;
   font-weight: 700;
   color: var(--pccoe-gold-dark);
   background: #fffbeb;
@@ -1128,7 +1135,7 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
 .faculty-domain-tag {
   background: #f1f5f9;
   color: var(--text-secondary);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   line-height: 1.35;
   padding: 4px 8px;
@@ -1319,7 +1326,7 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
 }
 
 .faculty-designation {
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 700;
   color: var(--pccoe-gold-dark);
   text-transform: uppercase;
@@ -1412,7 +1419,7 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
 
 .faculty-card-metrics .metric-lbl {
   color: var(--text-muted);
-  font-size: 0.675rem;
+  font-size: 0.75rem;
   text-transform: uppercase;
 }
 
@@ -1420,7 +1427,7 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
   position: absolute;
   top: 12px;
   right: 12px;
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -2505,8 +2512,8 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
 .pccoe-outcome-item {
   display: flex;
   align-items: flex-start;
-  gap: 14px;
-  padding: 12px 18px;
+  gap: 10px;
+  padding: 10px 14px;
   border-bottom: 1px solid var(--border-light);
 }
 
@@ -2523,7 +2530,8 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
   font-size: 0.82rem;
   font-weight: 800;
   color: var(--pccoe-navy);
-  min-width: 58px;
+  min-width: 24px;
+  white-space: nowrap;
   flex-shrink: 0;
   padding-top: 1px;
 }
@@ -2866,7 +2874,7 @@ th .pccoe-pill-tag {
 .filter-pill .pill-count {
   background: rgba(255, 255, 255, 0.25);
   color: inherit;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   padding: 1px 6px;
   border-radius: 10px;
 }
@@ -3252,7 +3260,7 @@ th .pccoe-pill-tag {
 .faculty-tag {
   background: var(--pccoe-navy-subtle);
   color: var(--pccoe-navy);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   padding: 3px 9px;
   border-radius: var(--radius-sm);
@@ -3399,11 +3407,11 @@ html.nav-drawer-open body {
     .syllabus-batch-table thead th,
     .entc-table thead th {
       padding: 0.6rem 0.52rem;
-      font-size: 0.74rem;
+      font-size: 0.75rem;
     }
   .workshops-table thead th {
       padding: 0.48rem 0.34rem;
-      font-size: 0.68rem;
+      font-size: 0.75rem;
     }
 }
 
@@ -3468,7 +3476,7 @@ html.nav-drawer-open body {
       right: 42px;
     }
   .workshops-table {
-      min-width: 680px;
+      min-width: 0;
     }
 }
 
@@ -3516,7 +3524,7 @@ html.nav-drawer-open body {
       overflow-wrap: anywhere;
     }
   .metric-label {
-      font-size: 0.64rem;
+      font-size: 0.75rem;
       letter-spacing: 0.015em;
       line-height: 1.25;
       overflow-wrap: break-word;
@@ -3543,13 +3551,198 @@ html.nav-drawer-open body {
       min-width: 0;
       white-space: normal;
     }
+  .syllabus-batch-table:not(.ipr-sr-table),
+    main table.table.syllabus-batch-table:not(.ipr-sr-table) {
+      font-size: 0.68rem;
+      table-layout: fixed;
+    }
+  .syllabus-batch-table:not(.ipr-sr-table) th,
+    .syllabus-batch-table:not(.ipr-sr-table) td,
+    main table.table.syllabus-batch-table:not(.ipr-sr-table) th,
+    main table.table.syllabus-batch-table:not(.ipr-sr-table) td {
+      font-size: 0.68rem;
+      line-height: 1.25;
+      padding: 0.35rem 0.18rem;
+      white-space: normal;
+      text-align: center;
+      overflow-wrap: break-word;
+      word-break: normal;
+    }
+  .syllabus-batch-table:not(.ipr-sr-table) thead th,
+    main table.table.syllabus-batch-table:not(.ipr-sr-table) thead th {
+      font-size: 0.68rem;
+      line-height: 1.2;
+      padding: 0.4rem 0.16rem;
+      text-align: center;
+    }
+  .syllabus-batch-table:not(.ipr-sr-table) thead th:first-child,
+    .syllabus-batch-table:not(.ipr-sr-table) tbody th[scope="row"],
+    .syllabus-batch-table:not(.ipr-sr-table) tbody td:first-child {
+      width: 19%;
+      white-space: nowrap;
+    }
+  .syllabus-batch-table .aiml-year-badge,
+    .syllabus-batch-table .mca-year-badge {
+      font-size: 0.66rem;
+      padding: 2px 5px;
+      white-space: nowrap;
+    }
+  .syllabus-batch-table .syllabus-table-link,
+    .syllabus-batch-table .syllabus-cell-title {
+      font-size: 0.68rem;
+      line-height: 1.25;
+      margin-bottom: 4px;
+    }
+  main table.table.ipr-sr-table {
+      table-layout: auto;
+      font-size: 0.78rem;
+      text-align: left;
+    }
+  main table.table.ipr-sr-table th,
+    main table.table.ipr-sr-table td {
+      padding: 0.45rem 0.5rem;
+      font-size: 0.78rem;
+      line-height: 1.35;
+      text-align: left;
+      overflow-wrap: break-word;
+      word-break: normal;
+    }
+  main table.table.ipr-sr-table thead th:first-child,
+    main table.table.ipr-sr-table tbody td:first-child {
+      width: 48px;
+      min-width: 48px;
+      white-space: nowrap;
+      text-align: center;
+    }
+  main table.table.ipr-sr-table:has(thead tr > :nth-child(5)) {
+      min-width: 560px;
+    }
+  main table.table.ipr-sr-table:has(thead tr > :nth-child(6)) {
+      min-width: 680px;
+    }
+  main table.table.ipr-sr-table:has(thead tr > :nth-child(7)) {
+      min-width: 820px;
+    }
+  .pccoe-outcome-item {
+      gap: 8px;
+      padding: 9px 10px;
+    }
+  .pccoe-outcome-code {
+      min-width: 20px;
+      font-size: 0.78rem;
+    }
+  .pccoe-tabs,
+    .entc-tabs,
+    .aiml-tabs,
+    .mca-tabs {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      gap: 6px;
+      padding-bottom: 10px;
+    }
+  .pccoe-tabs::-webkit-scrollbar,
+    .entc-tabs::-webkit-scrollbar,
+    .aiml-tabs::-webkit-scrollbar,
+    .mca-tabs::-webkit-scrollbar {
+      display: none;
+    }
+  .pccoe-tabs .nav-item,
+    .entc-tabs .nav-item,
+    .aiml-tabs .nav-item,
+    .mca-tabs .nav-item {
+      flex: 0 0 auto;
+    }
+  .pccoe-tabs .nav-link,
+    .entc-tabs .nav-link,
+    .aiml-tabs .nav-link,
+    .mca-tabs .nav-link {
+      padding: 6px 11px;
+      font-size: 0.78rem;
+      white-space: nowrap;
+    }
   .bos-table thead th,
     .dab-table thead th,
     .infra-table thead th,
     .syllabus-batch-table thead th,
-    .entc-table thead th {
-      padding: 0.5rem 0.45rem;
-      font-size: 0.71rem;
+    .entc-table thead th,
+    main table.table thead th,
+    main .placement-table thead th,
+    main .ssi-table thead th {
+      padding: 0.48rem 0.42rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.01em;
+      overflow-wrap: break-word;
+      word-break: normal;
+      white-space: normal;
+    }
+  main table.table th,
+    main table.table td,
+    main .bos-table th,
+    main .bos-table td,
+    main .dab-table th,
+    main .dab-table td,
+    main .infra-table th,
+    main .infra-table td,
+    main .placement-table th,
+    main .placement-table td,
+    main .ssi-table th,
+    main .ssi-table td {
+      padding: 0.45rem 0.42rem;
+      font-size: 0.8rem;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+      word-break: normal;
+    }
+  main table.table td a:not(.pccoe-pill-pdf):not(.pdf-pill-btn):not(.pccoe-pill),
+    main .bos-table td a:not(.pccoe-pill-pdf):not(.pdf-pill-btn):not(.pccoe-pill),
+    main .dab-table td a:not(.pccoe-pill-pdf):not(.pdf-pill-btn):not(.pccoe-pill),
+    main .infra-table td a:not(.pccoe-pill-pdf):not(.pdf-pill-btn):not(.pccoe-pill),
+    main .placement-table td a:not(.pccoe-pill-pdf):not(.pdf-pill-btn):not(.pccoe-pill),
+    main .ssi-table td a:not(.pccoe-pill-pdf):not(.pdf-pill-btn):not(.pccoe-pill),
+    main .syllabus-batch-table td a:not(.pccoe-pill-pdf):not(.pdf-pill-btn):not(.pccoe-pill) {
+      overflow-wrap: anywhere;
+    }
+  main :is(table.table, .bos-table, .dab-table, .infra-table, .placement-table, .ssi-table):has(thead tr > :nth-child(5)) {
+      min-width: 520px;
+    }
+  .page-article :is(h1, h2, h3, h4, h5, h6),
+    .main-content-stream :is(h1, h2, h3, h4, h5, h6) {
+      overflow-wrap: break-word;
+    }
+  main table.table td :is(.badge, .btn),
+    main .bos-table td :is(.badge, .btn),
+    main .syllabus-batch-table td :is(.badge, .btn) {
+      white-space: normal;
+      max-width: 100%;
+    }
+  main :is(table.table, .bos-table, .syllabus-batch-table) td :is(.pccoe-pill-pdf, .pdf-pill-btn) {
+      font-size: 0;
+      gap: 0;
+      width: 34px;
+      height: 34px;
+      min-width: 34px;
+      padding: 0;
+      justify-content: center;
+      align-items: center;
+      border-radius: var(--radius-full);
+      flex-shrink: 0;
+    }
+  main :is(table.table, .bos-table, .syllabus-batch-table) td :is(.pccoe-pill-pdf, .pdf-pill-btn) i {
+      font-size: 1rem;
+      margin: 0 !important;
+    }
+  main :is(table.table, .bos-table, .syllabus-batch-table) td .pccoe-pill {
+      white-space: nowrap;
+      overflow-wrap: normal;
+      word-break: keep-all;
+      flex-shrink: 0;
+    }
+  main table.table td code,
+    main .bos-table td code {
+      font-size: 0.75rem;
+      white-space: nowrap;
     }
   #bosTable .badge {
       white-space: normal;
@@ -3562,7 +3755,22 @@ html.nav-drawer-open body {
 @media (max-width: 480px) {
   .bos-table:has(thead tr > :nth-child(4)),
     .infra-table:has(thead tr > :nth-child(4)) {
-      min-width: 460px;
+      min-width: 0;
+    }
+  main :is(table.table, .bos-table, .dab-table, .infra-table, .placement-table, .ssi-table):has(thead tr > :nth-child(5)) {
+      min-width: 520px;
+    }
+  .glance-btn {
+      white-space: nowrap;
+      padding: 7px 12px;
+      font-size: 0.78rem;
+    }
+  main :is(table.table, .bos-table, .dab-table, .infra-table, .placement-table, .ssi-table, .syllabus-batch-table) :is(th, td) {
+      padding: 0.38rem 0.3rem;
+      letter-spacing: 0;
+    }
+  main :is(table.table, .bos-table, .dab-table, .infra-table, .placement-table, .ssi-table, .syllabus-batch-table) thead th {
+      text-transform: none;
     }
 }
 
@@ -3595,7 +3803,7 @@ html.nav-drawer-open body {
       font-size: 1.25rem;
     }
   .metric-label {
-      font-size: 0.65rem;
+      font-size: 0.75rem;
       letter-spacing: 0.02em;
       overflow-wrap: anywhere;
     }
@@ -3616,24 +3824,170 @@ html.nav-drawer-open body {
 /* ==========================================================================
    98. Accessibility: Dark Grayscale High Contrast (html.contrast-high)
    ========================================================================== */
-html.contrast-high :is(.table, .table th, .table td) {
+html.contrast-high :is(table, .table, .table > :not(caption) > * > *, .table th, .table td,
+  .bos-table, .bos-table th, .bos-table td, .bos-table tbody tr, .bos-table tbody tr:nth-child(even)) {
   --bs-table-bg: #0f0f0f;
   --bs-table-striped-bg: #171717;
+  --bs-table-accent-bg: #0f0f0f;
   --bs-table-color: #f9fafb;
   background-color: #0f0f0f !important;
+  background-image: none !important;
   color: #f9fafb !important;
   border-color: #525252 !important;
 }
 
-html.contrast-high :is(h1, h2, h3, h4, h5, h6, p, li, span:not(.badge), small, label, strong,
-  .text-muted, .text-secondary, .text-primary, .text-navy-dark,
-  .college-name, .dept-highlight-name, .metric-number, .metric-label,
-  .faculty-card-name, .faculty-name, .faculty-card-desig, .pdf-title,
-  .glance-title, .glance-text, .highlight-title, .pccoe-outcome-code,
-  .pccoe-outcome-body) {
+html.contrast-high :is(.form-control, .form-select, .input-group-text) {
+  background-color: #141414 !important;
+  color: #ffffff !important;
+  border-color: #737373 !important;
+}
+
+html.contrast-high .form-control::placeholder {
+  color: #d1d5db !important;
+}
+
+html.contrast-high .accordion-button::after {
+  filter: invert(1) grayscale(1) contrast(2) !important;
+}
+
+html.contrast-high :is(h1, h2, h3, h4, h5, h6, p, li, span:not(.badge), small, label, strong, b, code,
+  figcaption, .aiml-gallery-caption, .mca-gallery-caption, .gallery-caption,
+  .text-muted, .text-secondary, .text-primary, .text-navy, .text-navy-dark,
+  .text-dark, .text-black, .text-body, .text-info, .text-warning, .text-success, .text-danger,
+  .college-name, .dept-highlight-name, .metric-number, .metric-label, .metric-subtext,
+  .faculty-card-name, .faculty-name, .faculty-card-desig, .faculty-designation,
+  .faculty-card-email, .faculty-degree, .faculty-card-qual, .faculty-card-exp,
+  .faculty-accordion-header, .faculty-accordion-header *,
+  .pdf-title, .glance-title, .glance-text, .highlight-title, .pccoe-outcome-code,
+  .pccoe-outcome-body, .outcome-tag, .outcome-desc, .testi-name, .testi-role, .testi-quote,
+  .spotlight-badge, .research-spotlight-box, .research-spotlight-box *) {
   color: #f3f4f6 !important;
 }
 
-html.contrast-high a:not(.btn):not(.nav-link-btn):not(.list-group-item.active) {
+html.contrast-high code {
+  background-color: #1a1a1a !important;
+  padding: 1px 4px;
+  border-radius: 3px;
+}
+
+html.contrast-high :is(.badge, .badge.bg-primary, .badge.bg-info, .badge.bg-warning,
+  .badge.bg-info-subtle, .badge.bg-primary-subtle, .badge.bg-warning-subtle,
+  .badge.bg-success-subtle, .badge.bg-secondary-subtle) {
+  background: #262626 !important;
+  background-color: #262626 !important;
+  color: #ffffff !important;
+  border: 1px solid #737373 !important;
+}
+
+html.contrast-high :where(a:not(.btn):not(.nav-link-btn):not(.list-group-item.active)) {
   color: #e5e7eb !important;
+}
+
+html.contrast-high :is(.btn-outline-primary, .btn-outline-secondary, .faculty-btn.outline, .pccoe-pill-pdf, .filter-pill, .pccoe-tabs .nav-link, .entc-tabs .nav-link, .aiml-tabs .nav-link, .mca-tabs .nav-link, .nav-pills .nav-link) {
+  background: #1a1a1a !important;
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+  border-color: #d4d4d8 !important;
+}
+
+html.contrast-high :is(
+  .btn-primary, .btn-warning, .glance-btn, .faculty-btn.primary, .faculty-btn-bio, .faculty-btn-icon, .top-enquiry-link,
+  .sitemap-sublink.active, .sitemap-sublink[aria-current="page"],
+  .sitemap-direct-link.active, .sitemap-direct-link[aria-current="page"],
+  .sitemap-group.active > .sitemap-group-btn,
+  .sidebar-top-link.active, .sidebar-top-link[aria-current="page"],
+  .sidebar-acc-group.active > .sidebar-acc-trigger,
+  .filter-pill.active, .access-btn.active,
+  .pccoe-tabs .nav-link.active, .entc-tabs .nav-link.active, .aiml-tabs .nav-link.active, .mca-tabs .nav-link.active, .nav-pills .nav-link.active,
+  .nav-link-btn.active, .dropdown-item-link.active
+) {
+  background: #e5e7eb !important;
+  background-color: #e5e7eb !important;
+  background-image: none !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+html.contrast-high :is(
+  .btn-primary, .btn-warning, .glance-btn, .faculty-btn.primary, .faculty-btn-bio, .faculty-btn-icon, .top-enquiry-link,
+  .sitemap-sublink.active, .sitemap-sublink[aria-current="page"],
+  .sitemap-direct-link.active, .sitemap-direct-link[aria-current="page"],
+  .sitemap-group.active > .sitemap-group-btn,
+  .sidebar-top-link.active, .sidebar-top-link[aria-current="page"],
+  .sidebar-acc-group.active > .sidebar-acc-trigger,
+  .filter-pill.active, .access-btn.active,
+  .pccoe-tabs .nav-link.active, .entc-tabs .nav-link.active, .aiml-tabs .nav-link.active, .mca-tabs .nav-link.active, .nav-pills .nav-link.active,
+  .nav-link-btn.active, .dropdown-item-link.active
+) * {
+  color: #000000 !important;
+}
+
+html.contrast-high .filter-pill.active .pill-count {
+  background: #171717 !important;
+  background-color: #171717 !important;
+  color: #ffffff !important;
+  border-color: #525252 !important;
+}
+
+html.contrast-high :is(.highlight-item, .about-action-card, .pdf-card,
+  .faculty-accordion-header, .facility-chip-card, .outcome-card,
+  .syllabus-table-link, .list-group-item-action):hover {
+  background: #262626 !important;
+  background-color: #262626 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border-color: #d4d4d8 !important;
+}
+
+html.contrast-high :is(.highlight-item, .about-action-card, .pdf-card,
+  .faculty-accordion-header, .facility-chip-card, .outcome-card,
+  .syllabus-table-link, .list-group-item-action):hover * {
+  color: #ffffff !important;
+}
+
+html.contrast-high :is(table.table, .bos-table, .dab-table, .infra-table,
+  .placement-table, .ssi-table, .syllabus-batch-table) tbody tr:hover,
+html.contrast-high :is(table.table, .bos-table, .dab-table, .infra-table,
+  .placement-table, .ssi-table, .syllabus-batch-table) tbody tr:hover > :is(th, td) {
+  background: #262626 !important;
+  background-color: #262626 !important;
+  color: #ffffff !important;
+}
+
+html.contrast-high :is(.btn-outline-primary, .btn-outline-secondary, .faculty-btn.outline,
+  .pccoe-pill-pdf, .pdf-pill-btn, .filter-pill,
+  .pccoe-tabs .nav-link, .entc-tabs .nav-link, .aiml-tabs .nav-link, .mca-tabs .nav-link,
+  .section-toggle-btn, .accordion-tool-btn):hover {
+  background: #d4d4d8 !important;
+  background-color: #d4d4d8 !important;
+  background-image: none !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+html.contrast-high :is(.btn-outline-primary, .btn-outline-secondary, .faculty-btn.outline,
+  .pccoe-pill-pdf, .pdf-pill-btn, .filter-pill,
+  .pccoe-tabs .nav-link, .entc-tabs .nav-link, .aiml-tabs .nav-link, .mca-tabs .nav-link,
+  .section-toggle-btn, .accordion-tool-btn):hover * {
+  color: #000000 !important;
+}
+
+html.contrast-high :is(.btn-primary, .btn-warning, .glance-btn,
+  .faculty-btn.primary, .faculty-btn-bio, .faculty-btn-icon, .slider-arrow-btn,
+  .pdf-card:hover .pdf-download-btn, .syllabus-table-link:hover .pdf-download-arrow,
+  .filter-pill.active, .pccoe-tabs .nav-link.active, .entc-tabs .nav-link.active,
+  .aiml-tabs .nav-link.active, .mca-tabs .nav-link.active):hover {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  background-image: none !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+html.contrast-high :is(.btn-primary, .btn-warning, .glance-btn,
+  .faculty-btn.primary, .faculty-btn-bio, .faculty-btn-icon, .slider-arrow-btn,
+  .pdf-card:hover .pdf-download-btn, .syllabus-table-link:hover .pdf-download-arrow,
+  .filter-pill.active, .pccoe-tabs .nav-link.active, .entc-tabs .nav-link.active,
+  .aiml-tabs .nav-link.active, .mca-tabs .nav-link.active):hover * {
+  color: #000000 !important;
 }
